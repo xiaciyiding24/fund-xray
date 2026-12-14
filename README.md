@@ -109,3 +109,6 @@ python build_expert_package.py   # 专家市场：专家包（头像为 emoji，
 ## 免责声明
 
 所有输出为规则化量化分析（关键词舆情、历史分布模拟、情景假设、公开费率档案），仅供参考，不构成投资建议。市场有风险，投资需谨慎。费率以基金合同与销售平台实际为准。
+## English
+
+**Mutual-fund analysis & rebalancing engine.** Parses fund-holding screenshots/text/files/links; scores single funds on a 360° six-dimension scale with 8 red-flag checks; covers market/policy-aware fund picks, core-satellite allocation, DCA and take-profit strategies; tracks P&L, cost basis and fees, portfolio history and weight drift; reads/writes a knowledge base and exports six report formats, plus MCP tools.
