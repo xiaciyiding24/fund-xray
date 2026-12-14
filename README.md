@@ -12,6 +12,19 @@
 
 ---
 
+<!-- quickstart:start -->
+## ⚡ 30 秒上手
+
+1. **让 Agent 自己装（推荐）**：把本仓库链接发给支持 `SKILL.md` 的 Agent（Claude Code / Codex / WorkBuddy 等），然后说：
+
+   > 帮我安装这个 Skill：https://github.com/xiaciyiding24/fund-xray。阅读 SKILL.md 后，用 fund-xray 诊断我的基金持仓，给我 360° 六维评分和调仓建议。
+
+2. **或者手动加载**：`git clone https://github.com/xiaciyiding24/fund-xray.git`，把仓库根目录（`SKILL.md` 所在处）放入你的 Agent Skills 目录。
+
+**环境**：Python · 持仓与报告依赖见 requirements.txt · [English quick start ↓](#english) · [回到顶部 ↑](#top)
+<!-- quickstart:end -->
+
+---
 遵循 [WorkBuddy Skill 开发规范](https://open.workbuddy.cn/docs/skill) 构建的公募基金综合分析 skill：**持仓上传 → 组合诊断 → 具体调仓建议**，**单基金 360° 六维量化评分**，**行情+政策 → 品类与产品推荐 → 配置方案**，**持仓盈亏与持有成本测算**。
 
 技能定义见 `SKILL.md`（frontmatter + 步骤化指令正文），AI 执行时按需加载 `references/`，报告与工作流套用 `templates/`。
