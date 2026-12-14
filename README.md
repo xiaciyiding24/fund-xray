@@ -1,5 +1,17 @@
 # fund-xray 公募基金X光透视（v1.3.0）
 
+<a id="top"></a>
+
+![封面：公募基金 X 光透视 — Fund X-Ray Analyzer](assets/cover.png)
+
+> **中文** · 上传持仓，完成 360° 六维评分与红旗体检，拿到具体到动作与标的的调仓方案。
+>
+> **English** · Upload your holdings to get a 360° six-dimension fund score, 8 red-flag checks and actionable rebalancing suggestions — plus multi-format reports and MCP tools.
+
+**中文** · [English](#english)
+
+---
+
 遵循 [WorkBuddy Skill 开发规范](https://open.workbuddy.cn/docs/skill) 构建的公募基金综合分析 skill：**持仓上传 → 组合诊断 → 具体调仓建议**，**单基金 360° 六维量化评分**，**行情+政策 → 品类与产品推荐 → 配置方案**，**持仓盈亏与持有成本测算**。
 
 技能定义见 `SKILL.md`（frontmatter + 步骤化指令正文），AI 执行时按需加载 `references/`，报告与工作流套用 `templates/`。
@@ -112,3 +124,5 @@ python build_expert_package.py   # 专家市场：专家包（头像为 emoji，
 ## English
 
 **Mutual-fund analysis & rebalancing engine.** Parses fund-holding screenshots/text/files/links; scores single funds on a 360° six-dimension scale with 8 red-flag checks; covers market/policy-aware fund picks, core-satellite allocation, DCA and take-profit strategies; tracks P&L, cost basis and fees, portfolio history and weight drift; reads/writes a knowledge base and exports six report formats, plus MCP tools.
+
+<p align="right"><sub><a href="#top">↑ 中文 / Back to top</a></sub></p>
