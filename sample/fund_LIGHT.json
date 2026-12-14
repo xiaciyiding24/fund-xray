@@ -1,0 +1,262 @@
+{
+ "110011": {
+  "fund_code": "110011",
+  "fund_name": "样例优质精选混合A",
+  "return_1y": 21.71,
+  "return_6m": -0.7,
+  "rate_total": 1.51,
+  "scale_history": [
+   {
+    "x": 0,
+    "y": 100.2
+   }
+  ]
+ },
+ "005827": {
+  "fund_code": "005827",
+  "fund_name": "样例蓝筹精选混合",
+  "return_1y": 42.39,
+  "return_6m": -7.02,
+  "rate_total": 0.649,
+  "scale_history": [
+   {
+    "x": 0,
+    "y": 254.54
+   }
+  ]
+ },
+ "000001": {
+  "fund_code": "000001",
+  "fund_name": "样例成长股票A",
+  "return_1y": 12.07,
+  "return_6m": 13.63,
+  "rate_total": 0.618,
+  "scale_history": [
+   {
+    "x": 0,
+    "y": 27.93
+   }
+  ]
+ },
+ "510300": {
+  "fund_code": "510300",
+  "fund_name": "沪深300ETF",
+  "return_1y": 24.11,
+  "return_6m": -5.08,
+  "rate_total": 0.381,
+  "scale_history": [
+   {
+    "x": 0,
+    "y": 173.97
+   }
+  ]
+ },
+ "510500": {
+  "fund_code": "510500",
+  "fund_name": "中证500ETF",
+  "return_1y": 38.23,
+  "return_6m": -8.8,
+  "rate_total": 1.07,
+  "scale_history": [
+   {
+    "x": 0,
+    "y": 69.92
+   }
+  ]
+ },
+ "159915": {
+  "fund_code": "159915",
+  "fund_name": "创业板ETF",
+  "return_1y": -5.57,
+  "return_6m": 8.93,
+  "rate_total": 1.274,
+  "scale_history": [
+   {
+    "x": 0,
+    "y": 226.3
+   }
+  ]
+ },
+ "110020": {
+  "fund_code": "110020",
+  "fund_name": "样例沪深300联接A",
+  "return_1y": -14.45,
+  "return_6m": 15.41,
+  "rate_total": 0.403,
+  "scale_history": [
+   {
+    "x": 0,
+    "y": 208.35
+   }
+  ]
+ },
+ "006327": {
+  "fund_code": "006327",
+  "fund_name": "样例中证500联接C",
+  "return_1y": 21.84,
+  "return_6m": 22.71,
+  "rate_total": 1.546,
+  "scale_history": [
+   {
+    "x": 0,
+    "y": 27.47
+   }
+  ]
+ },
+ "110050": {
+  "fund_code": "110050",
+  "fund_name": "样例消费主题混合",
+  "return_1y": -6.5,
+  "return_6m": 6.89,
+  "rate_total": 1.571,
+  "scale_history": [
+   {
+    "x": 0,
+    "y": 17.34
+   }
+  ]
+ },
+ "161725": {
+  "fund_code": "161725",
+  "fund_name": "样例白酒指数(LOF)A",
+  "return_1y": 10.04,
+  "return_6m": -5.08,
+  "rate_total": 1.509,
+  "scale_history": [
+   {
+    "x": 0,
+    "y": 133.76
+   }
+  ]
+ },
+ "000032": {
+  "fund_code": "000032",
+  "fund_name": "样例信用债债券A",
+  "return_1y": -11.88,
+  "return_6m": 5.24,
+  "rate_total": 0.6,
+  "scale_history": [
+   {
+    "x": 0,
+    "y": 90.51
+   }
+  ]
+ },
+ "003358": {
+  "fund_code": "003358",
+  "fund_name": "样例中短债债券C",
+  "return_1y": 9.21,
+  "return_6m": 18.2,
+  "rate_total": 1.128,
+  "scale_history": [
+   {
+    "x": 0,
+    "y": 256.14
+   }
+  ]
+ },
+ "000198": {
+  "fund_code": "000198",
+  "fund_name": "样例天弘余额宝货币",
+  "return_1y": 43.07,
+  "return_6m": 8.86,
+  "rate_total": 1.07,
+  "scale_history": [
+   {
+    "x": 0,
+    "y": 43.3
+   }
+  ]
+ },
+ "270042": {
+  "fund_code": "270042",
+  "fund_name": "样例稳健增利债券",
+  "return_1y": 39.52,
+  "return_6m": -8.78,
+  "rate_total": 0.802,
+  "scale_history": [
+   {
+    "x": 0,
+    "y": 218.96
+   }
+  ]
+ },
+ "001594": {
+  "fund_code": "001594",
+  "fund_name": "样例创新动力混合",
+  "return_1y": 19.52,
+  "return_6m": -7.56,
+  "rate_total": 0.572,
+  "scale_history": [
+   {
+    "x": 0,
+    "y": 218.15
+   }
+  ]
+ },
+ "588000": {
+  "fund_code": "588000",
+  "fund_name": "科创50ETF",
+  "return_1y": 7.69,
+  "return_6m": -0.01,
+  "rate_total": 1.325,
+  "scale_history": [
+   {
+    "x": 0,
+    "y": 190.68
+   }
+  ]
+ },
+ "012414": {
+  "fund_code": "012414",
+  "fund_name": "样例红利低波100ETF联接C",
+  "return_1y": 1.6,
+  "return_6m": 13.45,
+  "rate_total": 0.991,
+  "scale_history": [
+   {
+    "x": 0,
+    "y": 71.46
+   }
+  ]
+ },
+ "007360": {
+  "fund_code": "007360",
+  "fund_name": "样例纯债债券A",
+  "return_1y": 26.03,
+  "return_6m": 7.24,
+  "rate_total": 0.709,
+  "scale_history": [
+   {
+    "x": 0,
+    "y": 65.75
+   }
+  ]
+ },
+ "320007": {
+  "fund_code": "320007",
+  "fund_name": "样例诺安成长混合",
+  "return_1y": 16.26,
+  "return_6m": 22.54,
+  "rate_total": 0.835,
+  "scale_history": [
+   {
+    "x": 0,
+    "y": 232.81
+   }
+  ]
+ },
+ "519674": {
+  "fund_code": "519674",
+  "fund_name": "样例银河创新成长混合A",
+  "return_1y": 42.43,
+  "return_6m": 24.9,
+  "rate_total": 0.492,
+  "scale_history": [
+   {
+    "x": 0,
+    "y": 218.51
+   }
+  ]
+ }
+}

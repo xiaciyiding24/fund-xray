@@ -1,0 +1,102 @@
+[
+ {
+  "fund_code": "110011",
+  "fund_name": "样例优质精选混合A",
+  "fund_type": "混合型"
+ },
+ {
+  "fund_code": "005827",
+  "fund_name": "样例蓝筹精选混合",
+  "fund_type": "混合型"
+ },
+ {
+  "fund_code": "000001",
+  "fund_name": "样例成长股票A",
+  "fund_type": "股票型"
+ },
+ {
+  "fund_code": "510300",
+  "fund_name": "沪深300ETF",
+  "fund_type": "指数型"
+ },
+ {
+  "fund_code": "510500",
+  "fund_name": "中证500ETF",
+  "fund_type": "指数型"
+ },
+ {
+  "fund_code": "159915",
+  "fund_name": "创业板ETF",
+  "fund_type": "指数型"
+ },
+ {
+  "fund_code": "110020",
+  "fund_name": "样例沪深300联接A",
+  "fund_type": "指数型"
+ },
+ {
+  "fund_code": "006327",
+  "fund_name": "样例中证500联接C",
+  "fund_type": "指数型"
+ },
+ {
+  "fund_code": "110050",
+  "fund_name": "样例消费主题混合",
+  "fund_type": "混合型"
+ },
+ {
+  "fund_code": "161725",
+  "fund_name": "样例白酒指数(LOF)A",
+  "fund_type": "指数型"
+ },
+ {
+  "fund_code": "000032",
+  "fund_name": "样例信用债债券A",
+  "fund_type": "债券型"
+ },
+ {
+  "fund_code": "003358",
+  "fund_name": "样例中短债债券C",
+  "fund_type": "债券型"
+ },
+ {
+  "fund_code": "000198",
+  "fund_name": "样例天弘余额宝货币",
+  "fund_type": "货币型"
+ },
+ {
+  "fund_code": "270042",
+  "fund_name": "样例稳健增利债券",
+  "fund_type": "债券型"
+ },
+ {
+  "fund_code": "001594",
+  "fund_name": "样例创新动力混合",
+  "fund_type": "混合型"
+ },
+ {
+  "fund_code": "588000",
+  "fund_name": "科创50ETF",
+  "fund_type": "指数型"
+ },
+ {
+  "fund_code": "012414",
+  "fund_name": "样例红利低波100ETF联接C",
+  "fund_type": "指数型"
+ },
+ {
+  "fund_code": "007360",
+  "fund_name": "样例纯债债券A",
+  "fund_type": "债券型"
+ },
+ {
+  "fund_code": "320007",
+  "fund_name": "样例诺安成长混合",
+  "fund_type": "混合型"
+ },
+ {
+  "fund_code": "519674",
+  "fund_name": "样例银河创新成长混合A",
+  "fund_type": "混合型"
+ }
+]

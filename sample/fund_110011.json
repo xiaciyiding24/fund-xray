@@ -1,0 +1,12900 @@
+{
+ "pingzhong": {
+  "fund_code": "110011",
+  "fund_name": "样例优质精选混合",
+  "rate_original": 1.5,
+  "rate_total": 1.4,
+  "min_subscribe": "10元",
+  "return_1m": 2.1,
+  "return_3m": -1.8,
+  "return_6m": 8.4,
+  "return_1y": 15.2,
+  "nav_trend": [
+   {
+    "x": 1698210000000,
+    "y": 1.4982,
+    "equityReturn": -0.12,
+    "unitMoney": ""
+   },
+   {
+    "x": 1698296400000,
+    "y": 1.4959,
+    "equityReturn": -0.15,
+    "unitMoney": ""
+   },
+   {
+    "x": 1698382800000,
+    "y": 1.4946,
+    "equityReturn": -0.08,
+    "unitMoney": ""
+   },
+   {
+    "x": 1698642000000,
+    "y": 1.5066,
+    "equityReturn": 0.8,
+    "unitMoney": ""
+   },
+   {
+    "x": 1698728400000,
+    "y": 1.5051,
+    "equityReturn": -0.1,
+    "unitMoney": ""
+   },
+   {
+    "x": 1698814800000,
+    "y": 1.4811,
+    "equityReturn": -1.59,
+    "unitMoney": ""
+   },
+   {
+    "x": 1698901200000,
+    "y": 1.487,
+    "equityReturn": 0.4,
+    "unitMoney": ""
+   },
+   {
+    "x": 1698987600000,
+    "y": 1.4832,
+    "equityReturn": -0.25,
+    "unitMoney": ""
+   },
+   {
+    "x": 1699246800000,
+    "y": 1.4802,
+    "equityReturn": -0.2,
+    "unitMoney": ""
+   },
+   {
+    "x": 1699333200000,
+    "y": 1.4826,
+    "equityReturn": 0.16,
+    "unitMoney": ""
+   },
+   {
+    "x": 1699419600000,
+    "y": 1.4869,
+    "equityReturn": 0.29,
+    "unitMoney": ""
+   },
+   {
+    "x": 1699506000000,
+    "y": 1.5063,
+    "equityReturn": 1.3,
+    "unitMoney": ""
+   },
+   {
+    "x": 1699592400000,
+    "y": 1.5176,
+    "equityReturn": 0.75,
+    "unitMoney": ""
+   },
+   {
+    "x": 1699851600000,
+    "y": 1.52,
+    "equityReturn": 0.16,
+    "unitMoney": ""
+   },
+   {
+    "x": 1699938000000,
+    "y": 1.5083,
+    "equityReturn": -0.77,
+    "unitMoney": ""
+   },
+   {
+    "x": 1700024400000,
+    "y": 1.4922,
+    "equityReturn": -1.07,
+    "unitMoney": ""
+   },
+   {
+    "x": 1700110800000,
+    "y": 1.4968,
+    "equityReturn": 0.3,
+    "unitMoney": ""
+   },
+   {
+    "x": 1700197200000,
+    "y": 1.5187,
+    "equityReturn": 1.46,
+    "unitMoney": ""
+   },
+   {
+    "x": 1700456400000,
+    "y": 1.5199,
+    "equityReturn": 0.08,
+    "unitMoney": ""
+   },
+   {
+    "x": 1700542800000,
+    "y": 1.5187,
+    "equityReturn": -0.08,
+    "unitMoney": ""
+   },
+   {
+    "x": 1700629200000,
+    "y": 1.528,
+    "equityReturn": 0.62,
+    "unitMoney": ""
+   },
+   {
+    "x": 1700715600000,
+    "y": 1.5044,
+    "equityReturn": -1.55,
+    "unitMoney": ""
+   },
+   {
+    "x": 1700802000000,
+    "y": 1.4998,
+    "equityReturn": -0.3,
+    "unitMoney": ""
+   },
+   {
+    "x": 1701061200000,
+    "y": 1.5084,
+    "equityReturn": 0.57,
+    "unitMoney": ""
+   },
+   {
+    "x": 1701147600000,
+    "y": 1.5233,
+    "equityReturn": 0.99,
+    "unitMoney": ""
+   },
+   {
+    "x": 1701234000000,
+    "y": 1.5199,
+    "equityReturn": -0.22,
+    "unitMoney": ""
+   },
+   {
+    "x": 1701320400000,
+    "y": 1.5267,
+    "equityReturn": 0.45,
+    "unitMoney": ""
+   },
+   {
+    "x": 1701406800000,
+    "y": 1.5314,
+    "equityReturn": 0.31,
+    "unitMoney": ""
+   },
+   {
+    "x": 1701666000000,
+    "y": 1.545,
+    "equityReturn": 0.89,
+    "unitMoney": ""
+   },
+   {
+    "x": 1701752400000,
+    "y": 1.5269,
+    "equityReturn": -1.17,
+    "unitMoney": ""
+   },
+   {
+    "x": 1701838800000,
+    "y": 1.5369,
+    "equityReturn": 0.66,
+    "unitMoney": ""
+   },
+   {
+    "x": 1701925200000,
+    "y": 1.5121,
+    "equityReturn": -1.61,
+    "unitMoney": ""
+   },
+   {
+    "x": 1702011600000,
+    "y": 1.4695,
+    "equityReturn": -2.81,
+    "unitMoney": ""
+   },
+   {
+    "x": 1702270800000,
+    "y": 1.4603,
+    "equityReturn": -0.62,
+    "unitMoney": ""
+   },
+   {
+    "x": 1702357200000,
+    "y": 1.4463,
+    "equityReturn": -0.96,
+    "unitMoney": ""
+   },
+   {
+    "x": 1702443600000,
+    "y": 1.4606,
+    "equityReturn": 0.99,
+    "unitMoney": ""
+   },
+   {
+    "x": 1702530000000,
+    "y": 1.4717,
+    "equityReturn": 0.76,
+    "unitMoney": ""
+   },
+   {
+    "x": 1702616400000,
+    "y": 1.4527,
+    "equityReturn": -1.29,
+    "unitMoney": ""
+   },
+   {
+    "x": 1702875600000,
+    "y": 1.4666,
+    "equityReturn": 0.96,
+    "unitMoney": ""
+   },
+   {
+    "x": 1702962000000,
+    "y": 1.4511,
+    "equityReturn": -1.05,
+    "unitMoney": ""
+   },
+   {
+    "x": 1703048400000,
+    "y": 1.4503,
+    "equityReturn": -0.06,
+    "unitMoney": ""
+   },
+   {
+    "x": 1703134800000,
+    "y": 1.4462,
+    "equityReturn": -0.28,
+    "unitMoney": ""
+   },
+   {
+    "x": 1703221200000,
+    "y": 1.4485,
+    "equityReturn": 0.16,
+    "unitMoney": ""
+   },
+   {
+    "x": 1703480400000,
+    "y": 1.4619,
+    "equityReturn": 0.93,
+    "unitMoney": ""
+   },
+   {
+    "x": 1703566800000,
+    "y": 1.4726,
+    "equityReturn": 0.73,
+    "unitMoney": ""
+   },
+   {
+    "x": 1703653200000,
+    "y": 1.4788,
+    "equityReturn": 0.42,
+    "unitMoney": ""
+   },
+   {
+    "x": 1703739600000,
+    "y": 1.4898,
+    "equityReturn": 0.74,
+    "unitMoney": ""
+   },
+   {
+    "x": 1703826000000,
+    "y": 1.4981,
+    "equityReturn": 0.56,
+    "unitMoney": ""
+   },
+   {
+    "x": 1704085200000,
+    "y": 1.4884,
+    "equityReturn": -0.65,
+    "unitMoney": ""
+   },
+   {
+    "x": 1704171600000,
+    "y": 1.4773,
+    "equityReturn": -0.74,
+    "unitMoney": ""
+   },
+   {
+    "x": 1704258000000,
+    "y": 1.4703,
+    "equityReturn": -0.47,
+    "unitMoney": ""
+   },
+   {
+    "x": 1704344400000,
+    "y": 1.4788,
+    "equityReturn": 0.58,
+    "unitMoney": ""
+   },
+   {
+    "x": 1704430800000,
+    "y": 1.4753,
+    "equityReturn": -0.24,
+    "unitMoney": ""
+   },
+   {
+    "x": 1704690000000,
+    "y": 1.5133,
+    "equityReturn": 2.58,
+    "unitMoney": ""
+   },
+   {
+    "x": 1704776400000,
+    "y": 1.5004,
+    "equityReturn": -0.85,
+    "unitMoney": ""
+   },
+   {
+    "x": 1704862800000,
+    "y": 1.483,
+    "equityReturn": -1.16,
+    "unitMoney": ""
+   },
+   {
+    "x": 1704949200000,
+    "y": 1.4959,
+    "equityReturn": 0.87,
+    "unitMoney": ""
+   },
+   {
+    "x": 1705035600000,
+    "y": 1.5196,
+    "equityReturn": 1.58,
+    "unitMoney": ""
+   },
+   {
+    "x": 1705294800000,
+    "y": 1.5285,
+    "equityReturn": 0.59,
+    "unitMoney": ""
+   },
+   {
+    "x": 1705381200000,
+    "y": 1.543,
+    "equityReturn": 0.95,
+    "unitMoney": ""
+   },
+   {
+    "x": 1705467600000,
+    "y": 1.5675,
+    "equityReturn": 1.59,
+    "unitMoney": ""
+   },
+   {
+    "x": 1705554000000,
+    "y": 1.5665,
+    "equityReturn": -0.07,
+    "unitMoney": ""
+   },
+   {
+    "x": 1705640400000,
+    "y": 1.5428,
+    "equityReturn": -1.51,
+    "unitMoney": ""
+   },
+   {
+    "x": 1705899600000,
+    "y": 1.5344,
+    "equityReturn": -0.54,
+    "unitMoney": ""
+   },
+   {
+    "x": 1705986000000,
+    "y": 1.5509,
+    "equityReturn": 1.07,
+    "unitMoney": ""
+   },
+   {
+    "x": 1706072400000,
+    "y": 1.5271,
+    "equityReturn": -1.53,
+    "unitMoney": ""
+   },
+   {
+    "x": 1706158800000,
+    "y": 1.5282,
+    "equityReturn": 0.07,
+    "unitMoney": ""
+   },
+   {
+    "x": 1706245200000,
+    "y": 1.533,
+    "equityReturn": 0.31,
+    "unitMoney": ""
+   },
+   {
+    "x": 1706504400000,
+    "y": 1.5283,
+    "equityReturn": -0.31,
+    "unitMoney": ""
+   },
+   {
+    "x": 1706590800000,
+    "y": 1.5409,
+    "equityReturn": 0.82,
+    "unitMoney": ""
+   },
+   {
+    "x": 1706677200000,
+    "y": 1.5512,
+    "equityReturn": 0.67,
+    "unitMoney": ""
+   },
+   {
+    "x": 1706763600000,
+    "y": 1.591,
+    "equityReturn": 2.56,
+    "unitMoney": ""
+   },
+   {
+    "x": 1706850000000,
+    "y": 1.6023,
+    "equityReturn": 0.71,
+    "unitMoney": ""
+   },
+   {
+    "x": 1707109200000,
+    "y": 1.5923,
+    "equityReturn": -0.63,
+    "unitMoney": ""
+   },
+   {
+    "x": 1707195600000,
+    "y": 1.5832,
+    "equityReturn": -0.57,
+    "unitMoney": ""
+   },
+   {
+    "x": 1707282000000,
+    "y": 1.5695,
+    "equityReturn": -0.87,
+    "unitMoney": ""
+   },
+   {
+    "x": 1707368400000,
+    "y": 1.5863,
+    "equityReturn": 1.07,
+    "unitMoney": ""
+   },
+   {
+    "x": 1707454800000,
+    "y": 1.5771,
+    "equityReturn": -0.58,
+    "unitMoney": ""
+   },
+   {
+    "x": 1707714000000,
+    "y": 1.5765,
+    "equityReturn": -0.04,
+    "unitMoney": ""
+   },
+   {
+    "x": 1707800400000,
+    "y": 1.5899,
+    "equityReturn": 0.85,
+    "unitMoney": ""
+   },
+   {
+    "x": 1707886800000,
+    "y": 1.578,
+    "equityReturn": -0.75,
+    "unitMoney": ""
+   },
+   {
+    "x": 1707973200000,
+    "y": 1.5735,
+    "equityReturn": -0.28,
+    "unitMoney": ""
+   },
+   {
+    "x": 1708059600000,
+    "y": 1.5425,
+    "equityReturn": -1.97,
+    "unitMoney": ""
+   },
+   {
+    "x": 1708318800000,
+    "y": 1.5249,
+    "equityReturn": -1.14,
+    "unitMoney": ""
+   },
+   {
+    "x": 1708405200000,
+    "y": 1.516,
+    "equityReturn": -0.58,
+    "unitMoney": ""
+   },
+   {
+    "x": 1708491600000,
+    "y": 1.5234,
+    "equityReturn": 0.49,
+    "unitMoney": ""
+   },
+   {
+    "x": 1708578000000,
+    "y": 1.5437,
+    "equityReturn": 1.34,
+    "unitMoney": ""
+   },
+   {
+    "x": 1708664400000,
+    "y": 1.544,
+    "equityReturn": 0.02,
+    "unitMoney": ""
+   },
+   {
+    "x": 1708923600000,
+    "y": 1.549,
+    "equityReturn": 0.32,
+    "unitMoney": ""
+   },
+   {
+    "x": 1709010000000,
+    "y": 1.5524,
+    "equityReturn": 0.22,
+    "unitMoney": ""
+   },
+   {
+    "x": 1709096400000,
+    "y": 1.5713,
+    "equityReturn": 1.22,
+    "unitMoney": ""
+   },
+   {
+    "x": 1709182800000,
+    "y": 1.5872,
+    "equityReturn": 1.01,
+    "unitMoney": ""
+   },
+   {
+    "x": 1709269200000,
+    "y": 1.5925,
+    "equityReturn": 0.33,
+    "unitMoney": ""
+   },
+   {
+    "x": 1709528400000,
+    "y": 1.5756,
+    "equityReturn": -1.06,
+    "unitMoney": ""
+   },
+   {
+    "x": 1709614800000,
+    "y": 1.5917,
+    "equityReturn": 1.02,
+    "unitMoney": ""
+   },
+   {
+    "x": 1709701200000,
+    "y": 1.5989,
+    "equityReturn": 0.45,
+    "unitMoney": ""
+   },
+   {
+    "x": 1709787600000,
+    "y": 1.6208,
+    "equityReturn": 1.37,
+    "unitMoney": ""
+   },
+   {
+    "x": 1709874000000,
+    "y": 1.6209,
+    "equityReturn": 0.0,
+    "unitMoney": ""
+   },
+   {
+    "x": 1710133200000,
+    "y": 1.656,
+    "equityReturn": 2.16,
+    "unitMoney": ""
+   },
+   {
+    "x": 1710219600000,
+    "y": 1.6501,
+    "equityReturn": -0.35,
+    "unitMoney": ""
+   },
+   {
+    "x": 1710306000000,
+    "y": 1.6793,
+    "equityReturn": 1.77,
+    "unitMoney": ""
+   },
+   {
+    "x": 1710392400000,
+    "y": 1.682,
+    "equityReturn": 0.16,
+    "unitMoney": ""
+   },
+   {
+    "x": 1710478800000,
+    "y": 1.6732,
+    "equityReturn": -0.52,
+    "unitMoney": ""
+   },
+   {
+    "x": 1710738000000,
+    "y": 1.6533,
+    "equityReturn": -1.19,
+    "unitMoney": ""
+   },
+   {
+    "x": 1710824400000,
+    "y": 1.6512,
+    "equityReturn": -0.13,
+    "unitMoney": ""
+   },
+   {
+    "x": 1710910800000,
+    "y": 1.6774,
+    "equityReturn": 1.59,
+    "unitMoney": ""
+   },
+   {
+    "x": 1710997200000,
+    "y": 1.6929,
+    "equityReturn": 0.93,
+    "unitMoney": ""
+   },
+   {
+    "x": 1711083600000,
+    "y": 1.7062,
+    "equityReturn": 0.79,
+    "unitMoney": ""
+   },
+   {
+    "x": 1711342800000,
+    "y": 1.6627,
+    "equityReturn": -2.55,
+    "unitMoney": ""
+   },
+   {
+    "x": 1711429200000,
+    "y": 1.6762,
+    "equityReturn": 0.81,
+    "unitMoney": ""
+   },
+   {
+    "x": 1711515600000,
+    "y": 1.687,
+    "equityReturn": 0.64,
+    "unitMoney": ""
+   },
+   {
+    "x": 1711602000000,
+    "y": 1.6775,
+    "equityReturn": -0.56,
+    "unitMoney": ""
+   },
+   {
+    "x": 1711688400000,
+    "y": 1.6667,
+    "equityReturn": -0.65,
+    "unitMoney": ""
+   },
+   {
+    "x": 1711947600000,
+    "y": 1.6673,
+    "equityReturn": 0.03,
+    "unitMoney": ""
+   },
+   {
+    "x": 1712034000000,
+    "y": 1.6992,
+    "equityReturn": 1.91,
+    "unitMoney": ""
+   },
+   {
+    "x": 1712120400000,
+    "y": 1.6803,
+    "equityReturn": -1.11,
+    "unitMoney": ""
+   },
+   {
+    "x": 1712206800000,
+    "y": 1.6731,
+    "equityReturn": -0.43,
+    "unitMoney": ""
+   },
+   {
+    "x": 1712293200000,
+    "y": 1.6985,
+    "equityReturn": 1.52,
+    "unitMoney": ""
+   },
+   {
+    "x": 1712552400000,
+    "y": 1.6909,
+    "equityReturn": -0.45,
+    "unitMoney": ""
+   },
+   {
+    "x": 1712638800000,
+    "y": 1.6848,
+    "equityReturn": -0.36,
+    "unitMoney": ""
+   },
+   {
+    "x": 1712725200000,
+    "y": 1.6872,
+    "equityReturn": 0.14,
+    "unitMoney": ""
+   },
+   {
+    "x": 1712811600000,
+    "y": 1.665,
+    "equityReturn": -1.31,
+    "unitMoney": ""
+   },
+   {
+    "x": 1712898000000,
+    "y": 1.6696,
+    "equityReturn": 0.28,
+    "unitMoney": ""
+   },
+   {
+    "x": 1713157200000,
+    "y": 1.6482,
+    "equityReturn": -1.28,
+    "unitMoney": ""
+   },
+   {
+    "x": 1713243600000,
+    "y": 1.6647,
+    "equityReturn": 1.0,
+    "unitMoney": ""
+   },
+   {
+    "x": 1713330000000,
+    "y": 1.6654,
+    "equityReturn": 0.04,
+    "unitMoney": ""
+   },
+   {
+    "x": 1713416400000,
+    "y": 1.7074,
+    "equityReturn": 2.52,
+    "unitMoney": ""
+   },
+   {
+    "x": 1713502800000,
+    "y": 1.7132,
+    "equityReturn": 0.34,
+    "unitMoney": ""
+   },
+   {
+    "x": 1713762000000,
+    "y": 1.7393,
+    "equityReturn": 1.52,
+    "unitMoney": ""
+   },
+   {
+    "x": 1713848400000,
+    "y": 1.7153,
+    "equityReturn": -1.38,
+    "unitMoney": ""
+   },
+   {
+    "x": 1713934800000,
+    "y": 1.7137,
+    "equityReturn": -0.1,
+    "unitMoney": ""
+   },
+   {
+    "x": 1714021200000,
+    "y": 1.7204,
+    "equityReturn": 0.39,
+    "unitMoney": ""
+   },
+   {
+    "x": 1714107600000,
+    "y": 1.7537,
+    "equityReturn": 1.94,
+    "unitMoney": ""
+   },
+   {
+    "x": 1714366800000,
+    "y": 1.7223,
+    "equityReturn": -1.79,
+    "unitMoney": ""
+   },
+   {
+    "x": 1714453200000,
+    "y": 1.7415,
+    "equityReturn": 1.11,
+    "unitMoney": ""
+   },
+   {
+    "x": 1714539600000,
+    "y": 1.7534,
+    "equityReturn": 0.68,
+    "unitMoney": ""
+   },
+   {
+    "x": 1714626000000,
+    "y": 1.7833,
+    "equityReturn": 1.71,
+    "unitMoney": ""
+   },
+   {
+    "x": 1714712400000,
+    "y": 1.7978,
+    "equityReturn": 0.81,
+    "unitMoney": ""
+   },
+   {
+    "x": 1714971600000,
+    "y": 1.7995,
+    "equityReturn": 0.09,
+    "unitMoney": ""
+   },
+   {
+    "x": 1715058000000,
+    "y": 1.7899,
+    "equityReturn": -0.53,
+    "unitMoney": ""
+   },
+   {
+    "x": 1715144400000,
+    "y": 1.7662,
+    "equityReturn": -1.32,
+    "unitMoney": ""
+   },
+   {
+    "x": 1715230800000,
+    "y": 1.7706,
+    "equityReturn": 0.25,
+    "unitMoney": ""
+   },
+   {
+    "x": 1715317200000,
+    "y": 1.7676,
+    "equityReturn": -0.17,
+    "unitMoney": ""
+   },
+   {
+    "x": 1715576400000,
+    "y": 1.8071,
+    "equityReturn": 2.24,
+    "unitMoney": ""
+   },
+   {
+    "x": 1715662800000,
+    "y": 1.7957,
+    "equityReturn": -0.63,
+    "unitMoney": ""
+   },
+   {
+    "x": 1715749200000,
+    "y": 1.8026,
+    "equityReturn": 0.39,
+    "unitMoney": ""
+   },
+   {
+    "x": 1715835600000,
+    "y": 1.7725,
+    "equityReturn": -1.67,
+    "unitMoney": ""
+   },
+   {
+    "x": 1715922000000,
+    "y": 1.7655,
+    "equityReturn": -0.39,
+    "unitMoney": ""
+   },
+   {
+    "x": 1716181200000,
+    "y": 1.7712,
+    "equityReturn": 0.32,
+    "unitMoney": ""
+   },
+   {
+    "x": 1716267600000,
+    "y": 1.7877,
+    "equityReturn": 0.93,
+    "unitMoney": ""
+   },
+   {
+    "x": 1716354000000,
+    "y": 1.8165,
+    "equityReturn": 1.61,
+    "unitMoney": ""
+   },
+   {
+    "x": 1716440400000,
+    "y": 1.8163,
+    "equityReturn": -0.01,
+    "unitMoney": ""
+   },
+   {
+    "x": 1716526800000,
+    "y": 1.7949,
+    "equityReturn": -1.18,
+    "unitMoney": ""
+   },
+   {
+    "x": 1716786000000,
+    "y": 1.8045,
+    "equityReturn": 0.54,
+    "unitMoney": ""
+   },
+   {
+    "x": 1716872400000,
+    "y": 1.8153,
+    "equityReturn": 0.6,
+    "unitMoney": ""
+   },
+   {
+    "x": 1716958800000,
+    "y": 1.8257,
+    "equityReturn": 0.57,
+    "unitMoney": ""
+   },
+   {
+    "x": 1717045200000,
+    "y": 1.8125,
+    "equityReturn": -0.73,
+    "unitMoney": ""
+   },
+   {
+    "x": 1717131600000,
+    "y": 1.8355,
+    "equityReturn": 1.27,
+    "unitMoney": ""
+   },
+   {
+    "x": 1717390800000,
+    "y": 1.8379,
+    "equityReturn": 0.13,
+    "unitMoney": ""
+   },
+   {
+    "x": 1717477200000,
+    "y": 1.8526,
+    "equityReturn": 0.8,
+    "unitMoney": ""
+   },
+   {
+    "x": 1717563600000,
+    "y": 1.879,
+    "equityReturn": 1.42,
+    "unitMoney": ""
+   },
+   {
+    "x": 1717650000000,
+    "y": 1.8922,
+    "equityReturn": 0.7,
+    "unitMoney": ""
+   },
+   {
+    "x": 1717736400000,
+    "y": 1.8988,
+    "equityReturn": 0.35,
+    "unitMoney": ""
+   },
+   {
+    "x": 1717995600000,
+    "y": 1.944,
+    "equityReturn": 2.38,
+    "unitMoney": ""
+   },
+   {
+    "x": 1718082000000,
+    "y": 1.9499,
+    "equityReturn": 0.3,
+    "unitMoney": ""
+   },
+   {
+    "x": 1718168400000,
+    "y": 1.9443,
+    "equityReturn": -0.29,
+    "unitMoney": ""
+   },
+   {
+    "x": 1718254800000,
+    "y": 1.9474,
+    "equityReturn": 0.16,
+    "unitMoney": ""
+   },
+   {
+    "x": 1718341200000,
+    "y": 1.9795,
+    "equityReturn": 1.65,
+    "unitMoney": ""
+   },
+   {
+    "x": 1718600400000,
+    "y": 1.9828,
+    "equityReturn": 0.17,
+    "unitMoney": ""
+   },
+   {
+    "x": 1718686800000,
+    "y": 1.9947,
+    "equityReturn": 0.6,
+    "unitMoney": ""
+   },
+   {
+    "x": 1718773200000,
+    "y": 2.0214,
+    "equityReturn": 1.34,
+    "unitMoney": ""
+   },
+   {
+    "x": 1718859600000,
+    "y": 2.0109,
+    "equityReturn": -0.52,
+    "unitMoney": ""
+   },
+   {
+    "x": 1718946000000,
+    "y": 1.9739,
+    "equityReturn": -1.84,
+    "unitMoney": ""
+   },
+   {
+    "x": 1719205200000,
+    "y": 1.9811,
+    "equityReturn": 0.36,
+    "unitMoney": ""
+   },
+   {
+    "x": 1719291600000,
+    "y": 1.9868,
+    "equityReturn": 0.29,
+    "unitMoney": ""
+   },
+   {
+    "x": 1719378000000,
+    "y": 1.9744,
+    "equityReturn": -0.62,
+    "unitMoney": ""
+   },
+   {
+    "x": 1719464400000,
+    "y": 1.9938,
+    "equityReturn": 0.98,
+    "unitMoney": ""
+   },
+   {
+    "x": 1719550800000,
+    "y": 2.0077,
+    "equityReturn": 0.7,
+    "unitMoney": ""
+   },
+   {
+    "x": 1719810000000,
+    "y": 1.9867,
+    "equityReturn": -1.05,
+    "unitMoney": ""
+   },
+   {
+    "x": 1719896400000,
+    "y": 1.9986,
+    "equityReturn": 0.6,
+    "unitMoney": ""
+   },
+   {
+    "x": 1719982800000,
+    "y": 1.9951,
+    "equityReturn": -0.18,
+    "unitMoney": ""
+   },
+   {
+    "x": 1720069200000,
+    "y": 1.9636,
+    "equityReturn": -1.58,
+    "unitMoney": ""
+   },
+   {
+    "x": 1720155600000,
+    "y": 1.974,
+    "equityReturn": 0.53,
+    "unitMoney": ""
+   },
+   {
+    "x": 1720414800000,
+    "y": 1.9738,
+    "equityReturn": -0.01,
+    "unitMoney": ""
+   },
+   {
+    "x": 1720501200000,
+    "y": 1.9585,
+    "equityReturn": -0.77,
+    "unitMoney": ""
+   },
+   {
+    "x": 1720587600000,
+    "y": 1.9704,
+    "equityReturn": 0.61,
+    "unitMoney": ""
+   },
+   {
+    "x": 1720674000000,
+    "y": 1.9816,
+    "equityReturn": 0.57,
+    "unitMoney": ""
+   },
+   {
+    "x": 1720760400000,
+    "y": 1.9699,
+    "equityReturn": -0.59,
+    "unitMoney": ""
+   },
+   {
+    "x": 1721019600000,
+    "y": 1.9792,
+    "equityReturn": 0.47,
+    "unitMoney": ""
+   },
+   {
+    "x": 1721106000000,
+    "y": 2.0018,
+    "equityReturn": 1.14,
+    "unitMoney": ""
+   },
+   {
+    "x": 1721192400000,
+    "y": 1.987,
+    "equityReturn": -0.74,
+    "unitMoney": ""
+   },
+   {
+    "x": 1721278800000,
+    "y": 1.996,
+    "equityReturn": 0.45,
+    "unitMoney": ""
+   },
+   {
+    "x": 1721365200000,
+    "y": 1.9968,
+    "equityReturn": 0.04,
+    "unitMoney": ""
+   },
+   {
+    "x": 1721624400000,
+    "y": 2.0468,
+    "equityReturn": 2.5,
+    "unitMoney": ""
+   },
+   {
+    "x": 1721710800000,
+    "y": 2.0061,
+    "equityReturn": -1.99,
+    "unitMoney": ""
+   },
+   {
+    "x": 1721797200000,
+    "y": 2.022,
+    "equityReturn": 0.79,
+    "unitMoney": ""
+   },
+   {
+    "x": 1721883600000,
+    "y": 2.016,
+    "equityReturn": -0.3,
+    "unitMoney": ""
+   },
+   {
+    "x": 1721970000000,
+    "y": 2.0145,
+    "equityReturn": -0.07,
+    "unitMoney": ""
+   },
+   {
+    "x": 1722229200000,
+    "y": 2.0569,
+    "equityReturn": 2.11,
+    "unitMoney": ""
+   },
+   {
+    "x": 1722315600000,
+    "y": 2.0575,
+    "equityReturn": 0.03,
+    "unitMoney": ""
+   },
+   {
+    "x": 1722402000000,
+    "y": 2.1084,
+    "equityReturn": 2.48,
+    "unitMoney": ""
+   },
+   {
+    "x": 1722488400000,
+    "y": 2.099,
+    "equityReturn": -0.44,
+    "unitMoney": ""
+   },
+   {
+    "x": 1722574800000,
+    "y": 2.1078,
+    "equityReturn": 0.42,
+    "unitMoney": ""
+   },
+   {
+    "x": 1722834000000,
+    "y": 2.0973,
+    "equityReturn": -0.5,
+    "unitMoney": ""
+   },
+   {
+    "x": 1722920400000,
+    "y": 2.0823,
+    "equityReturn": -0.71,
+    "unitMoney": ""
+   },
+   {
+    "x": 1723006800000,
+    "y": 2.0845,
+    "equityReturn": 0.1,
+    "unitMoney": ""
+   },
+   {
+    "x": 1723093200000,
+    "y": 2.0789,
+    "equityReturn": -0.27,
+    "unitMoney": ""
+   },
+   {
+    "x": 1723179600000,
+    "y": 2.0842,
+    "equityReturn": 0.26,
+    "unitMoney": ""
+   },
+   {
+    "x": 1723438800000,
+    "y": 2.0372,
+    "equityReturn": -2.25,
+    "unitMoney": ""
+   },
+   {
+    "x": 1723525200000,
+    "y": 2.0823,
+    "equityReturn": 2.22,
+    "unitMoney": ""
+   },
+   {
+    "x": 1723611600000,
+    "y": 2.0793,
+    "equityReturn": -0.14,
+    "unitMoney": ""
+   },
+   {
+    "x": 1723698000000,
+    "y": 2.1195,
+    "equityReturn": 1.93,
+    "unitMoney": ""
+   },
+   {
+    "x": 1723784400000,
+    "y": 2.0971,
+    "equityReturn": -1.06,
+    "unitMoney": ""
+   },
+   {
+    "x": 1724043600000,
+    "y": 2.1046,
+    "equityReturn": 0.36,
+    "unitMoney": ""
+   },
+   {
+    "x": 1724130000000,
+    "y": 2.1779,
+    "equityReturn": 3.48,
+    "unitMoney": ""
+   },
+   {
+    "x": 1724216400000,
+    "y": 2.1581,
+    "equityReturn": -0.91,
+    "unitMoney": ""
+   },
+   {
+    "x": 1724302800000,
+    "y": 2.1238,
+    "equityReturn": -1.59,
+    "unitMoney": ""
+   },
+   {
+    "x": 1724389200000,
+    "y": 2.112,
+    "equityReturn": -0.56,
+    "unitMoney": ""
+   },
+   {
+    "x": 1724648400000,
+    "y": 2.1236,
+    "equityReturn": 0.55,
+    "unitMoney": ""
+   },
+   {
+    "x": 1724734800000,
+    "y": 2.1404,
+    "equityReturn": 0.79,
+    "unitMoney": ""
+   },
+   {
+    "x": 1724821200000,
+    "y": 2.1712,
+    "equityReturn": 1.44,
+    "unitMoney": ""
+   },
+   {
+    "x": 1724907600000,
+    "y": 2.1659,
+    "equityReturn": -0.24,
+    "unitMoney": ""
+   },
+   {
+    "x": 1724994000000,
+    "y": 2.1289,
+    "equityReturn": -1.71,
+    "unitMoney": ""
+   },
+   {
+    "x": 1725253200000,
+    "y": 2.1196,
+    "equityReturn": -0.44,
+    "unitMoney": ""
+   },
+   {
+    "x": 1725339600000,
+    "y": 2.149,
+    "equityReturn": 1.39,
+    "unitMoney": ""
+   },
+   {
+    "x": 1725426000000,
+    "y": 2.1607,
+    "equityReturn": 0.54,
+    "unitMoney": ""
+   },
+   {
+    "x": 1725512400000,
+    "y": 2.1155,
+    "equityReturn": -2.09,
+    "unitMoney": ""
+   },
+   {
+    "x": 1725598800000,
+    "y": 2.1155,
+    "equityReturn": -0.0,
+    "unitMoney": ""
+   },
+   {
+    "x": 1725858000000,
+    "y": 2.1485,
+    "equityReturn": 1.56,
+    "unitMoney": ""
+   },
+   {
+    "x": 1725944400000,
+    "y": 2.199,
+    "equityReturn": 2.35,
+    "unitMoney": ""
+   },
+   {
+    "x": 1726030800000,
+    "y": 2.2133,
+    "equityReturn": 0.65,
+    "unitMoney": ""
+   },
+   {
+    "x": 1726117200000,
+    "y": 2.2216,
+    "equityReturn": 0.37,
+    "unitMoney": ""
+   },
+   {
+    "x": 1726203600000,
+    "y": 2.1924,
+    "equityReturn": -1.31,
+    "unitMoney": ""
+   },
+   {
+    "x": 1726462800000,
+    "y": 2.1731,
+    "equityReturn": -0.88,
+    "unitMoney": ""
+   },
+   {
+    "x": 1726549200000,
+    "y": 2.175,
+    "equityReturn": 0.09,
+    "unitMoney": ""
+   },
+   {
+    "x": 1726635600000,
+    "y": 2.1877,
+    "equityReturn": 0.58,
+    "unitMoney": ""
+   },
+   {
+    "x": 1726722000000,
+    "y": 2.2023,
+    "equityReturn": 0.67,
+    "unitMoney": ""
+   },
+   {
+    "x": 1726808400000,
+    "y": 2.1917,
+    "equityReturn": -0.48,
+    "unitMoney": ""
+   },
+   {
+    "x": 1727067600000,
+    "y": 2.165,
+    "equityReturn": -1.22,
+    "unitMoney": ""
+   },
+   {
+    "x": 1727154000000,
+    "y": 2.1475,
+    "equityReturn": -0.81,
+    "unitMoney": ""
+   },
+   {
+    "x": 1727240400000,
+    "y": 2.1213,
+    "equityReturn": -1.22,
+    "unitMoney": ""
+   },
+   {
+    "x": 1727326800000,
+    "y": 2.1369,
+    "equityReturn": 0.74,
+    "unitMoney": ""
+   },
+   {
+    "x": 1727413200000,
+    "y": 2.0839,
+    "equityReturn": -2.48,
+    "unitMoney": ""
+   },
+   {
+    "x": 1727672400000,
+    "y": 2.0771,
+    "equityReturn": -0.33,
+    "unitMoney": ""
+   },
+   {
+    "x": 1727758800000,
+    "y": 2.088,
+    "equityReturn": 0.53,
+    "unitMoney": ""
+   },
+   {
+    "x": 1727845200000,
+    "y": 2.1234,
+    "equityReturn": 1.69,
+    "unitMoney": ""
+   },
+   {
+    "x": 1727931600000,
+    "y": 2.1258,
+    "equityReturn": 0.11,
+    "unitMoney": ""
+   },
+   {
+    "x": 1728018000000,
+    "y": 2.1497,
+    "equityReturn": 1.13,
+    "unitMoney": ""
+   },
+   {
+    "x": 1728277200000,
+    "y": 2.1412,
+    "equityReturn": -0.4,
+    "unitMoney": ""
+   },
+   {
+    "x": 1728363600000,
+    "y": 2.1246,
+    "equityReturn": -0.77,
+    "unitMoney": ""
+   },
+   {
+    "x": 1728450000000,
+    "y": 2.1098,
+    "equityReturn": -0.7,
+    "unitMoney": ""
+   },
+   {
+    "x": 1728536400000,
+    "y": 2.1456,
+    "equityReturn": 1.7,
+    "unitMoney": ""
+   },
+   {
+    "x": 1728622800000,
+    "y": 2.1696,
+    "equityReturn": 1.12,
+    "unitMoney": ""
+   },
+   {
+    "x": 1728882000000,
+    "y": 2.1819,
+    "equityReturn": 0.57,
+    "unitMoney": ""
+   },
+   {
+    "x": 1728968400000,
+    "y": 2.2618,
+    "equityReturn": 3.66,
+    "unitMoney": ""
+   },
+   {
+    "x": 1729054800000,
+    "y": 2.2618,
+    "equityReturn": 0.0,
+    "unitMoney": ""
+   },
+   {
+    "x": 1729141200000,
+    "y": 2.2779,
+    "equityReturn": 0.71,
+    "unitMoney": ""
+   },
+   {
+    "x": 1729227600000,
+    "y": 2.2864,
+    "equityReturn": 0.37,
+    "unitMoney": ""
+   },
+   {
+    "x": 1729486800000,
+    "y": 2.2817,
+    "equityReturn": -0.2,
+    "unitMoney": ""
+   },
+   {
+    "x": 1729573200000,
+    "y": 2.3401,
+    "equityReturn": 2.56,
+    "unitMoney": ""
+   },
+   {
+    "x": 1729659600000,
+    "y": 2.3793,
+    "equityReturn": 1.68,
+    "unitMoney": ""
+   },
+   {
+    "x": 1729746000000,
+    "y": 2.3439,
+    "equityReturn": -1.49,
+    "unitMoney": ""
+   },
+   {
+    "x": 1729832400000,
+    "y": 2.3346,
+    "equityReturn": -0.4,
+    "unitMoney": ""
+   },
+   {
+    "x": 1730091600000,
+    "y": 2.3463,
+    "equityReturn": 0.5,
+    "unitMoney": ""
+   },
+   {
+    "x": 1730178000000,
+    "y": 2.3672,
+    "equityReturn": 0.89,
+    "unitMoney": ""
+   },
+   {
+    "x": 1730264400000,
+    "y": 2.3333,
+    "equityReturn": -1.43,
+    "unitMoney": ""
+   },
+   {
+    "x": 1730350800000,
+    "y": 2.2769,
+    "equityReturn": -2.42,
+    "unitMoney": ""
+   },
+   {
+    "x": 1730437200000,
+    "y": 2.2305,
+    "equityReturn": -2.04,
+    "unitMoney": ""
+   },
+   {
+    "x": 1730696400000,
+    "y": 2.2296,
+    "equityReturn": -0.04,
+    "unitMoney": ""
+   },
+   {
+    "x": 1730782800000,
+    "y": 2.2279,
+    "equityReturn": -0.08,
+    "unitMoney": ""
+   },
+   {
+    "x": 1730869200000,
+    "y": 2.2371,
+    "equityReturn": 0.41,
+    "unitMoney": ""
+   },
+   {
+    "x": 1730955600000,
+    "y": 2.2192,
+    "equityReturn": -0.8,
+    "unitMoney": ""
+   },
+   {
+    "x": 1731042000000,
+    "y": 2.1905,
+    "equityReturn": -1.3,
+    "unitMoney": ""
+   },
+   {
+    "x": 1731301200000,
+    "y": 2.1431,
+    "equityReturn": -2.16,
+    "unitMoney": ""
+   },
+   {
+    "x": 1731387600000,
+    "y": 2.1516,
+    "equityReturn": 0.4,
+    "unitMoney": ""
+   },
+   {
+    "x": 1731474000000,
+    "y": 2.1611,
+    "equityReturn": 0.44,
+    "unitMoney": ""
+   },
+   {
+    "x": 1731560400000,
+    "y": 2.1853,
+    "equityReturn": 1.12,
+    "unitMoney": ""
+   },
+   {
+    "x": 1731646800000,
+    "y": 2.2049,
+    "equityReturn": 0.9,
+    "unitMoney": ""
+   },
+   {
+    "x": 1731906000000,
+    "y": 2.2011,
+    "equityReturn": -0.17,
+    "unitMoney": ""
+   },
+   {
+    "x": 1731992400000,
+    "y": 2.2342,
+    "equityReturn": 1.51,
+    "unitMoney": ""
+   },
+   {
+    "x": 1732078800000,
+    "y": 2.2317,
+    "equityReturn": -0.11,
+    "unitMoney": ""
+   },
+   {
+    "x": 1732165200000,
+    "y": 2.2165,
+    "equityReturn": -0.68,
+    "unitMoney": ""
+   },
+   {
+    "x": 1732251600000,
+    "y": 2.2048,
+    "equityReturn": -0.53,
+    "unitMoney": ""
+   },
+   {
+    "x": 1732510800000,
+    "y": 2.1916,
+    "equityReturn": -0.6,
+    "unitMoney": ""
+   },
+   {
+    "x": 1732597200000,
+    "y": 2.1408,
+    "equityReturn": -2.32,
+    "unitMoney": ""
+   },
+   {
+    "x": 1732683600000,
+    "y": 2.1452,
+    "equityReturn": 0.21,
+    "unitMoney": ""
+   },
+   {
+    "x": 1732770000000,
+    "y": 2.1518,
+    "equityReturn": 0.31,
+    "unitMoney": ""
+   },
+   {
+    "x": 1732856400000,
+    "y": 2.1441,
+    "equityReturn": -0.36,
+    "unitMoney": ""
+   },
+   {
+    "x": 1733115600000,
+    "y": 2.1282,
+    "equityReturn": -0.74,
+    "unitMoney": ""
+   },
+   {
+    "x": 1733202000000,
+    "y": 2.1376,
+    "equityReturn": 0.44,
+    "unitMoney": ""
+   },
+   {
+    "x": 1733288400000,
+    "y": 2.1783,
+    "equityReturn": 1.91,
+    "unitMoney": ""
+   },
+   {
+    "x": 1733374800000,
+    "y": 2.18,
+    "equityReturn": 0.08,
+    "unitMoney": ""
+   },
+   {
+    "x": 1733461200000,
+    "y": 2.1688,
+    "equityReturn": -0.52,
+    "unitMoney": ""
+   },
+   {
+    "x": 1733720400000,
+    "y": 2.1556,
+    "equityReturn": -0.61,
+    "unitMoney": ""
+   },
+   {
+    "x": 1733806800000,
+    "y": 2.1548,
+    "equityReturn": -0.04,
+    "unitMoney": ""
+   },
+   {
+    "x": 1733893200000,
+    "y": 2.1259,
+    "equityReturn": -1.34,
+    "unitMoney": ""
+   },
+   {
+    "x": 1733979600000,
+    "y": 2.1238,
+    "equityReturn": -0.1,
+    "unitMoney": ""
+   },
+   {
+    "x": 1734066000000,
+    "y": 2.126,
+    "equityReturn": 0.1,
+    "unitMoney": ""
+   },
+   {
+    "x": 1734325200000,
+    "y": 2.1695,
+    "equityReturn": 2.04,
+    "unitMoney": ""
+   },
+   {
+    "x": 1734411600000,
+    "y": 2.1926,
+    "equityReturn": 1.06,
+    "unitMoney": ""
+   },
+   {
+    "x": 1734498000000,
+    "y": 2.2181,
+    "equityReturn": 1.16,
+    "unitMoney": ""
+   },
+   {
+    "x": 1734584400000,
+    "y": 2.2017,
+    "equityReturn": -0.74,
+    "unitMoney": ""
+   },
+   {
+    "x": 1734670800000,
+    "y": 2.2186,
+    "equityReturn": 0.77,
+    "unitMoney": ""
+   },
+   {
+    "x": 1734930000000,
+    "y": 2.1919,
+    "equityReturn": -1.2,
+    "unitMoney": ""
+   },
+   {
+    "x": 1735016400000,
+    "y": 2.2002,
+    "equityReturn": 0.38,
+    "unitMoney": ""
+   },
+   {
+    "x": 1735102800000,
+    "y": 2.211,
+    "equityReturn": 0.49,
+    "unitMoney": ""
+   },
+   {
+    "x": 1735189200000,
+    "y": 2.1934,
+    "equityReturn": -0.8,
+    "unitMoney": ""
+   },
+   {
+    "x": 1735275600000,
+    "y": 2.2419,
+    "equityReturn": 2.21,
+    "unitMoney": ""
+   },
+   {
+    "x": 1735534800000,
+    "y": 2.2566,
+    "equityReturn": 0.65,
+    "unitMoney": ""
+   },
+   {
+    "x": 1735621200000,
+    "y": 2.2107,
+    "equityReturn": -2.03,
+    "unitMoney": ""
+   },
+   {
+    "x": 1735707600000,
+    "y": 2.2248,
+    "equityReturn": 0.64,
+    "unitMoney": ""
+   },
+   {
+    "x": 1735794000000,
+    "y": 2.2158,
+    "equityReturn": -0.41,
+    "unitMoney": ""
+   },
+   {
+    "x": 1735880400000,
+    "y": 2.2167,
+    "equityReturn": 0.04,
+    "unitMoney": ""
+   },
+   {
+    "x": 1736139600000,
+    "y": 2.2288,
+    "equityReturn": 0.54,
+    "unitMoney": ""
+   },
+   {
+    "x": 1736226000000,
+    "y": 2.2391,
+    "equityReturn": 0.46,
+    "unitMoney": ""
+   },
+   {
+    "x": 1736312400000,
+    "y": 2.1902,
+    "equityReturn": -2.18,
+    "unitMoney": ""
+   },
+   {
+    "x": 1736398800000,
+    "y": 2.1634,
+    "equityReturn": -1.22,
+    "unitMoney": ""
+   },
+   {
+    "x": 1736485200000,
+    "y": 2.1824,
+    "equityReturn": 0.88,
+    "unitMoney": ""
+   },
+   {
+    "x": 1736744400000,
+    "y": 2.2141,
+    "equityReturn": 1.45,
+    "unitMoney": ""
+   },
+   {
+    "x": 1736830800000,
+    "y": 2.2608,
+    "equityReturn": 2.11,
+    "unitMoney": ""
+   },
+   {
+    "x": 1736917200000,
+    "y": 2.306,
+    "equityReturn": 2.0,
+    "unitMoney": ""
+   },
+   {
+    "x": 1737003600000,
+    "y": 2.2553,
+    "equityReturn": -2.2,
+    "unitMoney": ""
+   },
+   {
+    "x": 1737090000000,
+    "y": 2.275,
+    "equityReturn": 0.87,
+    "unitMoney": ""
+   },
+   {
+    "x": 1737349200000,
+    "y": 2.2284,
+    "equityReturn": -2.05,
+    "unitMoney": ""
+   },
+   {
+    "x": 1737435600000,
+    "y": 2.2684,
+    "equityReturn": 1.79,
+    "unitMoney": ""
+   },
+   {
+    "x": 1737522000000,
+    "y": 2.2755,
+    "equityReturn": 0.31,
+    "unitMoney": ""
+   },
+   {
+    "x": 1737608400000,
+    "y": 2.2481,
+    "equityReturn": -1.21,
+    "unitMoney": ""
+   },
+   {
+    "x": 1737694800000,
+    "y": 2.2981,
+    "equityReturn": 2.22,
+    "unitMoney": ""
+   },
+   {
+    "x": 1737954000000,
+    "y": 2.3151,
+    "equityReturn": 0.74,
+    "unitMoney": ""
+   },
+   {
+    "x": 1738040400000,
+    "y": 2.2683,
+    "equityReturn": -2.02,
+    "unitMoney": ""
+   },
+   {
+    "x": 1738126800000,
+    "y": 2.2764,
+    "equityReturn": 0.36,
+    "unitMoney": ""
+   },
+   {
+    "x": 1738213200000,
+    "y": 2.2591,
+    "equityReturn": -0.76,
+    "unitMoney": ""
+   },
+   {
+    "x": 1738299600000,
+    "y": 2.2627,
+    "equityReturn": 0.16,
+    "unitMoney": ""
+   },
+   {
+    "x": 1738558800000,
+    "y": 2.2521,
+    "equityReturn": -0.47,
+    "unitMoney": ""
+   },
+   {
+    "x": 1738645200000,
+    "y": 2.2866,
+    "equityReturn": 1.53,
+    "unitMoney": ""
+   },
+   {
+    "x": 1738731600000,
+    "y": 2.252,
+    "equityReturn": -1.51,
+    "unitMoney": ""
+   },
+   {
+    "x": 1738818000000,
+    "y": 2.2606,
+    "equityReturn": 0.38,
+    "unitMoney": ""
+   },
+   {
+    "x": 1738904400000,
+    "y": 2.3061,
+    "equityReturn": 2.01,
+    "unitMoney": ""
+   },
+   {
+    "x": 1739163600000,
+    "y": 2.2862,
+    "equityReturn": -0.86,
+    "unitMoney": ""
+   },
+   {
+    "x": 1739250000000,
+    "y": 2.2923,
+    "equityReturn": 0.27,
+    "unitMoney": ""
+   },
+   {
+    "x": 1739336400000,
+    "y": 2.2982,
+    "equityReturn": 0.26,
+    "unitMoney": ""
+   },
+   {
+    "x": 1739422800000,
+    "y": 2.2818,
+    "equityReturn": -0.71,
+    "unitMoney": ""
+   },
+   {
+    "x": 1739509200000,
+    "y": 2.2987,
+    "equityReturn": 0.74,
+    "unitMoney": ""
+   },
+   {
+    "x": 1739768400000,
+    "y": 2.302,
+    "equityReturn": 0.14,
+    "unitMoney": ""
+   },
+   {
+    "x": 1739854800000,
+    "y": 2.2792,
+    "equityReturn": -0.99,
+    "unitMoney": ""
+   },
+   {
+    "x": 1739941200000,
+    "y": 2.3237,
+    "equityReturn": 1.95,
+    "unitMoney": ""
+   },
+   {
+    "x": 1740027600000,
+    "y": 2.3446,
+    "equityReturn": 0.9,
+    "unitMoney": ""
+   },
+   {
+    "x": 1740114000000,
+    "y": 2.3412,
+    "equityReturn": -0.14,
+    "unitMoney": ""
+   },
+   {
+    "x": 1740373200000,
+    "y": 2.3258,
+    "equityReturn": -0.66,
+    "unitMoney": ""
+   },
+   {
+    "x": 1740459600000,
+    "y": 2.3068,
+    "equityReturn": -0.82,
+    "unitMoney": ""
+   },
+   {
+    "x": 1740546000000,
+    "y": 2.3386,
+    "equityReturn": 1.38,
+    "unitMoney": ""
+   },
+   {
+    "x": 1740632400000,
+    "y": 2.3357,
+    "equityReturn": -0.12,
+    "unitMoney": ""
+   },
+   {
+    "x": 1740718800000,
+    "y": 2.3482,
+    "equityReturn": 0.54,
+    "unitMoney": ""
+   },
+   {
+    "x": 1740978000000,
+    "y": 2.3444,
+    "equityReturn": -0.16,
+    "unitMoney": ""
+   },
+   {
+    "x": 1741064400000,
+    "y": 2.361,
+    "equityReturn": 0.71,
+    "unitMoney": ""
+   },
+   {
+    "x": 1741150800000,
+    "y": 2.3589,
+    "equityReturn": -0.09,
+    "unitMoney": ""
+   },
+   {
+    "x": 1741237200000,
+    "y": 2.3794,
+    "equityReturn": 0.87,
+    "unitMoney": ""
+   },
+   {
+    "x": 1741323600000,
+    "y": 2.3755,
+    "equityReturn": -0.16,
+    "unitMoney": ""
+   },
+   {
+    "x": 1741582800000,
+    "y": 2.3978,
+    "equityReturn": 0.94,
+    "unitMoney": ""
+   },
+   {
+    "x": 1741669200000,
+    "y": 2.4162,
+    "equityReturn": 0.77,
+    "unitMoney": ""
+   },
+   {
+    "x": 1741755600000,
+    "y": 2.414,
+    "equityReturn": -0.09,
+    "unitMoney": ""
+   },
+   {
+    "x": 1741842000000,
+    "y": 2.3923,
+    "equityReturn": -0.9,
+    "unitMoney": ""
+   },
+   {
+    "x": 1741928400000,
+    "y": 2.3687,
+    "equityReturn": -0.99,
+    "unitMoney": ""
+   },
+   {
+    "x": 1742187600000,
+    "y": 2.3505,
+    "equityReturn": -0.77,
+    "unitMoney": ""
+   },
+   {
+    "x": 1742274000000,
+    "y": 2.3262,
+    "equityReturn": -1.03,
+    "unitMoney": ""
+   },
+   {
+    "x": 1742360400000,
+    "y": 2.349,
+    "equityReturn": 0.98,
+    "unitMoney": ""
+   },
+   {
+    "x": 1742446800000,
+    "y": 2.3487,
+    "equityReturn": -0.01,
+    "unitMoney": ""
+   },
+   {
+    "x": 1742533200000,
+    "y": 2.3897,
+    "equityReturn": 1.75,
+    "unitMoney": ""
+   },
+   {
+    "x": 1742792400000,
+    "y": 2.4499,
+    "equityReturn": 2.52,
+    "unitMoney": ""
+   },
+   {
+    "x": 1742878800000,
+    "y": 2.4514,
+    "equityReturn": 0.06,
+    "unitMoney": ""
+   },
+   {
+    "x": 1742965200000,
+    "y": 2.411,
+    "equityReturn": -1.65,
+    "unitMoney": ""
+   },
+   {
+    "x": 1743051600000,
+    "y": 2.4019,
+    "equityReturn": -0.38,
+    "unitMoney": ""
+   },
+   {
+    "x": 1743138000000,
+    "y": 2.4008,
+    "equityReturn": -0.05,
+    "unitMoney": ""
+   },
+   {
+    "x": 1743397200000,
+    "y": 2.3628,
+    "equityReturn": -1.58,
+    "unitMoney": ""
+   },
+   {
+    "x": 1743483600000,
+    "y": 2.3572,
+    "equityReturn": -0.24,
+    "unitMoney": ""
+   },
+   {
+    "x": 1743570000000,
+    "y": 2.3654,
+    "equityReturn": 0.35,
+    "unitMoney": ""
+   },
+   {
+    "x": 1743656400000,
+    "y": 2.3544,
+    "equityReturn": -0.46,
+    "unitMoney": ""
+   },
+   {
+    "x": 1743742800000,
+    "y": 2.3356,
+    "equityReturn": -0.8,
+    "unitMoney": ""
+   },
+   {
+    "x": 1744002000000,
+    "y": 2.3172,
+    "equityReturn": -0.79,
+    "unitMoney": ""
+   },
+   {
+    "x": 1744088400000,
+    "y": 2.3631,
+    "equityReturn": 1.98,
+    "unitMoney": ""
+   },
+   {
+    "x": 1744174800000,
+    "y": 2.3599,
+    "equityReturn": -0.14,
+    "unitMoney": ""
+   },
+   {
+    "x": 1744261200000,
+    "y": 2.3395,
+    "equityReturn": -0.87,
+    "unitMoney": ""
+   },
+   {
+    "x": 1744347600000,
+    "y": 2.3309,
+    "equityReturn": -0.37,
+    "unitMoney": ""
+   },
+   {
+    "x": 1744606800000,
+    "y": 2.356,
+    "equityReturn": 1.08,
+    "unitMoney": ""
+   },
+   {
+    "x": 1744693200000,
+    "y": 2.3393,
+    "equityReturn": -0.71,
+    "unitMoney": ""
+   },
+   {
+    "x": 1744779600000,
+    "y": 2.3524,
+    "equityReturn": 0.56,
+    "unitMoney": ""
+   },
+   {
+    "x": 1744866000000,
+    "y": 2.3719,
+    "equityReturn": 0.83,
+    "unitMoney": ""
+   },
+   {
+    "x": 1744952400000,
+    "y": 2.3921,
+    "equityReturn": 0.85,
+    "unitMoney": ""
+   },
+   {
+    "x": 1745211600000,
+    "y": 2.4294,
+    "equityReturn": 1.56,
+    "unitMoney": ""
+   },
+   {
+    "x": 1745298000000,
+    "y": 2.4157,
+    "equityReturn": -0.56,
+    "unitMoney": ""
+   },
+   {
+    "x": 1745384400000,
+    "y": 2.4464,
+    "equityReturn": 1.27,
+    "unitMoney": ""
+   },
+   {
+    "x": 1745470800000,
+    "y": 2.4262,
+    "equityReturn": -0.83,
+    "unitMoney": ""
+   },
+   {
+    "x": 1745557200000,
+    "y": 2.4166,
+    "equityReturn": -0.39,
+    "unitMoney": ""
+   },
+   {
+    "x": 1745816400000,
+    "y": 2.4489,
+    "equityReturn": 1.34,
+    "unitMoney": ""
+   },
+   {
+    "x": 1745902800000,
+    "y": 2.4717,
+    "equityReturn": 0.93,
+    "unitMoney": ""
+   },
+   {
+    "x": 1745989200000,
+    "y": 2.4727,
+    "equityReturn": 0.04,
+    "unitMoney": ""
+   },
+   {
+    "x": 1746075600000,
+    "y": 2.4416,
+    "equityReturn": -1.26,
+    "unitMoney": ""
+   },
+   {
+    "x": 1746162000000,
+    "y": 2.4574,
+    "equityReturn": 0.65,
+    "unitMoney": ""
+   },
+   {
+    "x": 1746421200000,
+    "y": 2.4414,
+    "equityReturn": -0.65,
+    "unitMoney": ""
+   },
+   {
+    "x": 1746507600000,
+    "y": 2.4178,
+    "equityReturn": -0.97,
+    "unitMoney": ""
+   },
+   {
+    "x": 1746594000000,
+    "y": 2.4016,
+    "equityReturn": -0.67,
+    "unitMoney": ""
+   },
+   {
+    "x": 1746680400000,
+    "y": 2.4089,
+    "equityReturn": 0.31,
+    "unitMoney": ""
+   },
+   {
+    "x": 1746766800000,
+    "y": 2.3542,
+    "equityReturn": -2.27,
+    "unitMoney": ""
+   },
+   {
+    "x": 1747026000000,
+    "y": 2.3643,
+    "equityReturn": 0.43,
+    "unitMoney": ""
+   },
+   {
+    "x": 1747112400000,
+    "y": 2.3696,
+    "equityReturn": 0.23,
+    "unitMoney": ""
+   },
+   {
+    "x": 1747198800000,
+    "y": 2.3554,
+    "equityReturn": -0.6,
+    "unitMoney": ""
+   },
+   {
+    "x": 1747285200000,
+    "y": 2.3828,
+    "equityReturn": 1.17,
+    "unitMoney": ""
+   },
+   {
+    "x": 1747371600000,
+    "y": 2.3995,
+    "equityReturn": 0.7,
+    "unitMoney": ""
+   },
+   {
+    "x": 1747630800000,
+    "y": 2.3846,
+    "equityReturn": -0.62,
+    "unitMoney": ""
+   },
+   {
+    "x": 1747717200000,
+    "y": 2.3681,
+    "equityReturn": -0.69,
+    "unitMoney": ""
+   },
+   {
+    "x": 1747803600000,
+    "y": 2.3869,
+    "equityReturn": 0.79,
+    "unitMoney": ""
+   },
+   {
+    "x": 1747890000000,
+    "y": 2.3484,
+    "equityReturn": -1.61,
+    "unitMoney": ""
+   },
+   {
+    "x": 1747976400000,
+    "y": 2.3408,
+    "equityReturn": -0.33,
+    "unitMoney": ""
+   },
+   {
+    "x": 1748235600000,
+    "y": 2.3256,
+    "equityReturn": -0.65,
+    "unitMoney": ""
+   },
+   {
+    "x": 1748322000000,
+    "y": 2.3282,
+    "equityReturn": 0.11,
+    "unitMoney": ""
+   },
+   {
+    "x": 1748408400000,
+    "y": 2.3344,
+    "equityReturn": 0.27,
+    "unitMoney": ""
+   },
+   {
+    "x": 1748494800000,
+    "y": 2.3362,
+    "equityReturn": 0.08,
+    "unitMoney": ""
+   },
+   {
+    "x": 1748581200000,
+    "y": 2.3659,
+    "equityReturn": 1.27,
+    "unitMoney": ""
+   },
+   {
+    "x": 1748840400000,
+    "y": 2.3726,
+    "equityReturn": 0.29,
+    "unitMoney": ""
+   },
+   {
+    "x": 1748926800000,
+    "y": 2.3653,
+    "equityReturn": -0.31,
+    "unitMoney": ""
+   },
+   {
+    "x": 1749013200000,
+    "y": 2.335,
+    "equityReturn": -1.28,
+    "unitMoney": ""
+   },
+   {
+    "x": 1749099600000,
+    "y": 2.3542,
+    "equityReturn": 0.82,
+    "unitMoney": ""
+   },
+   {
+    "x": 1749186000000,
+    "y": 2.3686,
+    "equityReturn": 0.61,
+    "unitMoney": ""
+   },
+   {
+    "x": 1749445200000,
+    "y": 2.4069,
+    "equityReturn": 1.62,
+    "unitMoney": ""
+   },
+   {
+    "x": 1749531600000,
+    "y": 2.3882,
+    "equityReturn": -0.78,
+    "unitMoney": ""
+   },
+   {
+    "x": 1749618000000,
+    "y": 2.3898,
+    "equityReturn": 0.07,
+    "unitMoney": ""
+   },
+   {
+    "x": 1749704400000,
+    "y": 2.3892,
+    "equityReturn": -0.03,
+    "unitMoney": ""
+   },
+   {
+    "x": 1749790800000,
+    "y": 2.3878,
+    "equityReturn": -0.06,
+    "unitMoney": ""
+   },
+   {
+    "x": 1750050000000,
+    "y": 2.389,
+    "equityReturn": 0.05,
+    "unitMoney": ""
+   },
+   {
+    "x": 1750136400000,
+    "y": 2.3453,
+    "equityReturn": -1.83,
+    "unitMoney": ""
+   },
+   {
+    "x": 1750222800000,
+    "y": 2.3672,
+    "equityReturn": 0.93,
+    "unitMoney": ""
+   },
+   {
+    "x": 1750309200000,
+    "y": 2.3849,
+    "equityReturn": 0.75,
+    "unitMoney": ""
+   },
+   {
+    "x": 1750395600000,
+    "y": 2.4151,
+    "equityReturn": 1.27,
+    "unitMoney": ""
+   },
+   {
+    "x": 1750654800000,
+    "y": 2.4751,
+    "equityReturn": 2.49,
+    "unitMoney": ""
+   },
+   {
+    "x": 1750741200000,
+    "y": 2.4674,
+    "equityReturn": -0.31,
+    "unitMoney": ""
+   },
+   {
+    "x": 1750827600000,
+    "y": 2.4673,
+    "equityReturn": -0.0,
+    "unitMoney": ""
+   },
+   {
+    "x": 1750914000000,
+    "y": 2.4685,
+    "equityReturn": 0.05,
+    "unitMoney": ""
+   },
+   {
+    "x": 1751000400000,
+    "y": 2.5216,
+    "equityReturn": 2.15,
+    "unitMoney": ""
+   },
+   {
+    "x": 1751259600000,
+    "y": 2.475,
+    "equityReturn": -1.85,
+    "unitMoney": ""
+   },
+   {
+    "x": 1751346000000,
+    "y": 2.489,
+    "equityReturn": 0.57,
+    "unitMoney": ""
+   },
+   {
+    "x": 1751432400000,
+    "y": 2.4501,
+    "equityReturn": -1.56,
+    "unitMoney": ""
+   },
+   {
+    "x": 1751518800000,
+    "y": 2.3822,
+    "equityReturn": -2.77,
+    "unitMoney": ""
+   },
+   {
+    "x": 1751605200000,
+    "y": 2.3307,
+    "equityReturn": -2.16,
+    "unitMoney": ""
+   },
+   {
+    "x": 1751864400000,
+    "y": 2.2965,
+    "equityReturn": -1.47,
+    "unitMoney": ""
+   },
+   {
+    "x": 1751950800000,
+    "y": 2.3241,
+    "equityReturn": 1.2,
+    "unitMoney": ""
+   },
+   {
+    "x": 1752037200000,
+    "y": 2.303,
+    "equityReturn": -0.91,
+    "unitMoney": ""
+   },
+   {
+    "x": 1752123600000,
+    "y": 2.2981,
+    "equityReturn": -0.21,
+    "unitMoney": ""
+   },
+   {
+    "x": 1752210000000,
+    "y": 2.2698,
+    "equityReturn": -1.23,
+    "unitMoney": ""
+   },
+   {
+    "x": 1752469200000,
+    "y": 2.2857,
+    "equityReturn": 0.7,
+    "unitMoney": ""
+   },
+   {
+    "x": 1752555600000,
+    "y": 2.2591,
+    "equityReturn": -1.16,
+    "unitMoney": ""
+   },
+   {
+    "x": 1752642000000,
+    "y": 2.2923,
+    "equityReturn": 1.47,
+    "unitMoney": ""
+   },
+   {
+    "x": 1752728400000,
+    "y": 2.2684,
+    "equityReturn": -1.04,
+    "unitMoney": ""
+   },
+   {
+    "x": 1752814800000,
+    "y": 2.2504,
+    "equityReturn": -0.8,
+    "unitMoney": ""
+   },
+   {
+    "x": 1753074000000,
+    "y": 2.2542,
+    "equityReturn": 0.17,
+    "unitMoney": ""
+   },
+   {
+    "x": 1753160400000,
+    "y": 2.2556,
+    "equityReturn": 0.06,
+    "unitMoney": ""
+   },
+   {
+    "x": 1753246800000,
+    "y": 2.2914,
+    "equityReturn": 1.59,
+    "unitMoney": ""
+   },
+   {
+    "x": 1753333200000,
+    "y": 2.2952,
+    "equityReturn": 0.17,
+    "unitMoney": ""
+   },
+   {
+    "x": 1753419600000,
+    "y": 2.2659,
+    "equityReturn": -1.28,
+    "unitMoney": ""
+   },
+   {
+    "x": 1753678800000,
+    "y": 2.2529,
+    "equityReturn": -0.57,
+    "unitMoney": ""
+   },
+   {
+    "x": 1753765200000,
+    "y": 2.2397,
+    "equityReturn": -0.59,
+    "unitMoney": ""
+   },
+   {
+    "x": 1753851600000,
+    "y": 2.2582,
+    "equityReturn": 0.83,
+    "unitMoney": ""
+   },
+   {
+    "x": 1753938000000,
+    "y": 2.2685,
+    "equityReturn": 0.45,
+    "unitMoney": ""
+   },
+   {
+    "x": 1754024400000,
+    "y": 2.2664,
+    "equityReturn": -0.09,
+    "unitMoney": ""
+   },
+   {
+    "x": 1754283600000,
+    "y": 2.2887,
+    "equityReturn": 0.98,
+    "unitMoney": ""
+   },
+   {
+    "x": 1754370000000,
+    "y": 2.2764,
+    "equityReturn": -0.54,
+    "unitMoney": ""
+   },
+   {
+    "x": 1754456400000,
+    "y": 2.2739,
+    "equityReturn": -0.11,
+    "unitMoney": ""
+   },
+   {
+    "x": 1754542800000,
+    "y": 2.2792,
+    "equityReturn": 0.23,
+    "unitMoney": ""
+   },
+   {
+    "x": 1754629200000,
+    "y": 2.3179,
+    "equityReturn": 1.7,
+    "unitMoney": ""
+   },
+   {
+    "x": 1754888400000,
+    "y": 2.3163,
+    "equityReturn": -0.07,
+    "unitMoney": ""
+   },
+   {
+    "x": 1754974800000,
+    "y": 2.3083,
+    "equityReturn": -0.34,
+    "unitMoney": ""
+   },
+   {
+    "x": 1755061200000,
+    "y": 2.2829,
+    "equityReturn": -1.1,
+    "unitMoney": ""
+   },
+   {
+    "x": 1755147600000,
+    "y": 2.3008,
+    "equityReturn": 0.78,
+    "unitMoney": ""
+   },
+   {
+    "x": 1755234000000,
+    "y": 2.2869,
+    "equityReturn": -0.6,
+    "unitMoney": ""
+   },
+   {
+    "x": 1755493200000,
+    "y": 2.2963,
+    "equityReturn": 0.41,
+    "unitMoney": ""
+   },
+   {
+    "x": 1755579600000,
+    "y": 2.2496,
+    "equityReturn": -2.03,
+    "unitMoney": ""
+   },
+   {
+    "x": 1755666000000,
+    "y": 2.276,
+    "equityReturn": 1.17,
+    "unitMoney": ""
+   },
+   {
+    "x": 1755752400000,
+    "y": 2.2438,
+    "equityReturn": -1.41,
+    "unitMoney": ""
+   },
+   {
+    "x": 1755838800000,
+    "y": 2.2256,
+    "equityReturn": -0.81,
+    "unitMoney": ""
+   },
+   {
+    "x": 1756098000000,
+    "y": 2.2521,
+    "equityReturn": 1.19,
+    "unitMoney": ""
+   },
+   {
+    "x": 1756184400000,
+    "y": 2.2202,
+    "equityReturn": -1.42,
+    "unitMoney": ""
+   },
+   {
+    "x": 1756270800000,
+    "y": 2.2191,
+    "equityReturn": -0.05,
+    "unitMoney": ""
+   },
+   {
+    "x": 1756357200000,
+    "y": 2.2217,
+    "equityReturn": 0.12,
+    "unitMoney": ""
+   },
+   {
+    "x": 1756443600000,
+    "y": 2.1984,
+    "equityReturn": -1.05,
+    "unitMoney": ""
+   },
+   {
+    "x": 1756702800000,
+    "y": 2.2313,
+    "equityReturn": 1.5,
+    "unitMoney": ""
+   },
+   {
+    "x": 1756789200000,
+    "y": 2.2685,
+    "equityReturn": 1.67,
+    "unitMoney": ""
+   },
+   {
+    "x": 1756875600000,
+    "y": 2.2207,
+    "equityReturn": -2.11,
+    "unitMoney": ""
+   },
+   {
+    "x": 1756962000000,
+    "y": 2.1865,
+    "equityReturn": -1.54,
+    "unitMoney": ""
+   },
+   {
+    "x": 1757048400000,
+    "y": 2.2065,
+    "equityReturn": 0.92,
+    "unitMoney": ""
+   },
+   {
+    "x": 1757307600000,
+    "y": 2.176,
+    "equityReturn": -1.38,
+    "unitMoney": ""
+   },
+   {
+    "x": 1757394000000,
+    "y": 2.1676,
+    "equityReturn": -0.39,
+    "unitMoney": ""
+   },
+   {
+    "x": 1757480400000,
+    "y": 2.1715,
+    "equityReturn": 0.18,
+    "unitMoney": ""
+   },
+   {
+    "x": 1757566800000,
+    "y": 2.1887,
+    "equityReturn": 0.79,
+    "unitMoney": ""
+   },
+   {
+    "x": 1757653200000,
+    "y": 2.1842,
+    "equityReturn": -0.21,
+    "unitMoney": ""
+   },
+   {
+    "x": 1757912400000,
+    "y": 2.1873,
+    "equityReturn": 0.14,
+    "unitMoney": ""
+   },
+   {
+    "x": 1757998800000,
+    "y": 2.1696,
+    "equityReturn": -0.81,
+    "unitMoney": ""
+   },
+   {
+    "x": 1758085200000,
+    "y": 2.2009,
+    "equityReturn": 1.44,
+    "unitMoney": ""
+   },
+   {
+    "x": 1758171600000,
+    "y": 2.1898,
+    "equityReturn": -0.5,
+    "unitMoney": ""
+   },
+   {
+    "x": 1758258000000,
+    "y": 2.1987,
+    "equityReturn": 0.41,
+    "unitMoney": ""
+   },
+   {
+    "x": 1758517200000,
+    "y": 2.1873,
+    "equityReturn": -0.52,
+    "unitMoney": ""
+   },
+   {
+    "x": 1758603600000,
+    "y": 2.1906,
+    "equityReturn": 0.15,
+    "unitMoney": ""
+   },
+   {
+    "x": 1758690000000,
+    "y": 2.1874,
+    "equityReturn": -0.15,
+    "unitMoney": ""
+   },
+   {
+    "x": 1758776400000,
+    "y": 2.1843,
+    "equityReturn": -0.14,
+    "unitMoney": ""
+   },
+   {
+    "x": 1758862800000,
+    "y": 2.161,
+    "equityReturn": -1.07,
+    "unitMoney": ""
+   },
+   {
+    "x": 1759122000000,
+    "y": 2.1805,
+    "equityReturn": 0.9,
+    "unitMoney": ""
+   },
+   {
+    "x": 1759208400000,
+    "y": 2.2149,
+    "equityReturn": 1.58,
+    "unitMoney": ""
+   },
+   {
+    "x": 1759294800000,
+    "y": 2.2216,
+    "equityReturn": 0.3,
+    "unitMoney": ""
+   },
+   {
+    "x": 1759381200000,
+    "y": 2.2401,
+    "equityReturn": 0.83,
+    "unitMoney": ""
+   },
+   {
+    "x": 1759467600000,
+    "y": 2.2614,
+    "equityReturn": 0.95,
+    "unitMoney": ""
+   },
+   {
+    "x": 1759726800000,
+    "y": 2.2851,
+    "equityReturn": 1.05,
+    "unitMoney": ""
+   },
+   {
+    "x": 1759813200000,
+    "y": 2.2935,
+    "equityReturn": 0.37,
+    "unitMoney": ""
+   },
+   {
+    "x": 1759899600000,
+    "y": 2.2996,
+    "equityReturn": 0.27,
+    "unitMoney": ""
+   },
+   {
+    "x": 1759986000000,
+    "y": 2.3221,
+    "equityReturn": 0.98,
+    "unitMoney": ""
+   },
+   {
+    "x": 1760072400000,
+    "y": 2.3247,
+    "equityReturn": 0.11,
+    "unitMoney": ""
+   },
+   {
+    "x": 1760331600000,
+    "y": 2.3009,
+    "equityReturn": -1.02,
+    "unitMoney": ""
+   },
+   {
+    "x": 1760418000000,
+    "y": 2.3023,
+    "equityReturn": 0.06,
+    "unitMoney": ""
+   },
+   {
+    "x": 1760504400000,
+    "y": 2.2558,
+    "equityReturn": -2.02,
+    "unitMoney": ""
+   },
+   {
+    "x": 1760590800000,
+    "y": 2.2565,
+    "equityReturn": 0.03,
+    "unitMoney": ""
+   },
+   {
+    "x": 1760677200000,
+    "y": 2.2675,
+    "equityReturn": 0.49,
+    "unitMoney": ""
+   },
+   {
+    "x": 1760936400000,
+    "y": 2.2988,
+    "equityReturn": 1.38,
+    "unitMoney": ""
+   },
+   {
+    "x": 1761022800000,
+    "y": 2.3034,
+    "equityReturn": 0.2,
+    "unitMoney": ""
+   },
+   {
+    "x": 1761109200000,
+    "y": 2.3275,
+    "equityReturn": 1.05,
+    "unitMoney": ""
+   },
+   {
+    "x": 1761195600000,
+    "y": 2.3283,
+    "equityReturn": 0.04,
+    "unitMoney": ""
+   },
+   {
+    "x": 1761282000000,
+    "y": 2.3032,
+    "equityReturn": -1.08,
+    "unitMoney": ""
+   },
+   {
+    "x": 1761541200000,
+    "y": 2.2687,
+    "equityReturn": -1.5,
+    "unitMoney": ""
+   },
+   {
+    "x": 1761627600000,
+    "y": 2.2456,
+    "equityReturn": -1.02,
+    "unitMoney": ""
+   },
+   {
+    "x": 1761714000000,
+    "y": 2.213,
+    "equityReturn": -1.45,
+    "unitMoney": ""
+   },
+   {
+    "x": 1761800400000,
+    "y": 2.2291,
+    "equityReturn": 0.73,
+    "unitMoney": ""
+   },
+   {
+    "x": 1761886800000,
+    "y": 2.2249,
+    "equityReturn": -0.19,
+    "unitMoney": ""
+   },
+   {
+    "x": 1762146000000,
+    "y": 2.2395,
+    "equityReturn": 0.66,
+    "unitMoney": ""
+   },
+   {
+    "x": 1762232400000,
+    "y": 2.2421,
+    "equityReturn": 0.12,
+    "unitMoney": ""
+   },
+   {
+    "x": 1762318800000,
+    "y": 2.2684,
+    "equityReturn": 1.17,
+    "unitMoney": ""
+   },
+   {
+    "x": 1762405200000,
+    "y": 2.2954,
+    "equityReturn": 1.19,
+    "unitMoney": ""
+   },
+   {
+    "x": 1762491600000,
+    "y": 2.2801,
+    "equityReturn": -0.67,
+    "unitMoney": ""
+   },
+   {
+    "x": 1762750800000,
+    "y": 2.2741,
+    "equityReturn": -0.26,
+    "unitMoney": ""
+   },
+   {
+    "x": 1762837200000,
+    "y": 2.2618,
+    "equityReturn": -0.54,
+    "unitMoney": ""
+   },
+   {
+    "x": 1762923600000,
+    "y": 2.2227,
+    "equityReturn": -1.73,
+    "unitMoney": ""
+   },
+   {
+    "x": 1763010000000,
+    "y": 2.2399,
+    "equityReturn": 0.77,
+    "unitMoney": ""
+   },
+   {
+    "x": 1763096400000,
+    "y": 2.2697,
+    "equityReturn": 1.33,
+    "unitMoney": ""
+   },
+   {
+    "x": 1763355600000,
+    "y": 2.2704,
+    "equityReturn": 0.03,
+    "unitMoney": ""
+   },
+   {
+    "x": 1763442000000,
+    "y": 2.2591,
+    "equityReturn": -0.5,
+    "unitMoney": ""
+   },
+   {
+    "x": 1763528400000,
+    "y": 2.2868,
+    "equityReturn": 1.22,
+    "unitMoney": ""
+   },
+   {
+    "x": 1763614800000,
+    "y": 2.2293,
+    "equityReturn": -2.52,
+    "unitMoney": ""
+   },
+   {
+    "x": 1763701200000,
+    "y": 2.2344,
+    "equityReturn": 0.23,
+    "unitMoney": ""
+   },
+   {
+    "x": 1763960400000,
+    "y": 2.2387,
+    "equityReturn": 0.19,
+    "unitMoney": ""
+   },
+   {
+    "x": 1764046800000,
+    "y": 2.2256,
+    "equityReturn": -0.58,
+    "unitMoney": ""
+   },
+   {
+    "x": 1764133200000,
+    "y": 2.2601,
+    "equityReturn": 1.55,
+    "unitMoney": ""
+   },
+   {
+    "x": 1764219600000,
+    "y": 2.2848,
+    "equityReturn": 1.09,
+    "unitMoney": ""
+   },
+   {
+    "x": 1764306000000,
+    "y": 2.2791,
+    "equityReturn": -0.25,
+    "unitMoney": ""
+   },
+   {
+    "x": 1764565200000,
+    "y": 2.2778,
+    "equityReturn": -0.06,
+    "unitMoney": ""
+   },
+   {
+    "x": 1764651600000,
+    "y": 2.269,
+    "equityReturn": -0.39,
+    "unitMoney": ""
+   },
+   {
+    "x": 1764738000000,
+    "y": 2.2572,
+    "equityReturn": -0.52,
+    "unitMoney": ""
+   },
+   {
+    "x": 1764824400000,
+    "y": 2.2259,
+    "equityReturn": -1.39,
+    "unitMoney": ""
+   },
+   {
+    "x": 1764910800000,
+    "y": 2.2601,
+    "equityReturn": 1.54,
+    "unitMoney": ""
+   },
+   {
+    "x": 1765170000000,
+    "y": 2.2862,
+    "equityReturn": 1.16,
+    "unitMoney": ""
+   },
+   {
+    "x": 1765256400000,
+    "y": 2.3069,
+    "equityReturn": 0.91,
+    "unitMoney": ""
+   },
+   {
+    "x": 1765342800000,
+    "y": 2.2803,
+    "equityReturn": -1.15,
+    "unitMoney": ""
+   },
+   {
+    "x": 1765429200000,
+    "y": 2.3328,
+    "equityReturn": 2.3,
+    "unitMoney": ""
+   },
+   {
+    "x": 1765515600000,
+    "y": 2.3839,
+    "equityReturn": 2.19,
+    "unitMoney": ""
+   },
+   {
+    "x": 1765774800000,
+    "y": 2.3897,
+    "equityReturn": 0.24,
+    "unitMoney": ""
+   },
+   {
+    "x": 1765861200000,
+    "y": 2.3671,
+    "equityReturn": -0.95,
+    "unitMoney": ""
+   },
+   {
+    "x": 1765947600000,
+    "y": 2.3457,
+    "equityReturn": -0.91,
+    "unitMoney": ""
+   },
+   {
+    "x": 1766034000000,
+    "y": 2.3573,
+    "equityReturn": 0.49,
+    "unitMoney": ""
+   },
+   {
+    "x": 1766120400000,
+    "y": 2.3347,
+    "equityReturn": -0.96,
+    "unitMoney": ""
+   },
+   {
+    "x": 1766379600000,
+    "y": 2.3347,
+    "equityReturn": -0.0,
+    "unitMoney": ""
+   },
+   {
+    "x": 1766466000000,
+    "y": 2.3632,
+    "equityReturn": 1.22,
+    "unitMoney": ""
+   },
+   {
+    "x": 1766552400000,
+    "y": 2.3253,
+    "equityReturn": -1.6,
+    "unitMoney": ""
+   },
+   {
+    "x": 1766638800000,
+    "y": 2.3769,
+    "equityReturn": 2.22,
+    "unitMoney": ""
+   },
+   {
+    "x": 1766725200000,
+    "y": 2.4183,
+    "equityReturn": 1.74,
+    "unitMoney": ""
+   },
+   {
+    "x": 1766984400000,
+    "y": 2.3866,
+    "equityReturn": -1.31,
+    "unitMoney": ""
+   },
+   {
+    "x": 1767070800000,
+    "y": 2.3508,
+    "equityReturn": -1.5,
+    "unitMoney": ""
+   },
+   {
+    "x": 1767157200000,
+    "y": 2.3444,
+    "equityReturn": -0.27,
+    "unitMoney": ""
+   },
+   {
+    "x": 1767243600000,
+    "y": 2.319,
+    "equityReturn": -1.09,
+    "unitMoney": ""
+   },
+   {
+    "x": 1767330000000,
+    "y": 2.3132,
+    "equityReturn": -0.25,
+    "unitMoney": ""
+   },
+   {
+    "x": 1767589200000,
+    "y": 2.2491,
+    "equityReturn": -2.77,
+    "unitMoney": ""
+   },
+   {
+    "x": 1767675600000,
+    "y": 2.2443,
+    "equityReturn": -0.21,
+    "unitMoney": ""
+   },
+   {
+    "x": 1767762000000,
+    "y": 2.2892,
+    "equityReturn": 2.0,
+    "unitMoney": ""
+   },
+   {
+    "x": 1767848400000,
+    "y": 2.2622,
+    "equityReturn": -1.18,
+    "unitMoney": ""
+   },
+   {
+    "x": 1767934800000,
+    "y": 2.2563,
+    "equityReturn": -0.26,
+    "unitMoney": ""
+   },
+   {
+    "x": 1768194000000,
+    "y": 2.2206,
+    "equityReturn": -1.58,
+    "unitMoney": ""
+   },
+   {
+    "x": 1768280400000,
+    "y": 2.2368,
+    "equityReturn": 0.73,
+    "unitMoney": ""
+   },
+   {
+    "x": 1768366800000,
+    "y": 2.2321,
+    "equityReturn": -0.21,
+    "unitMoney": ""
+   },
+   {
+    "x": 1768453200000,
+    "y": 2.2801,
+    "equityReturn": 2.15,
+    "unitMoney": ""
+   },
+   {
+    "x": 1768539600000,
+    "y": 2.2861,
+    "equityReturn": 0.26,
+    "unitMoney": ""
+   },
+   {
+    "x": 1768798800000,
+    "y": 2.2777,
+    "equityReturn": -0.37,
+    "unitMoney": ""
+   },
+   {
+    "x": 1768885200000,
+    "y": 2.2922,
+    "equityReturn": 0.64,
+    "unitMoney": ""
+   },
+   {
+    "x": 1768971600000,
+    "y": 2.2804,
+    "equityReturn": -0.51,
+    "unitMoney": ""
+   },
+   {
+    "x": 1769058000000,
+    "y": 2.248,
+    "equityReturn": -1.42,
+    "unitMoney": ""
+   },
+   {
+    "x": 1769144400000,
+    "y": 2.2562,
+    "equityReturn": 0.37,
+    "unitMoney": ""
+   },
+   {
+    "x": 1769403600000,
+    "y": 2.2527,
+    "equityReturn": -0.15,
+    "unitMoney": ""
+   },
+   {
+    "x": 1769490000000,
+    "y": 2.2576,
+    "equityReturn": 0.22,
+    "unitMoney": ""
+   },
+   {
+    "x": 1769576400000,
+    "y": 2.2677,
+    "equityReturn": 0.45,
+    "unitMoney": ""
+   },
+   {
+    "x": 1769662800000,
+    "y": 2.2559,
+    "equityReturn": -0.52,
+    "unitMoney": ""
+   },
+   {
+    "x": 1769749200000,
+    "y": 2.2671,
+    "equityReturn": 0.5,
+    "unitMoney": ""
+   },
+   {
+    "x": 1770008400000,
+    "y": 2.3108,
+    "equityReturn": 1.93,
+    "unitMoney": ""
+   },
+   {
+    "x": 1770094800000,
+    "y": 2.2838,
+    "equityReturn": -1.17,
+    "unitMoney": ""
+   },
+   {
+    "x": 1770181200000,
+    "y": 2.3278,
+    "equityReturn": 1.93,
+    "unitMoney": ""
+   },
+   {
+    "x": 1770267600000,
+    "y": 2.3225,
+    "equityReturn": -0.23,
+    "unitMoney": ""
+   },
+   {
+    "x": 1770354000000,
+    "y": 2.304,
+    "equityReturn": -0.8,
+    "unitMoney": ""
+   },
+   {
+    "x": 1770613200000,
+    "y": 2.3657,
+    "equityReturn": 2.68,
+    "unitMoney": ""
+   },
+   {
+    "x": 1770699600000,
+    "y": 2.3706,
+    "equityReturn": 0.21,
+    "unitMoney": ""
+   },
+   {
+    "x": 1770786000000,
+    "y": 2.4068,
+    "equityReturn": 1.53,
+    "unitMoney": ""
+   },
+   {
+    "x": 1770872400000,
+    "y": 2.4291,
+    "equityReturn": 0.93,
+    "unitMoney": ""
+   },
+   {
+    "x": 1770958800000,
+    "y": 2.3856,
+    "equityReturn": -1.79,
+    "unitMoney": ""
+   },
+   {
+    "x": 1771218000000,
+    "y": 2.3896,
+    "equityReturn": 0.17,
+    "unitMoney": ""
+   },
+   {
+    "x": 1771304400000,
+    "y": 2.3768,
+    "equityReturn": -0.53,
+    "unitMoney": ""
+   },
+   {
+    "x": 1771390800000,
+    "y": 2.343,
+    "equityReturn": -1.42,
+    "unitMoney": ""
+   },
+   {
+    "x": 1771477200000,
+    "y": 2.2987,
+    "equityReturn": -1.89,
+    "unitMoney": ""
+   },
+   {
+    "x": 1771563600000,
+    "y": 2.3021,
+    "equityReturn": 0.15,
+    "unitMoney": ""
+   },
+   {
+    "x": 1771822800000,
+    "y": 2.3177,
+    "equityReturn": 0.68,
+    "unitMoney": ""
+   },
+   {
+    "x": 1771909200000,
+    "y": 2.3284,
+    "equityReturn": 0.46,
+    "unitMoney": ""
+   },
+   {
+    "x": 1771995600000,
+    "y": 2.3215,
+    "equityReturn": -0.3,
+    "unitMoney": ""
+   },
+   {
+    "x": 1772082000000,
+    "y": 2.3022,
+    "equityReturn": -0.83,
+    "unitMoney": ""
+   },
+   {
+    "x": 1772168400000,
+    "y": 2.2783,
+    "equityReturn": -1.04,
+    "unitMoney": ""
+   },
+   {
+    "x": 1772427600000,
+    "y": 2.2654,
+    "equityReturn": -0.57,
+    "unitMoney": ""
+   },
+   {
+    "x": 1772514000000,
+    "y": 2.2408,
+    "equityReturn": -1.09,
+    "unitMoney": ""
+   },
+   {
+    "x": 1772600400000,
+    "y": 2.2367,
+    "equityReturn": -0.18,
+    "unitMoney": ""
+   },
+   {
+    "x": 1772686800000,
+    "y": 2.237,
+    "equityReturn": 0.01,
+    "unitMoney": ""
+   },
+   {
+    "x": 1772773200000,
+    "y": 2.216,
+    "equityReturn": -0.94,
+    "unitMoney": ""
+   },
+   {
+    "x": 1773032400000,
+    "y": 2.2112,
+    "equityReturn": -0.22,
+    "unitMoney": ""
+   },
+   {
+    "x": 1773118800000,
+    "y": 2.1937,
+    "equityReturn": -0.79,
+    "unitMoney": ""
+   },
+   {
+    "x": 1773205200000,
+    "y": 2.1944,
+    "equityReturn": 0.03,
+    "unitMoney": ""
+   },
+   {
+    "x": 1773291600000,
+    "y": 2.2073,
+    "equityReturn": 0.59,
+    "unitMoney": ""
+   },
+   {
+    "x": 1773378000000,
+    "y": 2.2124,
+    "equityReturn": 0.23,
+    "unitMoney": ""
+   },
+   {
+    "x": 1773637200000,
+    "y": 2.2246,
+    "equityReturn": 0.55,
+    "unitMoney": ""
+   },
+   {
+    "x": 1773723600000,
+    "y": 2.1854,
+    "equityReturn": -1.76,
+    "unitMoney": ""
+   },
+   {
+    "x": 1773810000000,
+    "y": 2.1772,
+    "equityReturn": -0.38,
+    "unitMoney": ""
+   },
+   {
+    "x": 1773896400000,
+    "y": 2.1846,
+    "equityReturn": 0.34,
+    "unitMoney": ""
+   },
+   {
+    "x": 1773982800000,
+    "y": 2.2006,
+    "equityReturn": 0.73,
+    "unitMoney": ""
+   },
+   {
+    "x": 1774242000000,
+    "y": 2.1631,
+    "equityReturn": -1.7,
+    "unitMoney": ""
+   },
+   {
+    "x": 1774328400000,
+    "y": 2.1676,
+    "equityReturn": 0.21,
+    "unitMoney": ""
+   },
+   {
+    "x": 1774414800000,
+    "y": 2.1969,
+    "equityReturn": 1.35,
+    "unitMoney": ""
+   },
+   {
+    "x": 1774501200000,
+    "y": 2.1934,
+    "equityReturn": -0.16,
+    "unitMoney": ""
+   },
+   {
+    "x": 1774587600000,
+    "y": 2.1919,
+    "equityReturn": -0.07,
+    "unitMoney": ""
+   },
+   {
+    "x": 1774846800000,
+    "y": 2.2035,
+    "equityReturn": 0.53,
+    "unitMoney": ""
+   },
+   {
+    "x": 1774933200000,
+    "y": 2.2102,
+    "equityReturn": 0.31,
+    "unitMoney": ""
+   },
+   {
+    "x": 1775019600000,
+    "y": 2.2272,
+    "equityReturn": 0.77,
+    "unitMoney": ""
+   },
+   {
+    "x": 1775106000000,
+    "y": 2.2298,
+    "equityReturn": 0.12,
+    "unitMoney": ""
+   },
+   {
+    "x": 1775192400000,
+    "y": 2.2343,
+    "equityReturn": 0.2,
+    "unitMoney": ""
+   },
+   {
+    "x": 1775451600000,
+    "y": 2.2161,
+    "equityReturn": -0.81,
+    "unitMoney": ""
+   },
+   {
+    "x": 1775538000000,
+    "y": 2.2128,
+    "equityReturn": -0.15,
+    "unitMoney": ""
+   },
+   {
+    "x": 1775624400000,
+    "y": 2.2438,
+    "equityReturn": 1.4,
+    "unitMoney": ""
+   },
+   {
+    "x": 1775710800000,
+    "y": 2.2396,
+    "equityReturn": -0.19,
+    "unitMoney": ""
+   },
+   {
+    "x": 1775797200000,
+    "y": 2.2363,
+    "equityReturn": -0.15,
+    "unitMoney": ""
+   },
+   {
+    "x": 1776056400000,
+    "y": 2.2252,
+    "equityReturn": -0.5,
+    "unitMoney": ""
+   },
+   {
+    "x": 1776142800000,
+    "y": 2.2451,
+    "equityReturn": 0.89,
+    "unitMoney": ""
+   },
+   {
+    "x": 1776229200000,
+    "y": 2.225,
+    "equityReturn": -0.89,
+    "unitMoney": ""
+   },
+   {
+    "x": 1776315600000,
+    "y": 2.2479,
+    "equityReturn": 1.03,
+    "unitMoney": ""
+   },
+   {
+    "x": 1776402000000,
+    "y": 2.2258,
+    "equityReturn": -0.98,
+    "unitMoney": ""
+   },
+   {
+    "x": 1776661200000,
+    "y": 2.201,
+    "equityReturn": -1.11,
+    "unitMoney": ""
+   },
+   {
+    "x": 1776747600000,
+    "y": 2.2067,
+    "equityReturn": 0.26,
+    "unitMoney": ""
+   },
+   {
+    "x": 1776834000000,
+    "y": 2.2106,
+    "equityReturn": 0.18,
+    "unitMoney": ""
+   },
+   {
+    "x": 1776920400000,
+    "y": 2.2186,
+    "equityReturn": 0.36,
+    "unitMoney": ""
+   },
+   {
+    "x": 1777006800000,
+    "y": 2.2451,
+    "equityReturn": 1.19,
+    "unitMoney": ""
+   },
+   {
+    "x": 1777266000000,
+    "y": 2.2358,
+    "equityReturn": -0.41,
+    "unitMoney": ""
+   },
+   {
+    "x": 1777352400000,
+    "y": 2.2474,
+    "equityReturn": 0.52,
+    "unitMoney": ""
+   },
+   {
+    "x": 1777438800000,
+    "y": 2.226,
+    "equityReturn": -0.95,
+    "unitMoney": ""
+   },
+   {
+    "x": 1777525200000,
+    "y": 2.2573,
+    "equityReturn": 1.41,
+    "unitMoney": ""
+   },
+   {
+    "x": 1777611600000,
+    "y": 2.2737,
+    "equityReturn": 0.73,
+    "unitMoney": ""
+   },
+   {
+    "x": 1777870800000,
+    "y": 2.2878,
+    "equityReturn": 0.62,
+    "unitMoney": ""
+   },
+   {
+    "x": 1777957200000,
+    "y": 2.2933,
+    "equityReturn": 0.24,
+    "unitMoney": ""
+   },
+   {
+    "x": 1778043600000,
+    "y": 2.2745,
+    "equityReturn": -0.82,
+    "unitMoney": ""
+   },
+   {
+    "x": 1778130000000,
+    "y": 2.2672,
+    "equityReturn": -0.32,
+    "unitMoney": ""
+   },
+   {
+    "x": 1778216400000,
+    "y": 2.2804,
+    "equityReturn": 0.58,
+    "unitMoney": ""
+   },
+   {
+    "x": 1778475600000,
+    "y": 2.2808,
+    "equityReturn": 0.02,
+    "unitMoney": ""
+   },
+   {
+    "x": 1778562000000,
+    "y": 2.2847,
+    "equityReturn": 0.17,
+    "unitMoney": ""
+   },
+   {
+    "x": 1778648400000,
+    "y": 2.2517,
+    "equityReturn": -1.44,
+    "unitMoney": ""
+   },
+   {
+    "x": 1778734800000,
+    "y": 2.257,
+    "equityReturn": 0.23,
+    "unitMoney": ""
+   },
+   {
+    "x": 1778821200000,
+    "y": 2.2408,
+    "equityReturn": -0.72,
+    "unitMoney": ""
+   },
+   {
+    "x": 1779080400000,
+    "y": 2.2152,
+    "equityReturn": -1.14,
+    "unitMoney": ""
+   },
+   {
+    "x": 1779166800000,
+    "y": 2.2123,
+    "equityReturn": -0.13,
+    "unitMoney": ""
+   },
+   {
+    "x": 1779253200000,
+    "y": 2.1684,
+    "equityReturn": -1.98,
+    "unitMoney": ""
+   },
+   {
+    "x": 1779339600000,
+    "y": 2.1857,
+    "equityReturn": 0.8,
+    "unitMoney": ""
+   },
+   {
+    "x": 1779426000000,
+    "y": 2.2068,
+    "equityReturn": 0.96,
+    "unitMoney": ""
+   },
+   {
+    "x": 1779685200000,
+    "y": 2.2063,
+    "equityReturn": -0.02,
+    "unitMoney": ""
+   },
+   {
+    "x": 1779771600000,
+    "y": 2.1833,
+    "equityReturn": -1.04,
+    "unitMoney": ""
+   },
+   {
+    "x": 1779858000000,
+    "y": 2.1616,
+    "equityReturn": -0.99,
+    "unitMoney": ""
+   },
+   {
+    "x": 1779944400000,
+    "y": 2.1588,
+    "equityReturn": -0.13,
+    "unitMoney": ""
+   },
+   {
+    "x": 1780030800000,
+    "y": 2.1027,
+    "equityReturn": -2.6,
+    "unitMoney": ""
+   },
+   {
+    "x": 1780290000000,
+    "y": 2.1076,
+    "equityReturn": 0.23,
+    "unitMoney": ""
+   },
+   {
+    "x": 1780376400000,
+    "y": 2.1236,
+    "equityReturn": 0.76,
+    "unitMoney": ""
+   },
+   {
+    "x": 1780462800000,
+    "y": 2.1172,
+    "equityReturn": -0.3,
+    "unitMoney": ""
+   },
+   {
+    "x": 1780549200000,
+    "y": 2.1066,
+    "equityReturn": -0.5,
+    "unitMoney": ""
+   },
+   {
+    "x": 1780635600000,
+    "y": 2.1115,
+    "equityReturn": 0.23,
+    "unitMoney": ""
+   },
+   {
+    "x": 1780894800000,
+    "y": 2.1203,
+    "equityReturn": 0.42,
+    "unitMoney": ""
+   },
+   {
+    "x": 1780981200000,
+    "y": 2.1463,
+    "equityReturn": 1.23,
+    "unitMoney": ""
+   },
+   {
+    "x": 1781067600000,
+    "y": 2.1475,
+    "equityReturn": 0.06,
+    "unitMoney": ""
+   },
+   {
+    "x": 1781154000000,
+    "y": 2.1322,
+    "equityReturn": -0.71,
+    "unitMoney": ""
+   },
+   {
+    "x": 1781240400000,
+    "y": 2.1223,
+    "equityReturn": -0.47,
+    "unitMoney": ""
+   },
+   {
+    "x": 1781499600000,
+    "y": 2.1273,
+    "equityReturn": 0.23,
+    "unitMoney": ""
+   },
+   {
+    "x": 1781586000000,
+    "y": 2.1641,
+    "equityReturn": 1.73,
+    "unitMoney": ""
+   },
+   {
+    "x": 1781672400000,
+    "y": 2.1574,
+    "equityReturn": -0.31,
+    "unitMoney": ""
+   },
+   {
+    "x": 1781758800000,
+    "y": 2.1335,
+    "equityReturn": -1.11,
+    "unitMoney": ""
+   },
+   {
+    "x": 1781845200000,
+    "y": 2.1141,
+    "equityReturn": -0.91,
+    "unitMoney": ""
+   },
+   {
+    "x": 1782104400000,
+    "y": 2.0666,
+    "equityReturn": -2.24,
+    "unitMoney": ""
+   },
+   {
+    "x": 1782190800000,
+    "y": 2.0748,
+    "equityReturn": 0.4,
+    "unitMoney": ""
+   },
+   {
+    "x": 1782277200000,
+    "y": 2.0448,
+    "equityReturn": -1.44,
+    "unitMoney": ""
+   },
+   {
+    "x": 1782363600000,
+    "y": 2.0181,
+    "equityReturn": -1.31,
+    "unitMoney": ""
+   },
+   {
+    "x": 1782450000000,
+    "y": 1.9754,
+    "equityReturn": -2.11,
+    "unitMoney": ""
+   },
+   {
+    "x": 1782709200000,
+    "y": 1.9521,
+    "equityReturn": -1.18,
+    "unitMoney": ""
+   },
+   {
+    "x": 1782795600000,
+    "y": 1.9649,
+    "equityReturn": 0.66,
+    "unitMoney": ""
+   },
+   {
+    "x": 1782882000000,
+    "y": 1.9376,
+    "equityReturn": -1.39,
+    "unitMoney": ""
+   },
+   {
+    "x": 1782968400000,
+    "y": 1.9014,
+    "equityReturn": -1.87,
+    "unitMoney": ""
+   },
+   {
+    "x": 1783054800000,
+    "y": 1.9058,
+    "equityReturn": 0.23,
+    "unitMoney": ""
+   },
+   {
+    "x": 1783314000000,
+    "y": 1.8994,
+    "equityReturn": -0.33,
+    "unitMoney": ""
+   },
+   {
+    "x": 1783400400000,
+    "y": 1.909,
+    "equityReturn": 0.51,
+    "unitMoney": ""
+   },
+   {
+    "x": 1783486800000,
+    "y": 1.9251,
+    "equityReturn": 0.84,
+    "unitMoney": ""
+   },
+   {
+    "x": 1783573200000,
+    "y": 1.9256,
+    "equityReturn": 0.03,
+    "unitMoney": ""
+   },
+   {
+    "x": 1783659600000,
+    "y": 1.8991,
+    "equityReturn": -1.38,
+    "unitMoney": ""
+   },
+   {
+    "x": 1783918800000,
+    "y": 1.8972,
+    "equityReturn": -0.1,
+    "unitMoney": ""
+   },
+   {
+    "x": 1784005200000,
+    "y": 1.9082,
+    "equityReturn": 0.58,
+    "unitMoney": ""
+   },
+   {
+    "x": 1784091600000,
+    "y": 1.8968,
+    "equityReturn": -0.6,
+    "unitMoney": ""
+   },
+   {
+    "x": 1784178000000,
+    "y": 1.8678,
+    "equityReturn": -1.53,
+    "unitMoney": ""
+   },
+   {
+    "x": 1784264400000,
+    "y": 1.8909,
+    "equityReturn": 1.24,
+    "unitMoney": ""
+   },
+   {
+    "x": 1784523600000,
+    "y": 1.8831,
+    "equityReturn": -0.42,
+    "unitMoney": ""
+   },
+   {
+    "x": 1784610000000,
+    "y": 1.8754,
+    "equityReturn": -0.41,
+    "unitMoney": ""
+   },
+   {
+    "x": 1784696400000,
+    "y": 1.8764,
+    "equityReturn": 0.05,
+    "unitMoney": ""
+   },
+   {
+    "x": 1784782800000,
+    "y": 1.8981,
+    "equityReturn": 1.16,
+    "unitMoney": ""
+   },
+   {
+    "x": 1784869200000,
+    "y": 1.9042,
+    "equityReturn": 0.32,
+    "unitMoney": ""
+   },
+   {
+    "x": 1785128400000,
+    "y": 1.898,
+    "equityReturn": -0.33,
+    "unitMoney": ""
+   },
+   {
+    "x": 1785214800000,
+    "y": 1.9128,
+    "equityReturn": 0.78,
+    "unitMoney": ""
+   },
+   {
+    "x": 1785301200000,
+    "y": 1.9582,
+    "equityReturn": 2.37,
+    "unitMoney": ""
+   },
+   {
+    "x": 1785387600000,
+    "y": 1.9885,
+    "equityReturn": 1.55,
+    "unitMoney": ""
+   },
+   {
+    "x": 1785474000000,
+    "y": 2.0038,
+    "equityReturn": 0.77,
+    "unitMoney": ""
+   },
+   {
+    "x": 1785733200000,
+    "y": 1.9801,
+    "equityReturn": -1.18,
+    "unitMoney": ""
+   },
+   {
+    "x": 1785819600000,
+    "y": 2.0617,
+    "equityReturn": 4.12,
+    "unitMoney": ""
+   },
+   {
+    "x": 1785906000000,
+    "y": 2.0356,
+    "equityReturn": -1.27,
+    "unitMoney": ""
+   },
+   {
+    "x": 1785992400000,
+    "y": 2.0281,
+    "equityReturn": -0.37,
+    "unitMoney": ""
+   },
+   {
+    "x": 1786078800000,
+    "y": 2.0134,
+    "equityReturn": -0.72,
+    "unitMoney": ""
+   },
+   {
+    "x": 1786338000000,
+    "y": 2.0498,
+    "equityReturn": 1.81,
+    "unitMoney": ""
+   },
+   {
+    "x": 1786424400000,
+    "y": 2.0599,
+    "equityReturn": 0.49,
+    "unitMoney": ""
+   },
+   {
+    "x": 1786510800000,
+    "y": 2.0287,
+    "equityReturn": -1.52,
+    "unitMoney": ""
+   },
+   {
+    "x": 1786597200000,
+    "y": 2.0354,
+    "equityReturn": 0.33,
+    "unitMoney": ""
+   },
+   {
+    "x": 1786683600000,
+    "y": 2.0483,
+    "equityReturn": 0.63,
+    "unitMoney": ""
+   },
+   {
+    "x": 1786942800000,
+    "y": 2.042,
+    "equityReturn": -0.31,
+    "unitMoney": ""
+   },
+   {
+    "x": 1787029200000,
+    "y": 2.0156,
+    "equityReturn": -1.29,
+    "unitMoney": ""
+   },
+   {
+    "x": 1787115600000,
+    "y": 2.0004,
+    "equityReturn": -0.75,
+    "unitMoney": ""
+   },
+   {
+    "x": 1787202000000,
+    "y": 1.9916,
+    "equityReturn": -0.44,
+    "unitMoney": ""
+   },
+   {
+    "x": 1787288400000,
+    "y": 1.9928,
+    "equityReturn": 0.06,
+    "unitMoney": ""
+   },
+   {
+    "x": 1787547600000,
+    "y": 1.9823,
+    "equityReturn": -0.53,
+    "unitMoney": ""
+   },
+   {
+    "x": 1787634000000,
+    "y": 1.9989,
+    "equityReturn": 0.84,
+    "unitMoney": ""
+   },
+   {
+    "x": 1787720400000,
+    "y": 1.979,
+    "equityReturn": -1.0,
+    "unitMoney": ""
+   },
+   {
+    "x": 1787806800000,
+    "y": 1.9424,
+    "equityReturn": -1.85,
+    "unitMoney": ""
+   },
+   {
+    "x": 1787893200000,
+    "y": 1.9275,
+    "equityReturn": -0.77,
+    "unitMoney": ""
+   },
+   {
+    "x": 1788152400000,
+    "y": 1.9565,
+    "equityReturn": 1.5,
+    "unitMoney": ""
+   },
+   {
+    "x": 1788238800000,
+    "y": 1.945,
+    "equityReturn": -0.59,
+    "unitMoney": ""
+   },
+   {
+    "x": 1788325200000,
+    "y": 1.9953,
+    "equityReturn": 2.58,
+    "unitMoney": ""
+   },
+   {
+    "x": 1788411600000,
+    "y": 2.0067,
+    "equityReturn": 0.57,
+    "unitMoney": ""
+   },
+   {
+    "x": 1788498000000,
+    "y": 1.982,
+    "equityReturn": -1.23,
+    "unitMoney": ""
+   },
+   {
+    "x": 1788757200000,
+    "y": 1.9647,
+    "equityReturn": -0.87,
+    "unitMoney": ""
+   },
+   {
+    "x": 1788843600000,
+    "y": 1.9706,
+    "equityReturn": 0.3,
+    "unitMoney": ""
+   }
+  ],
+  "acc_trend": [
+   [
+    1698210000000,
+    1.5981
+   ],
+   [
+    1698296400000,
+    1.5957
+   ],
+   [
+    1698382800000,
+    1.5944
+   ],
+   [
+    1698642000000,
+    1.6069
+   ],
+   [
+    1698728400000,
+    1.6053
+   ],
+   [
+    1698814800000,
+    1.5802
+   ],
+   [
+    1698901200000,
+    1.5864
+   ],
+   [
+    1698987600000,
+    1.5825
+   ],
+   [
+    1699246800000,
+    1.5794
+   ],
+   [
+    1699333200000,
+    1.5819
+   ],
+   [
+    1699419600000,
+    1.5864
+   ],
+   [
+    1699506000000,
+    1.6067
+   ],
+   [
+    1699592400000,
+    1.6185
+   ],
+   [
+    1699851600000,
+    1.621
+   ],
+   [
+    1699938000000,
+    1.6088
+   ],
+   [
+    1700024400000,
+    1.592
+   ],
+   [
+    1700110800000,
+    1.5968
+   ],
+   [
+    1700197200000,
+    1.6197
+   ],
+   [
+    1700456400000,
+    1.621
+   ],
+   [
+    1700542800000,
+    1.6197
+   ],
+   [
+    1700629200000,
+    1.6295
+   ],
+   [
+    1700715600000,
+    1.6048
+   ],
+   [
+    1700802000000,
+    1.6
+   ],
+   [
+    1701061200000,
+    1.6089
+   ],
+   [
+    1701147600000,
+    1.6245
+   ],
+   [
+    1701234000000,
+    1.6209
+   ],
+   [
+    1701320400000,
+    1.628
+   ],
+   [
+    1701406800000,
+    1.6329
+   ],
+   [
+    1701666000000,
+    1.6471
+   ],
+   [
+    1701752400000,
+    1.6281
+   ],
+   [
+    1701838800000,
+    1.6386
+   ],
+   [
+    1701925200000,
+    1.6127
+   ],
+   [
+    1702011600000,
+    1.5682
+   ],
+   [
+    1702270800000,
+    1.5586
+   ],
+   [
+    1702357200000,
+    1.5439
+   ],
+   [
+    1702443600000,
+    1.5589
+   ],
+   [
+    1702530000000,
+    1.5705
+   ],
+   [
+    1702616400000,
+    1.5506
+   ],
+   [
+    1702875600000,
+    1.5652
+   ],
+   [
+    1702962000000,
+    1.549
+   ],
+   [
+    1703048400000,
+    1.5481
+   ],
+   [
+    1703134800000,
+    1.5438
+   ],
+   [
+    1703221200000,
+    1.5462
+   ],
+   [
+    1703480400000,
+    1.5603
+   ],
+   [
+    1703566800000,
+    1.5715
+   ],
+   [
+    1703653200000,
+    1.5779
+   ],
+   [
+    1703739600000,
+    1.5894
+   ],
+   [
+    1703826000000,
+    1.5981
+   ],
+   [
+    1704085200000,
+    1.588
+   ],
+   [
+    1704171600000,
+    1.5764
+   ],
+   [
+    1704258000000,
+    1.5691
+   ],
+   [
+    1704344400000,
+    1.578
+   ],
+   [
+    1704430800000,
+    1.5744
+   ],
+   [
+    1704690000000,
+    1.6142
+   ],
+   [
+    1704776400000,
+    1.6007
+   ],
+   [
+    1704862800000,
+    1.5825
+   ],
+   [
+    1704949200000,
+    1.596
+   ],
+   [
+    1705035600000,
+    1.6208
+   ],
+   [
+    1705294800000,
+    1.6301
+   ],
+   [
+    1705381200000,
+    1.6452
+   ],
+   [
+    1705467600000,
+    1.6708
+   ],
+   [
+    1705554000000,
+    1.6697
+   ],
+   [
+    1705640400000,
+    1.645
+   ],
+   [
+    1705899600000,
+    1.6363
+   ],
+   [
+    1705986000000,
+    1.6535
+   ],
+   [
+    1706072400000,
+    1.6286
+   ],
+   [
+    1706158800000,
+    1.6298
+   ],
+   [
+    1706245200000,
+    1.6348
+   ],
+   [
+    1706504400000,
+    1.6299
+   ],
+   [
+    1706590800000,
+    1.6431
+   ],
+   [
+    1706677200000,
+    1.6539
+   ],
+   [
+    1706763600000,
+    1.6954
+   ],
+   [
+    1706850000000,
+    1.7072
+   ],
+   [
+    1707109200000,
+    1.6967
+   ],
+   [
+    1707195600000,
+    1.6871
+   ],
+   [
+    1707282000000,
+    1.6727
+   ],
+   [
+    1707368400000,
+    1.6903
+   ],
+   [
+    1707454800000,
+    1.6807
+   ],
+   [
+    1707714000000,
+    1.68
+   ],
+   [
+    1707800400000,
+    1.694
+   ],
+   [
+    1707886800000,
+    1.6815
+   ],
+   [
+    1707973200000,
+    1.6768
+   ],
+   [
+    1708059600000,
+    1.6445
+   ],
+   [
+    1708318800000,
+    1.6261
+   ],
+   [
+    1708405200000,
+    1.6168
+   ],
+   [
+    1708491600000,
+    1.6246
+   ],
+   [
+    1708578000000,
+    1.6459
+   ],
+   [
+    1708664400000,
+    1.6462
+   ],
+   [
+    1708923600000,
+    1.6514
+   ],
+   [
+    1709010000000,
+    1.655
+   ],
+   [
+    1709096400000,
+    1.6747
+   ],
+   [
+    1709182800000,
+    1.6913
+   ],
+   [
+    1709269200000,
+    1.6968
+   ],
+   [
+    1709528400000,
+    1.6791
+   ],
+   [
+    1709614800000,
+    1.6959
+   ],
+   [
+    1709701200000,
+    1.7034
+   ],
+   [
+    1709787600000,
+    1.7263
+   ],
+   [
+    1709874000000,
+    1.7264
+   ],
+   [
+    1710133200000,
+    1.763
+   ],
+   [
+    1710219600000,
+    1.7569
+   ],
+   [
+    1710306000000,
+    1.7874
+   ],
+   [
+    1710392400000,
+    1.7902
+   ],
+   [
+    1710478800000,
+    1.781
+   ],
+   [
+    1710738000000,
+    1.7602
+   ],
+   [
+    1710824400000,
+    1.758
+   ],
+   [
+    1710910800000,
+    1.7853
+   ],
+   [
+    1710997200000,
+    1.8015
+   ],
+   [
+    1711083600000,
+    1.8154
+   ],
+   [
+    1711342800000,
+    1.7701
+   ],
+   [
+    1711429200000,
+    1.7842
+   ],
+   [
+    1711515600000,
+    1.7954
+   ],
+   [
+    1711602000000,
+    1.7855
+   ],
+   [
+    1711688400000,
+    1.7742
+   ],
+   [
+    1711947600000,
+    1.7748
+   ],
+   [
+    1712034000000,
+    1.8081
+   ],
+   [
+    1712120400000,
+    1.7884
+   ],
+   [
+    1712206800000,
+    1.7809
+   ],
+   [
+    1712293200000,
+    1.8074
+   ],
+   [
+    1712552400000,
+    1.7995
+   ],
+   [
+    1712638800000,
+    1.7932
+   ],
+   [
+    1712725200000,
+    1.7957
+   ],
+   [
+    1712811600000,
+    1.7726
+   ],
+   [
+    1712898000000,
+    1.7774
+   ],
+   [
+    1713157200000,
+    1.7551
+   ],
+   [
+    1713243600000,
+    1.7723
+   ],
+   [
+    1713330000000,
+    1.773
+   ],
+   [
+    1713416400000,
+    1.8168
+   ],
+   [
+    1713502800000,
+    1.8229
+   ],
+   [
+    1713762000000,
+    1.8501
+   ],
+   [
+    1713848400000,
+    1.8251
+   ],
+   [
+    1713934800000,
+    1.8234
+   ],
+   [
+    1714021200000,
+    1.8303
+   ],
+   [
+    1714107600000,
+    1.865
+   ],
+   [
+    1714366800000,
+    1.8322
+   ],
+   [
+    1714453200000,
+    1.8522
+   ],
+   [
+    1714539600000,
+    1.8646
+   ],
+   [
+    1714626000000,
+    1.8958
+   ],
+   [
+    1714712400000,
+    1.9109
+   ],
+   [
+    1714971600000,
+    1.9127
+   ],
+   [
+    1715058000000,
+    1.9027
+   ],
+   [
+    1715144400000,
+    1.8781
+   ],
+   [
+    1715230800000,
+    1.8827
+   ],
+   [
+    1715317200000,
+    1.8795
+   ],
+   [
+    1715576400000,
+    1.9207
+   ],
+   [
+    1715662800000,
+    1.9089
+   ],
+   [
+    1715749200000,
+    1.9161
+   ],
+   [
+    1715835600000,
+    1.8847
+   ],
+   [
+    1715922000000,
+    1.8774
+   ],
+   [
+    1716181200000,
+    1.8833
+   ],
+   [
+    1716267600000,
+    1.9005
+   ],
+   [
+    1716354000000,
+    1.9305
+   ],
+   [
+    1716440400000,
+    1.9303
+   ],
+   [
+    1716526800000,
+    1.908
+   ],
+   [
+    1716786000000,
+    1.918
+   ],
+   [
+    1716872400000,
+    1.9293
+   ],
+   [
+    1716958800000,
+    1.9401
+   ],
+   [
+    1717045200000,
+    1.9263
+   ],
+   [
+    1717131600000,
+    1.9503
+   ],
+   [
+    1717390800000,
+    1.9528
+   ],
+   [
+    1717477200000,
+    1.9681
+   ],
+   [
+    1717563600000,
+    1.9956
+   ],
+   [
+    1717650000000,
+    2.0093
+   ],
+   [
+    1717736400000,
+    2.0162
+   ],
+   [
+    1717995600000,
+    2.0632
+   ],
+   [
+    1718082000000,
+    2.0693
+   ],
+   [
+    1718168400000,
+    2.0635
+   ],
+   [
+    1718254800000,
+    2.0667
+   ],
+   [
+    1718341200000,
+    2.1001
+   ],
+   [
+    1718600400000,
+    2.1035
+   ],
+   [
+    1718686800000,
+    2.1159
+   ],
+   [
+    1718773200000,
+    2.1436
+   ],
+   [
+    1718859600000,
+    2.1326
+   ],
+   [
+    1718946000000,
+    2.0941
+   ],
+   [
+    1719205200000,
+    2.1015
+   ],
+   [
+    1719291600000,
+    2.1074
+   ],
+   [
+    1719378000000,
+    2.0945
+   ],
+   [
+    1719464400000,
+    2.1147
+   ],
+   [
+    1719550800000,
+    2.1292
+   ],
+   [
+    1719810000000,
+    2.1074
+   ],
+   [
+    1719896400000,
+    2.1198
+   ],
+   [
+    1719982800000,
+    2.1161
+   ],
+   [
+    1720069200000,
+    2.0834
+   ],
+   [
+    1720155600000,
+    2.0942
+   ],
+   [
+    1720414800000,
+    2.0939
+   ],
+   [
+    1720501200000,
+    2.078
+   ],
+   [
+    1720587600000,
+    2.0903
+   ],
+   [
+    1720674000000,
+    2.1019
+   ],
+   [
+    1720760400000,
+    2.0897
+   ],
+   [
+    1721019600000,
+    2.0994
+   ],
+   [
+    1721106000000,
+    2.1229
+   ],
+   [
+    1721192400000,
+    2.1075
+   ],
+   [
+    1721278800000,
+    2.1168
+   ],
+   [
+    1721365200000,
+    2.1176
+   ],
+   [
+    1721624400000,
+    2.1695
+   ],
+   [
+    1721710800000,
+    2.1272
+   ],
+   [
+    1721797200000,
+    2.1437
+   ],
+   [
+    1721883600000,
+    2.1375
+   ],
+   [
+    1721970000000,
+    2.136
+   ],
+   [
+    1722229200000,
+    2.1801
+   ],
+   [
+    1722315600000,
+    2.1807
+   ],
+   [
+    1722402000000,
+    2.2336
+   ],
+   [
+    1722488400000,
+    2.2239
+   ],
+   [
+    1722574800000,
+    2.233
+   ],
+   [
+    1722834000000,
+    2.2221
+   ],
+   [
+    1722920400000,
+    2.2065
+   ],
+   [
+    1723006800000,
+    2.2088
+   ],
+   [
+    1723093200000,
+    2.2029
+   ],
+   [
+    1723179600000,
+    2.2085
+   ],
+   [
+    1723438800000,
+    2.1597
+   ],
+   [
+    1723525200000,
+    2.2066
+   ],
+   [
+    1723611600000,
+    2.2035
+   ],
+   [
+    1723698000000,
+    2.2453
+   ],
+   [
+    1723784400000,
+    2.222
+   ],
+   [
+    1724043600000,
+    2.2297
+   ],
+   [
+    1724130000000,
+    2.3058
+   ],
+   [
+    1724216400000,
+    2.2852
+   ],
+   [
+    1724302800000,
+    2.2496
+   ],
+   [
+    1724389200000,
+    2.2373
+   ],
+   [
+    1724648400000,
+    2.2494
+   ],
+   [
+    1724734800000,
+    2.2668
+   ],
+   [
+    1724821200000,
+    2.2988
+   ],
+   [
+    1724907600000,
+    2.2933
+   ],
+   [
+    1724994000000,
+    2.2549
+   ],
+   [
+    1725253200000,
+    2.2453
+   ],
+   [
+    1725339600000,
+    2.2758
+   ],
+   [
+    1725426000000,
+    2.2879
+   ],
+   [
+    1725512400000,
+    2.241
+   ],
+   [
+    1725598800000,
+    2.241
+   ],
+   [
+    1725858000000,
+    2.2752
+   ],
+   [
+    1725944400000,
+    2.3276
+   ],
+   [
+    1726030800000,
+    2.3424
+   ],
+   [
+    1726117200000,
+    2.351
+   ],
+   [
+    1726203600000,
+    2.3208
+   ],
+   [
+    1726462800000,
+    2.3008
+   ],
+   [
+    1726549200000,
+    2.3028
+   ],
+   [
+    1726635600000,
+    2.316
+   ],
+   [
+    1726722000000,
+    2.3312
+   ],
+   [
+    1726808400000,
+    2.3202
+   ],
+   [
+    1727067600000,
+    2.2925
+   ],
+   [
+    1727154000000,
+    2.2743
+   ],
+   [
+    1727240400000,
+    2.2471
+   ],
+   [
+    1727326800000,
+    2.2633
+   ],
+   [
+    1727413200000,
+    2.2083
+   ],
+   [
+    1727672400000,
+    2.2012
+   ],
+   [
+    1727758800000,
+    2.2126
+   ],
+   [
+    1727845200000,
+    2.2493
+   ],
+   [
+    1727931600000,
+    2.2518
+   ],
+   [
+    1728018000000,
+    2.2767
+   ],
+   [
+    1728277200000,
+    2.2678
+   ],
+   [
+    1728363600000,
+    2.2506
+   ],
+   [
+    1728450000000,
+    2.2352
+   ],
+   [
+    1728536400000,
+    2.2724
+   ],
+   [
+    1728622800000,
+    2.2973
+   ],
+   [
+    1728882000000,
+    2.3101
+   ],
+   [
+    1728968400000,
+    2.393
+   ],
+   [
+    1729054800000,
+    2.393
+   ],
+   [
+    1729141200000,
+    2.4097
+   ],
+   [
+    1729227600000,
+    2.4185
+   ],
+   [
+    1729486800000,
+    2.4137
+   ],
+   [
+    1729573200000,
+    2.4742
+   ],
+   [
+    1729659600000,
+    2.5149
+   ],
+   [
+    1729746000000,
+    2.4783
+   ],
+   [
+    1729832400000,
+    2.4686
+   ],
+   [
+    1730091600000,
+    2.4808
+   ],
+   [
+    1730178000000,
+    2.5024
+   ],
+   [
+    1730264400000,
+    2.4673
+   ],
+   [
+    1730350800000,
+    2.4088
+   ],
+   [
+    1730437200000,
+    2.3607
+   ],
+   [
+    1730696400000,
+    2.3598
+   ],
+   [
+    1730782800000,
+    2.3581
+   ],
+   [
+    1730869200000,
+    2.3676
+   ],
+   [
+    1730955600000,
+    2.349
+   ],
+   [
+    1731042000000,
+    2.3192
+   ],
+   [
+    1731301200000,
+    2.27
+   ],
+   [
+    1731387600000,
+    2.2788
+   ],
+   [
+    1731474000000,
+    2.2886
+   ],
+   [
+    1731560400000,
+    2.3137
+   ],
+   [
+    1731646800000,
+    2.3341
+   ],
+   [
+    1731906000000,
+    2.3302
+   ],
+   [
+    1731992400000,
+    2.3646
+   ],
+   [
+    1732078800000,
+    2.362
+   ],
+   [
+    1732165200000,
+    2.3462
+   ],
+   [
+    1732251600000,
+    2.334
+   ],
+   [
+    1732510800000,
+    2.3203
+   ],
+   [
+    1732597200000,
+    2.2675
+   ],
+   [
+    1732683600000,
+    2.2721
+   ],
+   [
+    1732770000000,
+    2.279
+   ],
+   [
+    1732856400000,
+    2.271
+   ],
+   [
+    1733115600000,
+    2.2545
+   ],
+   [
+    1733202000000,
+    2.2643
+   ],
+   [
+    1733288400000,
+    2.3066
+   ],
+   [
+    1733374800000,
+    2.3084
+   ],
+   [
+    1733461200000,
+    2.2967
+   ],
+   [
+    1733720400000,
+    2.283
+   ],
+   [
+    1733806800000,
+    2.2821
+   ],
+   [
+    1733893200000,
+    2.2521
+   ],
+   [
+    1733979600000,
+    2.2499
+   ],
+   [
+    1734066000000,
+    2.2522
+   ],
+   [
+    1734325200000,
+    2.2973
+   ],
+   [
+    1734411600000,
+    2.3212
+   ],
+   [
+    1734498000000,
+    2.3476
+   ],
+   [
+    1734584400000,
+    2.3306
+   ],
+   [
+    1734670800000,
+    2.3481
+   ],
+   [
+    1734930000000,
+    2.3204
+   ],
+   [
+    1735016400000,
+    2.329
+   ],
+   [
+    1735102800000,
+    2.3402
+   ],
+   [
+    1735189200000,
+    2.3219
+   ],
+   [
+    1735275600000,
+    2.3723
+   ],
+   [
+    1735534800000,
+    2.3875
+   ],
+   [
+    1735621200000,
+    2.3399
+   ],
+   [
+    1735707600000,
+    2.3545
+   ],
+   [
+    1735794000000,
+    2.3451
+   ],
+   [
+    1735880400000,
+    2.346
+   ],
+   [
+    1736139600000,
+    2.3585
+   ],
+   [
+    1736226000000,
+    2.3692
+   ],
+   [
+    1736312400000,
+    2.3185
+   ],
+   [
+    1736398800000,
+    2.2907
+   ],
+   [
+    1736485200000,
+    2.3104
+   ],
+   [
+    1736744400000,
+    2.3433
+   ],
+   [
+    1736830800000,
+    2.3917
+   ],
+   [
+    1736917200000,
+    2.4386
+   ],
+   [
+    1737003600000,
+    2.386
+   ],
+   [
+    1737090000000,
+    2.4064
+   ],
+   [
+    1737349200000,
+    2.3581
+   ],
+   [
+    1737435600000,
+    2.3995
+   ],
+   [
+    1737522000000,
+    2.4069
+   ],
+   [
+    1737608400000,
+    2.3785
+   ],
+   [
+    1737694800000,
+    2.4303
+   ],
+   [
+    1737954000000,
+    2.4479
+   ],
+   [
+    1738040400000,
+    2.3994
+   ],
+   [
+    1738126800000,
+    2.4078
+   ],
+   [
+    1738213200000,
+    2.3899
+   ],
+   [
+    1738299600000,
+    2.3936
+   ],
+   [
+    1738558800000,
+    2.3826
+   ],
+   [
+    1738645200000,
+    2.4184
+   ],
+   [
+    1738731600000,
+    2.3826
+   ],
+   [
+    1738818000000,
+    2.3915
+   ],
+   [
+    1738904400000,
+    2.4386
+   ],
+   [
+    1739163600000,
+    2.418
+   ],
+   [
+    1739250000000,
+    2.4243
+   ],
+   [
+    1739336400000,
+    2.4304
+   ],
+   [
+    1739422800000,
+    2.4134
+   ],
+   [
+    1739509200000,
+    2.4309
+   ],
+   [
+    1739768400000,
+    2.4343
+   ],
+   [
+    1739854800000,
+    2.4107
+   ],
+   [
+    1739941200000,
+    2.4569
+   ],
+   [
+    1740027600000,
+    2.4785
+   ],
+   [
+    1740114000000,
+    2.475
+   ],
+   [
+    1740373200000,
+    2.4591
+   ],
+   [
+    1740459600000,
+    2.4394
+   ],
+   [
+    1740546000000,
+    2.4723
+   ],
+   [
+    1740632400000,
+    2.4693
+   ],
+   [
+    1740718800000,
+    2.4823
+   ],
+   [
+    1740978000000,
+    2.4783
+   ],
+   [
+    1741064400000,
+    2.4955
+   ],
+   [
+    1741150800000,
+    2.4933
+   ],
+   [
+    1741237200000,
+    2.5145
+   ],
+   [
+    1741323600000,
+    2.5105
+   ],
+   [
+    1741582800000,
+    2.5336
+   ],
+   [
+    1741669200000,
+    2.5527
+   ],
+   [
+    1741755600000,
+    2.5504
+   ],
+   [
+    1741842000000,
+    2.5279
+   ],
+   [
+    1741928400000,
+    2.5035
+   ],
+   [
+    1742187600000,
+    2.4846
+   ],
+   [
+    1742274000000,
+    2.4594
+   ],
+   [
+    1742360400000,
+    2.483
+   ],
+   [
+    1742446800000,
+    2.4827
+   ],
+   [
+    1742533200000,
+    2.5252
+   ],
+   [
+    1742792400000,
+    2.5875
+   ],
+   [
+    1742878800000,
+    2.5891
+   ],
+   [
+    1742965200000,
+    2.5473
+   ],
+   [
+    1743051600000,
+    2.5379
+   ],
+   [
+    1743138000000,
+    2.5368
+   ],
+   [
+    1743397200000,
+    2.4974
+   ],
+   [
+    1743483600000,
+    2.4916
+   ],
+   [
+    1743570000000,
+    2.5001
+   ],
+   [
+    1743656400000,
+    2.4888
+   ],
+   [
+    1743742800000,
+    2.4693
+   ],
+   [
+    1744002000000,
+    2.4502
+   ],
+   [
+    1744088400000,
+    2.4978
+   ],
+   [
+    1744174800000,
+    2.4944
+   ],
+   [
+    1744261200000,
+    2.4732
+   ],
+   [
+    1744347600000,
+    2.4643
+   ],
+   [
+    1744606800000,
+    2.4903
+   ],
+   [
+    1744693200000,
+    2.473
+   ],
+   [
+    1744779600000,
+    2.4866
+   ],
+   [
+    1744866000000,
+    2.5068
+   ],
+   [
+    1744952400000,
+    2.5277
+   ],
+   [
+    1745211600000,
+    2.5663
+   ],
+   [
+    1745298000000,
+    2.5522
+   ],
+   [
+    1745384400000,
+    2.584
+   ],
+   [
+    1745470800000,
+    2.5631
+   ],
+   [
+    1745557200000,
+    2.5532
+   ],
+   [
+    1745816400000,
+    2.5867
+   ],
+   [
+    1745902800000,
+    2.6103
+   ],
+   [
+    1745989200000,
+    2.6113
+   ],
+   [
+    1746075600000,
+    2.5791
+   ],
+   [
+    1746162000000,
+    2.5955
+   ],
+   [
+    1746421200000,
+    2.579
+   ],
+   [
+    1746507600000,
+    2.5545
+   ],
+   [
+    1746594000000,
+    2.5378
+   ],
+   [
+    1746680400000,
+    2.5454
+   ],
+   [
+    1746766800000,
+    2.4887
+   ],
+   [
+    1747026000000,
+    2.4992
+   ],
+   [
+    1747112400000,
+    2.5047
+   ],
+   [
+    1747198800000,
+    2.49
+   ],
+   [
+    1747285200000,
+    2.5184
+   ],
+   [
+    1747371600000,
+    2.5357
+   ],
+   [
+    1747630800000,
+    2.5202
+   ],
+   [
+    1747717200000,
+    2.5031
+   ],
+   [
+    1747803600000,
+    2.5226
+   ],
+   [
+    1747890000000,
+    2.4827
+   ],
+   [
+    1747976400000,
+    2.4748
+   ],
+   [
+    1748235600000,
+    2.459
+   ],
+   [
+    1748322000000,
+    2.4617
+   ],
+   [
+    1748408400000,
+    2.4681
+   ],
+   [
+    1748494800000,
+    2.47
+   ],
+   [
+    1748581200000,
+    2.5008
+   ],
+   [
+    1748840400000,
+    2.5078
+   ],
+   [
+    1748926800000,
+    2.5003
+   ],
+   [
+    1749013200000,
+    2.4689
+   ],
+   [
+    1749099600000,
+    2.4888
+   ],
+   [
+    1749186000000,
+    2.5037
+   ],
+   [
+    1749445200000,
+    2.5433
+   ],
+   [
+    1749531600000,
+    2.5239
+   ],
+   [
+    1749618000000,
+    2.5255
+   ],
+   [
+    1749704400000,
+    2.5248
+   ],
+   [
+    1749790800000,
+    2.5234
+   ],
+   [
+    1750050000000,
+    2.5246
+   ],
+   [
+    1750136400000,
+    2.4793
+   ],
+   [
+    1750222800000,
+    2.502
+   ],
+   [
+    1750309200000,
+    2.5203
+   ],
+   [
+    1750395600000,
+    2.5516
+   ],
+   [
+    1750654800000,
+    2.6137
+   ],
+   [
+    1750741200000,
+    2.6058
+   ],
+   [
+    1750827600000,
+    2.6057
+   ],
+   [
+    1750914000000,
+    2.6069
+   ],
+   [
+    1751000400000,
+    2.6618
+   ],
+   [
+    1751259600000,
+    2.6136
+   ],
+   [
+    1751346000000,
+    2.6281
+   ],
+   [
+    1751432400000,
+    2.5878
+   ],
+   [
+    1751518800000,
+    2.5175
+   ],
+   [
+    1751605200000,
+    2.4641
+   ],
+   [
+    1751864400000,
+    2.4287
+   ],
+   [
+    1751950800000,
+    2.4573
+   ],
+   [
+    1752037200000,
+    2.4354
+   ],
+   [
+    1752123600000,
+    2.4304
+   ],
+   [
+    1752210000000,
+    2.4011
+   ],
+   [
+    1752469200000,
+    2.4176
+   ],
+   [
+    1752555600000,
+    2.3901
+   ],
+   [
+    1752642000000,
+    2.4246
+   ],
+   [
+    1752728400000,
+    2.3998
+   ],
+   [
+    1752814800000,
+    2.3811
+   ],
+   [
+    1753074000000,
+    2.3851
+   ],
+   [
+    1753160400000,
+    2.3866
+   ],
+   [
+    1753246800000,
+    2.4237
+   ],
+   [
+    1753333200000,
+    2.4277
+   ],
+   [
+    1753419600000,
+    2.3973
+   ],
+   [
+    1753678800000,
+    2.3838
+   ],
+   [
+    1753765200000,
+    2.3701
+   ],
+   [
+    1753851600000,
+    2.3893
+   ],
+   [
+    1753938000000,
+    2.3999
+   ],
+   [
+    1754024400000,
+    2.3977
+   ],
+   [
+    1754283600000,
+    2.4208
+   ],
+   [
+    1754370000000,
+    2.408
+   ],
+   [
+    1754456400000,
+    2.4054
+   ],
+   [
+    1754542800000,
+    2.4109
+   ],
+   [
+    1754629200000,
+    2.4511
+   ],
+   [
+    1754888400000,
+    2.4494
+   ],
+   [
+    1754974800000,
+    2.4411
+   ],
+   [
+    1755061200000,
+    2.4148
+   ],
+   [
+    1755147600000,
+    2.4333
+   ],
+   [
+    1755234000000,
+    2.4189
+   ],
+   [
+    1755493200000,
+    2.4286
+   ],
+   [
+    1755579600000,
+    2.3802
+   ],
+   [
+    1755666000000,
+    2.4075
+   ],
+   [
+    1755752400000,
+    2.3742
+   ],
+   [
+    1755838800000,
+    2.3554
+   ],
+   [
+    1756098000000,
+    2.3828
+   ],
+   [
+    1756184400000,
+    2.3497
+   ],
+   [
+    1756270800000,
+    2.3486
+   ],
+   [
+    1756357200000,
+    2.3513
+   ],
+   [
+    1756443600000,
+    2.3271
+   ],
+   [
+    1756702800000,
+    2.3613
+   ],
+   [
+    1756789200000,
+    2.3999
+   ],
+   [
+    1756875600000,
+    2.3503
+   ],
+   [
+    1756962000000,
+    2.3148
+   ],
+   [
+    1757048400000,
+    2.3356
+   ],
+   [
+    1757307600000,
+    2.304
+   ],
+   [
+    1757394000000,
+    2.2953
+   ],
+   [
+    1757480400000,
+    2.2993
+   ],
+   [
+    1757566800000,
+    2.3171
+   ],
+   [
+    1757653200000,
+    2.3124
+   ],
+   [
+    1757912400000,
+    2.3156
+   ],
+   [
+    1757998800000,
+    2.2973
+   ],
+   [
+    1758085200000,
+    2.3298
+   ],
+   [
+    1758171600000,
+    2.3183
+   ],
+   [
+    1758258000000,
+    2.3275
+   ],
+   [
+    1758517200000,
+    2.3156
+   ],
+   [
+    1758603600000,
+    2.3191
+   ],
+   [
+    1758690000000,
+    2.3158
+   ],
+   [
+    1758776400000,
+    2.3126
+   ],
+   [
+    1758862800000,
+    2.2884
+   ],
+   [
+    1759122000000,
+    2.3087
+   ],
+   [
+    1759208400000,
+    2.3444
+   ],
+   [
+    1759294800000,
+    2.3513
+   ],
+   [
+    1759381200000,
+    2.3705
+   ],
+   [
+    1759467600000,
+    2.3925
+   ],
+   [
+    1759726800000,
+    2.417
+   ],
+   [
+    1759813200000,
+    2.4257
+   ],
+   [
+    1759899600000,
+    2.4321
+   ],
+   [
+    1759986000000,
+    2.4554
+   ],
+   [
+    1760072400000,
+    2.4581
+   ],
+   [
+    1760331600000,
+    2.4335
+   ],
+   [
+    1760418000000,
+    2.435
+   ],
+   [
+    1760504400000,
+    2.3868
+   ],
+   [
+    1760590800000,
+    2.3875
+   ],
+   [
+    1760677200000,
+    2.3989
+   ],
+   [
+    1760936400000,
+    2.4314
+   ],
+   [
+    1761022800000,
+    2.4362
+   ],
+   [
+    1761109200000,
+    2.4612
+   ],
+   [
+    1761195600000,
+    2.4621
+   ],
+   [
+    1761282000000,
+    2.4361
+   ],
+   [
+    1761541200000,
+    2.4003
+   ],
+   [
+    1761627600000,
+    2.3763
+   ],
+   [
+    1761714000000,
+    2.3425
+   ],
+   [
+    1761800400000,
+    2.3592
+   ],
+   [
+    1761886800000,
+    2.3548
+   ],
+   [
+    1762146000000,
+    2.37
+   ],
+   [
+    1762232400000,
+    2.3727
+   ],
+   [
+    1762318800000,
+    2.4
+   ],
+   [
+    1762405200000,
+    2.428
+   ],
+   [
+    1762491600000,
+    2.4122
+   ],
+   [
+    1762750800000,
+    2.406
+   ],
+   [
+    1762837200000,
+    2.3932
+   ],
+   [
+    1762923600000,
+    2.3527
+   ],
+   [
+    1763010000000,
+    2.3705
+   ],
+   [
+    1763096400000,
+    2.4014
+   ],
+   [
+    1763355600000,
+    2.4021
+   ],
+   [
+    1763442000000,
+    2.3903
+   ],
+   [
+    1763528400000,
+    2.419
+   ],
+   [
+    1763614800000,
+    2.3594
+   ],
+   [
+    1763701200000,
+    2.3647
+   ],
+   [
+    1763960400000,
+    2.3692
+   ],
+   [
+    1764046800000,
+    2.3556
+   ],
+   [
+    1764133200000,
+    2.3914
+   ],
+   [
+    1764219600000,
+    2.417
+   ],
+   [
+    1764306000000,
+    2.4111
+   ],
+   [
+    1764565200000,
+    2.4097
+   ],
+   [
+    1764651600000,
+    2.4006
+   ],
+   [
+    1764738000000,
+    2.3884
+   ],
+   [
+    1764824400000,
+    2.3559
+   ],
+   [
+    1764910800000,
+    2.3914
+   ],
+   [
+    1765170000000,
+    2.4185
+   ],
+   [
+    1765256400000,
+    2.44
+   ],
+   [
+    1765342800000,
+    2.4124
+   ],
+   [
+    1765429200000,
+    2.4668
+   ],
+   [
+    1765515600000,
+    2.5198
+   ],
+   [
+    1765774800000,
+    2.5258
+   ],
+   [
+    1765861200000,
+    2.5024
+   ],
+   [
+    1765947600000,
+    2.4802
+   ],
+   [
+    1766034000000,
+    2.4922
+   ],
+   [
+    1766120400000,
+    2.4688
+   ],
+   [
+    1766379600000,
+    2.4688
+   ],
+   [
+    1766466000000,
+    2.4984
+   ],
+   [
+    1766552400000,
+    2.4592
+   ],
+   [
+    1766638800000,
+    2.5127
+   ],
+   [
+    1766725200000,
+    2.5556
+   ],
+   [
+    1766984400000,
+    2.5228
+   ],
+   [
+    1767070800000,
+    2.4857
+   ],
+   [
+    1767157200000,
+    2.4791
+   ],
+   [
+    1767243600000,
+    2.4527
+   ],
+   [
+    1767330000000,
+    2.4467
+   ],
+   [
+    1767589200000,
+    2.3802
+   ],
+   [
+    1767675600000,
+    2.3753
+   ],
+   [
+    1767762000000,
+    2.4218
+   ],
+   [
+    1767848400000,
+    2.3938
+   ],
+   [
+    1767934800000,
+    2.3877
+   ],
+   [
+    1768194000000,
+    2.3506
+   ],
+   [
+    1768280400000,
+    2.3675
+   ],
+   [
+    1768366800000,
+    2.3627
+   ],
+   [
+    1768453200000,
+    2.4125
+   ],
+   [
+    1768539600000,
+    2.4187
+   ],
+   [
+    1768798800000,
+    2.41
+   ],
+   [
+    1768885200000,
+    2.425
+   ],
+   [
+    1768971600000,
+    2.4128
+   ],
+   [
+    1769058000000,
+    2.3792
+   ],
+   [
+    1769144400000,
+    2.3877
+   ],
+   [
+    1769403600000,
+    2.3841
+   ],
+   [
+    1769490000000,
+    2.3892
+   ],
+   [
+    1769576400000,
+    2.3996
+   ],
+   [
+    1769662800000,
+    2.3874
+   ],
+   [
+    1769749200000,
+    2.399
+   ],
+   [
+    1770008400000,
+    2.4443
+   ],
+   [
+    1770094800000,
+    2.4163
+   ],
+   [
+    1770181200000,
+    2.4619
+   ],
+   [
+    1770267600000,
+    2.4564
+   ],
+   [
+    1770354000000,
+    2.4372
+   ],
+   [
+    1770613200000,
+    2.5012
+   ],
+   [
+    1770699600000,
+    2.5062
+   ],
+   [
+    1770786000000,
+    2.5437
+   ],
+   [
+    1770872400000,
+    2.5668
+   ],
+   [
+    1770958800000,
+    2.5217
+   ],
+   [
+    1771218000000,
+    2.5259
+   ],
+   [
+    1771304400000,
+    2.5127
+   ],
+   [
+    1771390800000,
+    2.4776
+   ],
+   [
+    1771477200000,
+    2.4317
+   ],
+   [
+    1771563600000,
+    2.4352
+   ],
+   [
+    1771822800000,
+    2.4514
+   ],
+   [
+    1771909200000,
+    2.4625
+   ],
+   [
+    1771995600000,
+    2.4554
+   ],
+   [
+    1772082000000,
+    2.4354
+   ],
+   [
+    1772168400000,
+    2.4106
+   ],
+   [
+    1772427600000,
+    2.3972
+   ],
+   [
+    1772514000000,
+    2.3717
+   ],
+   [
+    1772600400000,
+    2.3674
+   ],
+   [
+    1772686800000,
+    2.3677
+   ],
+   [
+    1772773200000,
+    2.3459
+   ],
+   [
+    1773032400000,
+    2.3409
+   ],
+   [
+    1773118800000,
+    2.3228
+   ],
+   [
+    1773205200000,
+    2.3235
+   ],
+   [
+    1773291600000,
+    2.3369
+   ],
+   [
+    1773378000000,
+    2.3422
+   ],
+   [
+    1773637200000,
+    2.3548
+   ],
+   [
+    1773723600000,
+    2.3142
+   ],
+   [
+    1773810000000,
+    2.3057
+   ],
+   [
+    1773896400000,
+    2.3133
+   ],
+   [
+    1773982800000,
+    2.33
+   ],
+   [
+    1774242000000,
+    2.2911
+   ],
+   [
+    1774328400000,
+    2.2958
+   ],
+   [
+    1774414800000,
+    2.3262
+   ],
+   [
+    1774501200000,
+    2.3226
+   ],
+   [
+    1774587600000,
+    2.3211
+   ],
+   [
+    1774846800000,
+    2.3331
+   ],
+   [
+    1774933200000,
+    2.3401
+   ],
+   [
+    1775019600000,
+    2.3578
+   ],
+   [
+    1775106000000,
+    2.3605
+   ],
+   [
+    1775192400000,
+    2.3652
+   ],
+   [
+    1775451600000,
+    2.3463
+   ],
+   [
+    1775538000000,
+    2.3429
+   ],
+   [
+    1775624400000,
+    2.3751
+   ],
+   [
+    1775710800000,
+    2.3708
+   ],
+   [
+    1775797200000,
+    2.3674
+   ],
+   [
+    1776056400000,
+    2.3558
+   ],
+   [
+    1776142800000,
+    2.3764
+   ],
+   [
+    1776229200000,
+    2.3556
+   ],
+   [
+    1776315600000,
+    2.3793
+   ],
+   [
+    1776402000000,
+    2.3564
+   ],
+   [
+    1776661200000,
+    2.3307
+   ],
+   [
+    1776747600000,
+    2.3367
+   ],
+   [
+    1776834000000,
+    2.3408
+   ],
+   [
+    1776920400000,
+    2.3491
+   ],
+   [
+    1777006800000,
+    2.3766
+   ],
+   [
+    1777266000000,
+    2.367
+   ],
+   [
+    1777352400000,
+    2.379
+   ],
+   [
+    1777438800000,
+    2.3568
+   ],
+   [
+    1777525200000,
+    2.3893
+   ],
+   [
+    1777611600000,
+    2.4063
+   ],
+   [
+    1777870800000,
+    2.4209
+   ],
+   [
+    1777957200000,
+    2.4266
+   ],
+   [
+    1778043600000,
+    2.4071
+   ],
+   [
+    1778130000000,
+    2.3996
+   ],
+   [
+    1778216400000,
+    2.4133
+   ],
+   [
+    1778475600000,
+    2.4137
+   ],
+   [
+    1778562000000,
+    2.4178
+   ],
+   [
+    1778648400000,
+    2.3836
+   ],
+   [
+    1778734800000,
+    2.3891
+   ],
+   [
+    1778821200000,
+    2.3723
+   ],
+   [
+    1779080400000,
+    2.3457
+   ],
+   [
+    1779166800000,
+    2.3427
+   ],
+   [
+    1779253200000,
+    2.2972
+   ],
+   [
+    1779339600000,
+    2.3151
+   ],
+   [
+    1779426000000,
+    2.337
+   ],
+   [
+    1779685200000,
+    2.3365
+   ],
+   [
+    1779771600000,
+    2.3126
+   ],
+   [
+    1779858000000,
+    2.2901
+   ],
+   [
+    1779944400000,
+    2.2872
+   ],
+   [
+    1780030800000,
+    2.2289
+   ],
+   [
+    1780290000000,
+    2.234
+   ],
+   [
+    1780376400000,
+    2.2506
+   ],
+   [
+    1780462800000,
+    2.2439
+   ],
+   [
+    1780549200000,
+    2.2329
+   ],
+   [
+    1780635600000,
+    2.238
+   ],
+   [
+    1780894800000,
+    2.2472
+   ],
+   [
+    1780981200000,
+    2.2742
+   ],
+   [
+    1781067600000,
+    2.2755
+   ],
+   [
+    1781154000000,
+    2.2596
+   ],
+   [
+    1781240400000,
+    2.2493
+   ],
+   [
+    1781499600000,
+    2.2545
+   ],
+   [
+    1781586000000,
+    2.2927
+   ],
+   [
+    1781672400000,
+    2.2857
+   ],
+   [
+    1781758800000,
+    2.2609
+   ],
+   [
+    1781845200000,
+    2.2407
+   ],
+   [
+    1782104400000,
+    2.1914
+   ],
+   [
+    1782190800000,
+    2.1999
+   ],
+   [
+    1782277200000,
+    2.1688
+   ],
+   [
+    1782363600000,
+    2.1411
+   ],
+   [
+    1782450000000,
+    2.0967
+   ],
+   [
+    1782709200000,
+    2.0725
+   ],
+   [
+    1782795600000,
+    2.0858
+   ],
+   [
+    1782882000000,
+    2.0574
+   ],
+   [
+    1782968400000,
+    2.0198
+   ],
+   [
+    1783054800000,
+    2.0244
+   ],
+   [
+    1783314000000,
+    2.0178
+   ],
+   [
+    1783400400000,
+    2.0278
+   ],
+   [
+    1783486800000,
+    2.0445
+   ],
+   [
+    1783573200000,
+    2.0451
+   ],
+   [
+    1783659600000,
+    2.0175
+   ],
+   [
+    1783918800000,
+    2.0156
+   ],
+   [
+    1784005200000,
+    2.0271
+   ],
+   [
+    1784091600000,
+    2.0152
+   ],
+   [
+    1784178000000,
+    1.985
+   ],
+   [
+    1784264400000,
+    2.0091
+   ],
+   [
+    1784523600000,
+    2.0009
+   ],
+   [
+    1784610000000,
+    1.9929
+   ],
+   [
+    1784696400000,
+    1.994
+   ],
+   [
+    1784782800000,
+    2.0166
+   ],
+   [
+    1784869200000,
+    2.023
+   ],
+   [
+    1785128400000,
+    2.0165
+   ],
+   [
+    1785214800000,
+    2.0319
+   ],
+   [
+    1785301200000,
+    2.0792
+   ],
+   [
+    1785387600000,
+    2.1107
+   ],
+   [
+    1785474000000,
+    2.1266
+   ],
+   [
+    1785733200000,
+    2.1019
+   ],
+   [
+    1785819600000,
+    2.1868
+   ],
+   [
+    1785906000000,
+    2.1596
+   ],
+   [
+    1785992400000,
+    2.1518
+   ],
+   [
+    1786078800000,
+    2.1365
+   ],
+   [
+    1786338000000,
+    2.1743
+   ],
+   [
+    1786424400000,
+    2.1848
+   ],
+   [
+    1786510800000,
+    2.1523
+   ],
+   [
+    1786597200000,
+    2.1592
+   ],
+   [
+    1786683600000,
+    2.1726
+   ],
+   [
+    1786942800000,
+    2.166
+   ],
+   [
+    1787029200000,
+    2.1386
+   ],
+   [
+    1787115600000,
+    2.1228
+   ],
+   [
+    1787202000000,
+    2.1137
+   ],
+   [
+    1787288400000,
+    2.115
+   ],
+   [
+    1787547600000,
+    2.104
+   ],
+   [
+    1787634000000,
+    2.1213
+   ],
+   [
+    1787720400000,
+    2.1006
+   ],
+   [
+    1787806800000,
+    2.0626
+   ],
+   [
+    1787893200000,
+    2.0471
+   ],
+   [
+    1788152400000,
+    2.0773
+   ],
+   [
+    1788238800000,
+    2.0654
+   ],
+   [
+    1788325200000,
+    2.1177
+   ],
+   [
+    1788411600000,
+    2.1296
+   ],
+   [
+    1788498000000,
+    2.1039
+   ],
+   [
+    1788757200000,
+    2.0859
+   ],
+   [
+    1788843600000,
+    2.0921
+   ]
+  ],
+  "current_manager": [
+   {
+    "id": 80000001,
+    "name": "张三",
+    "workTime": "2015-01-10",
+    "fundSize": "380.26亿",
+    "fundCompany": "样例基金管理有限公司"
+   }
+  ],
+  "performance_evaluation": [],
+  "scale_history": [
+   {
+    "x": 1743138000000,
+    "y": 126
+   },
+   {
+    "x": 1751086800000,
+    "y": 132
+   },
+   {
+    "x": 1759035600000,
+    "y": 138
+   },
+   {
+    "x": 1766898000000,
+    "y": 144
+   },
+   {
+    "x": 1774674000000,
+    "y": 134
+   },
+   {
+    "x": 1782622800000,
+    "y": 142
+   },
+   {
+    "x": 1790571600000,
+    "y": 150
+   },
+   {
+    "x": 1798434000000,
+    "y": 158
+   }
+  ],
+  "person_hold": [
+   {
+    "x": 1767157200000,
+    "y": 0.85
+   },
+   {
+    "x": 1782795600000,
+    "y": 0.62
+   }
+  ],
+  "asset_allocation": [],
+  "positions_estimate": []
+ },
+ "jbgk": {
+  "基金全称": "样例基金管理样例优质精选混合",
+  "基金简称": "样例优质精选混合",
+  "基金代码": "110011",
+  "基金类型": "混合型",
+  "发行日期": "2012-08-01",
+  "成立日期/规模": "2012-09-11, 56.23亿份",
+  "资产规模": "156.78亿元",
+  "份额规模": "128.45亿份",
+  "基金管理人": "样例基金管理有限公司",
+  "基金托管人": "中国银行股份有限公司",
+  "管理费率": "1.20%/年",
+  "托管费率": "0.20%/年",
+  "销售服务费率": "---",
+  "最高认购费率": "1.50%",
+  "业绩比较基准": "沪深300指数收益率*80%+中债综合财富指数收益率*20%",
+  "跟踪标的": ""
+ },
+ "nav": [
+  {
+   "date": "2023-10-25",
+   "nav": 1.4982,
+   "acc": 1.5981,
+   "pct": -0.12
+  },
+  {
+   "date": "2023-10-26",
+   "nav": 1.4959,
+   "acc": 1.5957,
+   "pct": -0.15
+  },
+  {
+   "date": "2023-10-27",
+   "nav": 1.4946,
+   "acc": 1.5944,
+   "pct": -0.08
+  },
+  {
+   "date": "2023-10-30",
+   "nav": 1.5066,
+   "acc": 1.6069,
+   "pct": 0.8
+  },
+  {
+   "date": "2023-10-31",
+   "nav": 1.5051,
+   "acc": 1.6053,
+   "pct": -0.1
+  },
+  {
+   "date": "2023-11-01",
+   "nav": 1.4811,
+   "acc": 1.5802,
+   "pct": -1.59
+  },
+  {
+   "date": "2023-11-02",
+   "nav": 1.487,
+   "acc": 1.5864,
+   "pct": 0.4
+  },
+  {
+   "date": "2023-11-03",
+   "nav": 1.4832,
+   "acc": 1.5825,
+   "pct": -0.25
+  },
+  {
+   "date": "2023-11-06",
+   "nav": 1.4802,
+   "acc": 1.5794,
+   "pct": -0.2
+  },
+  {
+   "date": "2023-11-07",
+   "nav": 1.4826,
+   "acc": 1.5819,
+   "pct": 0.16
+  },
+  {
+   "date": "2023-11-08",
+   "nav": 1.4869,
+   "acc": 1.5864,
+   "pct": 0.29
+  },
+  {
+   "date": "2023-11-09",
+   "nav": 1.5063,
+   "acc": 1.6067,
+   "pct": 1.3
+  },
+  {
+   "date": "2023-11-10",
+   "nav": 1.5176,
+   "acc": 1.6185,
+   "pct": 0.75
+  },
+  {
+   "date": "2023-11-13",
+   "nav": 1.52,
+   "acc": 1.621,
+   "pct": 0.16
+  },
+  {
+   "date": "2023-11-14",
+   "nav": 1.5083,
+   "acc": 1.6088,
+   "pct": -0.77
+  },
+  {
+   "date": "2023-11-15",
+   "nav": 1.4922,
+   "acc": 1.592,
+   "pct": -1.07
+  },
+  {
+   "date": "2023-11-16",
+   "nav": 1.4968,
+   "acc": 1.5968,
+   "pct": 0.3
+  },
+  {
+   "date": "2023-11-17",
+   "nav": 1.5187,
+   "acc": 1.6197,
+   "pct": 1.46
+  },
+  {
+   "date": "2023-11-20",
+   "nav": 1.5199,
+   "acc": 1.621,
+   "pct": 0.08
+  },
+  {
+   "date": "2023-11-21",
+   "nav": 1.5187,
+   "acc": 1.6197,
+   "pct": -0.08
+  },
+  {
+   "date": "2023-11-22",
+   "nav": 1.528,
+   "acc": 1.6295,
+   "pct": 0.62
+  },
+  {
+   "date": "2023-11-23",
+   "nav": 1.5044,
+   "acc": 1.6048,
+   "pct": -1.55
+  },
+  {
+   "date": "2023-11-24",
+   "nav": 1.4998,
+   "acc": 1.6,
+   "pct": -0.3
+  },
+  {
+   "date": "2023-11-27",
+   "nav": 1.5084,
+   "acc": 1.6089,
+   "pct": 0.57
+  },
+  {
+   "date": "2023-11-28",
+   "nav": 1.5233,
+   "acc": 1.6245,
+   "pct": 0.99
+  },
+  {
+   "date": "2023-11-29",
+   "nav": 1.5199,
+   "acc": 1.6209,
+   "pct": -0.22
+  },
+  {
+   "date": "2023-11-30",
+   "nav": 1.5267,
+   "acc": 1.628,
+   "pct": 0.45
+  },
+  {
+   "date": "2023-12-01",
+   "nav": 1.5314,
+   "acc": 1.6329,
+   "pct": 0.31
+  },
+  {
+   "date": "2023-12-04",
+   "nav": 1.545,
+   "acc": 1.6471,
+   "pct": 0.89
+  },
+  {
+   "date": "2023-12-05",
+   "nav": 1.5269,
+   "acc": 1.6281,
+   "pct": -1.17
+  },
+  {
+   "date": "2023-12-06",
+   "nav": 1.5369,
+   "acc": 1.6386,
+   "pct": 0.66
+  },
+  {
+   "date": "2023-12-07",
+   "nav": 1.5121,
+   "acc": 1.6127,
+   "pct": -1.61
+  },
+  {
+   "date": "2023-12-08",
+   "nav": 1.4695,
+   "acc": 1.5682,
+   "pct": -2.81
+  },
+  {
+   "date": "2023-12-11",
+   "nav": 1.4603,
+   "acc": 1.5586,
+   "pct": -0.62
+  },
+  {
+   "date": "2023-12-12",
+   "nav": 1.4463,
+   "acc": 1.5439,
+   "pct": -0.96
+  },
+  {
+   "date": "2023-12-13",
+   "nav": 1.4606,
+   "acc": 1.5589,
+   "pct": 0.99
+  },
+  {
+   "date": "2023-12-14",
+   "nav": 1.4717,
+   "acc": 1.5705,
+   "pct": 0.76
+  },
+  {
+   "date": "2023-12-15",
+   "nav": 1.4527,
+   "acc": 1.5506,
+   "pct": -1.29
+  },
+  {
+   "date": "2023-12-18",
+   "nav": 1.4666,
+   "acc": 1.5652,
+   "pct": 0.96
+  },
+  {
+   "date": "2023-12-19",
+   "nav": 1.4511,
+   "acc": 1.549,
+   "pct": -1.05
+  },
+  {
+   "date": "2023-12-20",
+   "nav": 1.4503,
+   "acc": 1.5481,
+   "pct": -0.06
+  },
+  {
+   "date": "2023-12-21",
+   "nav": 1.4462,
+   "acc": 1.5438,
+   "pct": -0.28
+  },
+  {
+   "date": "2023-12-22",
+   "nav": 1.4485,
+   "acc": 1.5462,
+   "pct": 0.16
+  },
+  {
+   "date": "2023-12-25",
+   "nav": 1.4619,
+   "acc": 1.5603,
+   "pct": 0.93
+  },
+  {
+   "date": "2023-12-26",
+   "nav": 1.4726,
+   "acc": 1.5715,
+   "pct": 0.73
+  },
+  {
+   "date": "2023-12-27",
+   "nav": 1.4788,
+   "acc": 1.5779,
+   "pct": 0.42
+  },
+  {
+   "date": "2023-12-28",
+   "nav": 1.4898,
+   "acc": 1.5894,
+   "pct": 0.74
+  },
+  {
+   "date": "2023-12-29",
+   "nav": 1.4981,
+   "acc": 1.5981,
+   "pct": 0.56
+  },
+  {
+   "date": "2024-01-01",
+   "nav": 1.4884,
+   "acc": 1.588,
+   "pct": -0.65
+  },
+  {
+   "date": "2024-01-02",
+   "nav": 1.4773,
+   "acc": 1.5764,
+   "pct": -0.74
+  },
+  {
+   "date": "2024-01-03",
+   "nav": 1.4703,
+   "acc": 1.5691,
+   "pct": -0.47
+  },
+  {
+   "date": "2024-01-04",
+   "nav": 1.4788,
+   "acc": 1.578,
+   "pct": 0.58
+  },
+  {
+   "date": "2024-01-05",
+   "nav": 1.4753,
+   "acc": 1.5744,
+   "pct": -0.24
+  },
+  {
+   "date": "2024-01-08",
+   "nav": 1.5133,
+   "acc": 1.6142,
+   "pct": 2.58
+  },
+  {
+   "date": "2024-01-09",
+   "nav": 1.5004,
+   "acc": 1.6007,
+   "pct": -0.85
+  },
+  {
+   "date": "2024-01-10",
+   "nav": 1.483,
+   "acc": 1.5825,
+   "pct": -1.16
+  },
+  {
+   "date": "2024-01-11",
+   "nav": 1.4959,
+   "acc": 1.596,
+   "pct": 0.87
+  },
+  {
+   "date": "2024-01-12",
+   "nav": 1.5196,
+   "acc": 1.6208,
+   "pct": 1.58
+  },
+  {
+   "date": "2024-01-15",
+   "nav": 1.5285,
+   "acc": 1.6301,
+   "pct": 0.59
+  },
+  {
+   "date": "2024-01-16",
+   "nav": 1.543,
+   "acc": 1.6452,
+   "pct": 0.95
+  },
+  {
+   "date": "2024-01-17",
+   "nav": 1.5675,
+   "acc": 1.6708,
+   "pct": 1.59
+  },
+  {
+   "date": "2024-01-18",
+   "nav": 1.5665,
+   "acc": 1.6697,
+   "pct": -0.07
+  },
+  {
+   "date": "2024-01-19",
+   "nav": 1.5428,
+   "acc": 1.645,
+   "pct": -1.51
+  },
+  {
+   "date": "2024-01-22",
+   "nav": 1.5344,
+   "acc": 1.6363,
+   "pct": -0.54
+  },
+  {
+   "date": "2024-01-23",
+   "nav": 1.5509,
+   "acc": 1.6535,
+   "pct": 1.07
+  },
+  {
+   "date": "2024-01-24",
+   "nav": 1.5271,
+   "acc": 1.6286,
+   "pct": -1.53
+  },
+  {
+   "date": "2024-01-25",
+   "nav": 1.5282,
+   "acc": 1.6298,
+   "pct": 0.07
+  },
+  {
+   "date": "2024-01-26",
+   "nav": 1.533,
+   "acc": 1.6348,
+   "pct": 0.31
+  },
+  {
+   "date": "2024-01-29",
+   "nav": 1.5283,
+   "acc": 1.6299,
+   "pct": -0.31
+  },
+  {
+   "date": "2024-01-30",
+   "nav": 1.5409,
+   "acc": 1.6431,
+   "pct": 0.82
+  },
+  {
+   "date": "2024-01-31",
+   "nav": 1.5512,
+   "acc": 1.6539,
+   "pct": 0.67
+  },
+  {
+   "date": "2024-02-01",
+   "nav": 1.591,
+   "acc": 1.6954,
+   "pct": 2.56
+  },
+  {
+   "date": "2024-02-02",
+   "nav": 1.6023,
+   "acc": 1.7072,
+   "pct": 0.71
+  },
+  {
+   "date": "2024-02-05",
+   "nav": 1.5923,
+   "acc": 1.6967,
+   "pct": -0.63
+  },
+  {
+   "date": "2024-02-06",
+   "nav": 1.5832,
+   "acc": 1.6871,
+   "pct": -0.57
+  },
+  {
+   "date": "2024-02-07",
+   "nav": 1.5695,
+   "acc": 1.6727,
+   "pct": -0.87
+  },
+  {
+   "date": "2024-02-08",
+   "nav": 1.5863,
+   "acc": 1.6903,
+   "pct": 1.07
+  },
+  {
+   "date": "2024-02-09",
+   "nav": 1.5771,
+   "acc": 1.6807,
+   "pct": -0.58
+  },
+  {
+   "date": "2024-02-12",
+   "nav": 1.5765,
+   "acc": 1.68,
+   "pct": -0.04
+  },
+  {
+   "date": "2024-02-13",
+   "nav": 1.5899,
+   "acc": 1.694,
+   "pct": 0.85
+  },
+  {
+   "date": "2024-02-14",
+   "nav": 1.578,
+   "acc": 1.6815,
+   "pct": -0.75
+  },
+  {
+   "date": "2024-02-15",
+   "nav": 1.5735,
+   "acc": 1.6768,
+   "pct": -0.28
+  },
+  {
+   "date": "2024-02-16",
+   "nav": 1.5425,
+   "acc": 1.6445,
+   "pct": -1.97
+  },
+  {
+   "date": "2024-02-19",
+   "nav": 1.5249,
+   "acc": 1.6261,
+   "pct": -1.14
+  },
+  {
+   "date": "2024-02-20",
+   "nav": 1.516,
+   "acc": 1.6168,
+   "pct": -0.58
+  },
+  {
+   "date": "2024-02-21",
+   "nav": 1.5234,
+   "acc": 1.6246,
+   "pct": 0.49
+  },
+  {
+   "date": "2024-02-22",
+   "nav": 1.5437,
+   "acc": 1.6459,
+   "pct": 1.34
+  },
+  {
+   "date": "2024-02-23",
+   "nav": 1.544,
+   "acc": 1.6462,
+   "pct": 0.02
+  },
+  {
+   "date": "2024-02-26",
+   "nav": 1.549,
+   "acc": 1.6514,
+   "pct": 0.32
+  },
+  {
+   "date": "2024-02-27",
+   "nav": 1.5524,
+   "acc": 1.655,
+   "pct": 0.22
+  },
+  {
+   "date": "2024-02-28",
+   "nav": 1.5713,
+   "acc": 1.6747,
+   "pct": 1.22
+  },
+  {
+   "date": "2024-02-29",
+   "nav": 1.5872,
+   "acc": 1.6913,
+   "pct": 1.01
+  },
+  {
+   "date": "2024-03-01",
+   "nav": 1.5925,
+   "acc": 1.6968,
+   "pct": 0.33
+  },
+  {
+   "date": "2024-03-04",
+   "nav": 1.5756,
+   "acc": 1.6791,
+   "pct": -1.06
+  },
+  {
+   "date": "2024-03-05",
+   "nav": 1.5917,
+   "acc": 1.6959,
+   "pct": 1.02
+  },
+  {
+   "date": "2024-03-06",
+   "nav": 1.5989,
+   "acc": 1.7034,
+   "pct": 0.45
+  },
+  {
+   "date": "2024-03-07",
+   "nav": 1.6208,
+   "acc": 1.7263,
+   "pct": 1.37
+  },
+  {
+   "date": "2024-03-08",
+   "nav": 1.6209,
+   "acc": 1.7264,
+   "pct": 0.0
+  },
+  {
+   "date": "2024-03-11",
+   "nav": 1.656,
+   "acc": 1.763,
+   "pct": 2.16
+  },
+  {
+   "date": "2024-03-12",
+   "nav": 1.6501,
+   "acc": 1.7569,
+   "pct": -0.35
+  },
+  {
+   "date": "2024-03-13",
+   "nav": 1.6793,
+   "acc": 1.7874,
+   "pct": 1.77
+  },
+  {
+   "date": "2024-03-14",
+   "nav": 1.682,
+   "acc": 1.7902,
+   "pct": 0.16
+  },
+  {
+   "date": "2024-03-15",
+   "nav": 1.6732,
+   "acc": 1.781,
+   "pct": -0.52
+  },
+  {
+   "date": "2024-03-18",
+   "nav": 1.6533,
+   "acc": 1.7602,
+   "pct": -1.19
+  },
+  {
+   "date": "2024-03-19",
+   "nav": 1.6512,
+   "acc": 1.758,
+   "pct": -0.13
+  },
+  {
+   "date": "2024-03-20",
+   "nav": 1.6774,
+   "acc": 1.7853,
+   "pct": 1.59
+  },
+  {
+   "date": "2024-03-21",
+   "nav": 1.6929,
+   "acc": 1.8015,
+   "pct": 0.93
+  },
+  {
+   "date": "2024-03-22",
+   "nav": 1.7062,
+   "acc": 1.8154,
+   "pct": 0.79
+  },
+  {
+   "date": "2024-03-25",
+   "nav": 1.6627,
+   "acc": 1.7701,
+   "pct": -2.55
+  },
+  {
+   "date": "2024-03-26",
+   "nav": 1.6762,
+   "acc": 1.7842,
+   "pct": 0.81
+  },
+  {
+   "date": "2024-03-27",
+   "nav": 1.687,
+   "acc": 1.7954,
+   "pct": 0.64
+  },
+  {
+   "date": "2024-03-28",
+   "nav": 1.6775,
+   "acc": 1.7855,
+   "pct": -0.56
+  },
+  {
+   "date": "2024-03-29",
+   "nav": 1.6667,
+   "acc": 1.7742,
+   "pct": -0.65
+  },
+  {
+   "date": "2024-04-01",
+   "nav": 1.6673,
+   "acc": 1.7748,
+   "pct": 0.03
+  },
+  {
+   "date": "2024-04-02",
+   "nav": 1.6992,
+   "acc": 1.8081,
+   "pct": 1.91
+  },
+  {
+   "date": "2024-04-03",
+   "nav": 1.6803,
+   "acc": 1.7884,
+   "pct": -1.11
+  },
+  {
+   "date": "2024-04-04",
+   "nav": 1.6731,
+   "acc": 1.7809,
+   "pct": -0.43
+  },
+  {
+   "date": "2024-04-05",
+   "nav": 1.6985,
+   "acc": 1.8074,
+   "pct": 1.52
+  },
+  {
+   "date": "2024-04-08",
+   "nav": 1.6909,
+   "acc": 1.7995,
+   "pct": -0.45
+  },
+  {
+   "date": "2024-04-09",
+   "nav": 1.6848,
+   "acc": 1.7932,
+   "pct": -0.36
+  },
+  {
+   "date": "2024-04-10",
+   "nav": 1.6872,
+   "acc": 1.7957,
+   "pct": 0.14
+  },
+  {
+   "date": "2024-04-11",
+   "nav": 1.665,
+   "acc": 1.7726,
+   "pct": -1.31
+  },
+  {
+   "date": "2024-04-12",
+   "nav": 1.6696,
+   "acc": 1.7774,
+   "pct": 0.28
+  },
+  {
+   "date": "2024-04-15",
+   "nav": 1.6482,
+   "acc": 1.7551,
+   "pct": -1.28
+  },
+  {
+   "date": "2024-04-16",
+   "nav": 1.6647,
+   "acc": 1.7723,
+   "pct": 1.0
+  },
+  {
+   "date": "2024-04-17",
+   "nav": 1.6654,
+   "acc": 1.773,
+   "pct": 0.04
+  },
+  {
+   "date": "2024-04-18",
+   "nav": 1.7074,
+   "acc": 1.8168,
+   "pct": 2.52
+  },
+  {
+   "date": "2024-04-19",
+   "nav": 1.7132,
+   "acc": 1.8229,
+   "pct": 0.34
+  },
+  {
+   "date": "2024-04-22",
+   "nav": 1.7393,
+   "acc": 1.8501,
+   "pct": 1.52
+  },
+  {
+   "date": "2024-04-23",
+   "nav": 1.7153,
+   "acc": 1.8251,
+   "pct": -1.38
+  },
+  {
+   "date": "2024-04-24",
+   "nav": 1.7137,
+   "acc": 1.8234,
+   "pct": -0.1
+  },
+  {
+   "date": "2024-04-25",
+   "nav": 1.7204,
+   "acc": 1.8303,
+   "pct": 0.39
+  },
+  {
+   "date": "2024-04-26",
+   "nav": 1.7537,
+   "acc": 1.865,
+   "pct": 1.94
+  },
+  {
+   "date": "2024-04-29",
+   "nav": 1.7223,
+   "acc": 1.8322,
+   "pct": -1.79
+  },
+  {
+   "date": "2024-04-30",
+   "nav": 1.7415,
+   "acc": 1.8522,
+   "pct": 1.11
+  },
+  {
+   "date": "2024-05-01",
+   "nav": 1.7534,
+   "acc": 1.8646,
+   "pct": 0.68
+  },
+  {
+   "date": "2024-05-02",
+   "nav": 1.7833,
+   "acc": 1.8958,
+   "pct": 1.71
+  },
+  {
+   "date": "2024-05-03",
+   "nav": 1.7978,
+   "acc": 1.9109,
+   "pct": 0.81
+  },
+  {
+   "date": "2024-05-06",
+   "nav": 1.7995,
+   "acc": 1.9127,
+   "pct": 0.09
+  },
+  {
+   "date": "2024-05-07",
+   "nav": 1.7899,
+   "acc": 1.9027,
+   "pct": -0.53
+  },
+  {
+   "date": "2024-05-08",
+   "nav": 1.7662,
+   "acc": 1.8781,
+   "pct": -1.32
+  },
+  {
+   "date": "2024-05-09",
+   "nav": 1.7706,
+   "acc": 1.8827,
+   "pct": 0.25
+  },
+  {
+   "date": "2024-05-10",
+   "nav": 1.7676,
+   "acc": 1.8795,
+   "pct": -0.17
+  },
+  {
+   "date": "2024-05-13",
+   "nav": 1.8071,
+   "acc": 1.9207,
+   "pct": 2.24
+  },
+  {
+   "date": "2024-05-14",
+   "nav": 1.7957,
+   "acc": 1.9089,
+   "pct": -0.63
+  },
+  {
+   "date": "2024-05-15",
+   "nav": 1.8026,
+   "acc": 1.9161,
+   "pct": 0.39
+  },
+  {
+   "date": "2024-05-16",
+   "nav": 1.7725,
+   "acc": 1.8847,
+   "pct": -1.67
+  },
+  {
+   "date": "2024-05-17",
+   "nav": 1.7655,
+   "acc": 1.8774,
+   "pct": -0.39
+  },
+  {
+   "date": "2024-05-20",
+   "nav": 1.7712,
+   "acc": 1.8833,
+   "pct": 0.32
+  },
+  {
+   "date": "2024-05-21",
+   "nav": 1.7877,
+   "acc": 1.9005,
+   "pct": 0.93
+  },
+  {
+   "date": "2024-05-22",
+   "nav": 1.8165,
+   "acc": 1.9305,
+   "pct": 1.61
+  },
+  {
+   "date": "2024-05-23",
+   "nav": 1.8163,
+   "acc": 1.9303,
+   "pct": -0.01
+  },
+  {
+   "date": "2024-05-24",
+   "nav": 1.7949,
+   "acc": 1.908,
+   "pct": -1.18
+  },
+  {
+   "date": "2024-05-27",
+   "nav": 1.8045,
+   "acc": 1.918,
+   "pct": 0.54
+  },
+  {
+   "date": "2024-05-28",
+   "nav": 1.8153,
+   "acc": 1.9293,
+   "pct": 0.6
+  },
+  {
+   "date": "2024-05-29",
+   "nav": 1.8257,
+   "acc": 1.9401,
+   "pct": 0.57
+  },
+  {
+   "date": "2024-05-30",
+   "nav": 1.8125,
+   "acc": 1.9263,
+   "pct": -0.73
+  },
+  {
+   "date": "2024-05-31",
+   "nav": 1.8355,
+   "acc": 1.9503,
+   "pct": 1.27
+  },
+  {
+   "date": "2024-06-03",
+   "nav": 1.8379,
+   "acc": 1.9528,
+   "pct": 0.13
+  },
+  {
+   "date": "2024-06-04",
+   "nav": 1.8526,
+   "acc": 1.9681,
+   "pct": 0.8
+  },
+  {
+   "date": "2024-06-05",
+   "nav": 1.879,
+   "acc": 1.9956,
+   "pct": 1.42
+  },
+  {
+   "date": "2024-06-06",
+   "nav": 1.8922,
+   "acc": 2.0093,
+   "pct": 0.7
+  },
+  {
+   "date": "2024-06-07",
+   "nav": 1.8988,
+   "acc": 2.0162,
+   "pct": 0.35
+  },
+  {
+   "date": "2024-06-10",
+   "nav": 1.944,
+   "acc": 2.0632,
+   "pct": 2.38
+  },
+  {
+   "date": "2024-06-11",
+   "nav": 1.9499,
+   "acc": 2.0693,
+   "pct": 0.3
+  },
+  {
+   "date": "2024-06-12",
+   "nav": 1.9443,
+   "acc": 2.0635,
+   "pct": -0.29
+  },
+  {
+   "date": "2024-06-13",
+   "nav": 1.9474,
+   "acc": 2.0667,
+   "pct": 0.16
+  },
+  {
+   "date": "2024-06-14",
+   "nav": 1.9795,
+   "acc": 2.1001,
+   "pct": 1.65
+  },
+  {
+   "date": "2024-06-17",
+   "nav": 1.9828,
+   "acc": 2.1035,
+   "pct": 0.17
+  },
+  {
+   "date": "2024-06-18",
+   "nav": 1.9947,
+   "acc": 2.1159,
+   "pct": 0.6
+  },
+  {
+   "date": "2024-06-19",
+   "nav": 2.0214,
+   "acc": 2.1436,
+   "pct": 1.34
+  },
+  {
+   "date": "2024-06-20",
+   "nav": 2.0109,
+   "acc": 2.1326,
+   "pct": -0.52
+  },
+  {
+   "date": "2024-06-21",
+   "nav": 1.9739,
+   "acc": 2.0941,
+   "pct": -1.84
+  },
+  {
+   "date": "2024-06-24",
+   "nav": 1.9811,
+   "acc": 2.1015,
+   "pct": 0.36
+  },
+  {
+   "date": "2024-06-25",
+   "nav": 1.9868,
+   "acc": 2.1074,
+   "pct": 0.29
+  },
+  {
+   "date": "2024-06-26",
+   "nav": 1.9744,
+   "acc": 2.0945,
+   "pct": -0.62
+  },
+  {
+   "date": "2024-06-27",
+   "nav": 1.9938,
+   "acc": 2.1147,
+   "pct": 0.98
+  },
+  {
+   "date": "2024-06-28",
+   "nav": 2.0077,
+   "acc": 2.1292,
+   "pct": 0.7
+  },
+  {
+   "date": "2024-07-01",
+   "nav": 1.9867,
+   "acc": 2.1074,
+   "pct": -1.05
+  },
+  {
+   "date": "2024-07-02",
+   "nav": 1.9986,
+   "acc": 2.1198,
+   "pct": 0.6
+  },
+  {
+   "date": "2024-07-03",
+   "nav": 1.9951,
+   "acc": 2.1161,
+   "pct": -0.18
+  },
+  {
+   "date": "2024-07-04",
+   "nav": 1.9636,
+   "acc": 2.0834,
+   "pct": -1.58
+  },
+  {
+   "date": "2024-07-05",
+   "nav": 1.974,
+   "acc": 2.0942,
+   "pct": 0.53
+  },
+  {
+   "date": "2024-07-08",
+   "nav": 1.9738,
+   "acc": 2.0939,
+   "pct": -0.01
+  },
+  {
+   "date": "2024-07-09",
+   "nav": 1.9585,
+   "acc": 2.078,
+   "pct": -0.77
+  },
+  {
+   "date": "2024-07-10",
+   "nav": 1.9704,
+   "acc": 2.0903,
+   "pct": 0.61
+  },
+  {
+   "date": "2024-07-11",
+   "nav": 1.9816,
+   "acc": 2.1019,
+   "pct": 0.57
+  },
+  {
+   "date": "2024-07-12",
+   "nav": 1.9699,
+   "acc": 2.0897,
+   "pct": -0.59
+  },
+  {
+   "date": "2024-07-15",
+   "nav": 1.9792,
+   "acc": 2.0994,
+   "pct": 0.47
+  },
+  {
+   "date": "2024-07-16",
+   "nav": 2.0018,
+   "acc": 2.1229,
+   "pct": 1.14
+  },
+  {
+   "date": "2024-07-17",
+   "nav": 1.987,
+   "acc": 2.1075,
+   "pct": -0.74
+  },
+  {
+   "date": "2024-07-18",
+   "nav": 1.996,
+   "acc": 2.1168,
+   "pct": 0.45
+  },
+  {
+   "date": "2024-07-19",
+   "nav": 1.9968,
+   "acc": 2.1176,
+   "pct": 0.04
+  },
+  {
+   "date": "2024-07-22",
+   "nav": 2.0468,
+   "acc": 2.1695,
+   "pct": 2.5
+  },
+  {
+   "date": "2024-07-23",
+   "nav": 2.0061,
+   "acc": 2.1272,
+   "pct": -1.99
+  },
+  {
+   "date": "2024-07-24",
+   "nav": 2.022,
+   "acc": 2.1437,
+   "pct": 0.79
+  },
+  {
+   "date": "2024-07-25",
+   "nav": 2.016,
+   "acc": 2.1375,
+   "pct": -0.3
+  },
+  {
+   "date": "2024-07-26",
+   "nav": 2.0145,
+   "acc": 2.136,
+   "pct": -0.07
+  },
+  {
+   "date": "2024-07-29",
+   "nav": 2.0569,
+   "acc": 2.1801,
+   "pct": 2.11
+  },
+  {
+   "date": "2024-07-30",
+   "nav": 2.0575,
+   "acc": 2.1807,
+   "pct": 0.03
+  },
+  {
+   "date": "2024-07-31",
+   "nav": 2.1084,
+   "acc": 2.2336,
+   "pct": 2.48
+  },
+  {
+   "date": "2024-08-01",
+   "nav": 2.099,
+   "acc": 2.2239,
+   "pct": -0.44
+  },
+  {
+   "date": "2024-08-02",
+   "nav": 2.1078,
+   "acc": 2.233,
+   "pct": 0.42
+  },
+  {
+   "date": "2024-08-05",
+   "nav": 2.0973,
+   "acc": 2.2221,
+   "pct": -0.5
+  },
+  {
+   "date": "2024-08-06",
+   "nav": 2.0823,
+   "acc": 2.2065,
+   "pct": -0.71
+  },
+  {
+   "date": "2024-08-07",
+   "nav": 2.0845,
+   "acc": 2.2088,
+   "pct": 0.1
+  },
+  {
+   "date": "2024-08-08",
+   "nav": 2.0789,
+   "acc": 2.2029,
+   "pct": -0.27
+  },
+  {
+   "date": "2024-08-09",
+   "nav": 2.0842,
+   "acc": 2.2085,
+   "pct": 0.26
+  },
+  {
+   "date": "2024-08-12",
+   "nav": 2.0372,
+   "acc": 2.1597,
+   "pct": -2.25
+  },
+  {
+   "date": "2024-08-13",
+   "nav": 2.0823,
+   "acc": 2.2066,
+   "pct": 2.22
+  },
+  {
+   "date": "2024-08-14",
+   "nav": 2.0793,
+   "acc": 2.2035,
+   "pct": -0.14
+  },
+  {
+   "date": "2024-08-15",
+   "nav": 2.1195,
+   "acc": 2.2453,
+   "pct": 1.93
+  },
+  {
+   "date": "2024-08-16",
+   "nav": 2.0971,
+   "acc": 2.222,
+   "pct": -1.06
+  },
+  {
+   "date": "2024-08-19",
+   "nav": 2.1046,
+   "acc": 2.2297,
+   "pct": 0.36
+  },
+  {
+   "date": "2024-08-20",
+   "nav": 2.1779,
+   "acc": 2.3058,
+   "pct": 3.48
+  },
+  {
+   "date": "2024-08-21",
+   "nav": 2.1581,
+   "acc": 2.2852,
+   "pct": -0.91
+  },
+  {
+   "date": "2024-08-22",
+   "nav": 2.1238,
+   "acc": 2.2496,
+   "pct": -1.59
+  },
+  {
+   "date": "2024-08-23",
+   "nav": 2.112,
+   "acc": 2.2373,
+   "pct": -0.56
+  },
+  {
+   "date": "2024-08-26",
+   "nav": 2.1236,
+   "acc": 2.2494,
+   "pct": 0.55
+  },
+  {
+   "date": "2024-08-27",
+   "nav": 2.1404,
+   "acc": 2.2668,
+   "pct": 0.79
+  },
+  {
+   "date": "2024-08-28",
+   "nav": 2.1712,
+   "acc": 2.2988,
+   "pct": 1.44
+  },
+  {
+   "date": "2024-08-29",
+   "nav": 2.1659,
+   "acc": 2.2933,
+   "pct": -0.24
+  },
+  {
+   "date": "2024-08-30",
+   "nav": 2.1289,
+   "acc": 2.2549,
+   "pct": -1.71
+  },
+  {
+   "date": "2024-09-02",
+   "nav": 2.1196,
+   "acc": 2.2453,
+   "pct": -0.44
+  },
+  {
+   "date": "2024-09-03",
+   "nav": 2.149,
+   "acc": 2.2758,
+   "pct": 1.39
+  },
+  {
+   "date": "2024-09-04",
+   "nav": 2.1607,
+   "acc": 2.2879,
+   "pct": 0.54
+  },
+  {
+   "date": "2024-09-05",
+   "nav": 2.1155,
+   "acc": 2.241,
+   "pct": -2.09
+  },
+  {
+   "date": "2024-09-06",
+   "nav": 2.1155,
+   "acc": 2.241,
+   "pct": -0.0
+  },
+  {
+   "date": "2024-09-09",
+   "nav": 2.1485,
+   "acc": 2.2752,
+   "pct": 1.56
+  },
+  {
+   "date": "2024-09-10",
+   "nav": 2.199,
+   "acc": 2.3276,
+   "pct": 2.35
+  },
+  {
+   "date": "2024-09-11",
+   "nav": 2.2133,
+   "acc": 2.3424,
+   "pct": 0.65
+  },
+  {
+   "date": "2024-09-12",
+   "nav": 2.2216,
+   "acc": 2.351,
+   "pct": 0.37
+  },
+  {
+   "date": "2024-09-13",
+   "nav": 2.1924,
+   "acc": 2.3208,
+   "pct": -1.31
+  },
+  {
+   "date": "2024-09-16",
+   "nav": 2.1731,
+   "acc": 2.3008,
+   "pct": -0.88
+  },
+  {
+   "date": "2024-09-17",
+   "nav": 2.175,
+   "acc": 2.3028,
+   "pct": 0.09
+  },
+  {
+   "date": "2024-09-18",
+   "nav": 2.1877,
+   "acc": 2.316,
+   "pct": 0.58
+  },
+  {
+   "date": "2024-09-19",
+   "nav": 2.2023,
+   "acc": 2.3312,
+   "pct": 0.67
+  },
+  {
+   "date": "2024-09-20",
+   "nav": 2.1917,
+   "acc": 2.3202,
+   "pct": -0.48
+  },
+  {
+   "date": "2024-09-23",
+   "nav": 2.165,
+   "acc": 2.2925,
+   "pct": -1.22
+  },
+  {
+   "date": "2024-09-24",
+   "nav": 2.1475,
+   "acc": 2.2743,
+   "pct": -0.81
+  },
+  {
+   "date": "2024-09-25",
+   "nav": 2.1213,
+   "acc": 2.2471,
+   "pct": -1.22
+  },
+  {
+   "date": "2024-09-26",
+   "nav": 2.1369,
+   "acc": 2.2633,
+   "pct": 0.74
+  },
+  {
+   "date": "2024-09-27",
+   "nav": 2.0839,
+   "acc": 2.2083,
+   "pct": -2.48
+  },
+  {
+   "date": "2024-09-30",
+   "nav": 2.0771,
+   "acc": 2.2012,
+   "pct": -0.33
+  },
+  {
+   "date": "2024-10-01",
+   "nav": 2.088,
+   "acc": 2.2126,
+   "pct": 0.53
+  },
+  {
+   "date": "2024-10-02",
+   "nav": 2.1234,
+   "acc": 2.2493,
+   "pct": 1.69
+  },
+  {
+   "date": "2024-10-03",
+   "nav": 2.1258,
+   "acc": 2.2518,
+   "pct": 0.11
+  },
+  {
+   "date": "2024-10-04",
+   "nav": 2.1497,
+   "acc": 2.2767,
+   "pct": 1.13
+  },
+  {
+   "date": "2024-10-07",
+   "nav": 2.1412,
+   "acc": 2.2678,
+   "pct": -0.4
+  },
+  {
+   "date": "2024-10-08",
+   "nav": 2.1246,
+   "acc": 2.2506,
+   "pct": -0.77
+  },
+  {
+   "date": "2024-10-09",
+   "nav": 2.1098,
+   "acc": 2.2352,
+   "pct": -0.7
+  },
+  {
+   "date": "2024-10-10",
+   "nav": 2.1456,
+   "acc": 2.2724,
+   "pct": 1.7
+  },
+  {
+   "date": "2024-10-11",
+   "nav": 2.1696,
+   "acc": 2.2973,
+   "pct": 1.12
+  },
+  {
+   "date": "2024-10-14",
+   "nav": 2.1819,
+   "acc": 2.3101,
+   "pct": 0.57
+  },
+  {
+   "date": "2024-10-15",
+   "nav": 2.2618,
+   "acc": 2.393,
+   "pct": 3.66
+  },
+  {
+   "date": "2024-10-16",
+   "nav": 2.2618,
+   "acc": 2.393,
+   "pct": 0.0
+  },
+  {
+   "date": "2024-10-17",
+   "nav": 2.2779,
+   "acc": 2.4097,
+   "pct": 0.71
+  },
+  {
+   "date": "2024-10-18",
+   "nav": 2.2864,
+   "acc": 2.4185,
+   "pct": 0.37
+  },
+  {
+   "date": "2024-10-21",
+   "nav": 2.2817,
+   "acc": 2.4137,
+   "pct": -0.2
+  },
+  {
+   "date": "2024-10-22",
+   "nav": 2.3401,
+   "acc": 2.4742,
+   "pct": 2.56
+  },
+  {
+   "date": "2024-10-23",
+   "nav": 2.3793,
+   "acc": 2.5149,
+   "pct": 1.68
+  },
+  {
+   "date": "2024-10-24",
+   "nav": 2.3439,
+   "acc": 2.4783,
+   "pct": -1.49
+  },
+  {
+   "date": "2024-10-25",
+   "nav": 2.3346,
+   "acc": 2.4686,
+   "pct": -0.4
+  },
+  {
+   "date": "2024-10-28",
+   "nav": 2.3463,
+   "acc": 2.4808,
+   "pct": 0.5
+  },
+  {
+   "date": "2024-10-29",
+   "nav": 2.3672,
+   "acc": 2.5024,
+   "pct": 0.89
+  },
+  {
+   "date": "2024-10-30",
+   "nav": 2.3333,
+   "acc": 2.4673,
+   "pct": -1.43
+  },
+  {
+   "date": "2024-10-31",
+   "nav": 2.2769,
+   "acc": 2.4088,
+   "pct": -2.42
+  },
+  {
+   "date": "2024-11-01",
+   "nav": 2.2305,
+   "acc": 2.3607,
+   "pct": -2.04
+  },
+  {
+   "date": "2024-11-04",
+   "nav": 2.2296,
+   "acc": 2.3598,
+   "pct": -0.04
+  },
+  {
+   "date": "2024-11-05",
+   "nav": 2.2279,
+   "acc": 2.3581,
+   "pct": -0.08
+  },
+  {
+   "date": "2024-11-06",
+   "nav": 2.2371,
+   "acc": 2.3676,
+   "pct": 0.41
+  },
+  {
+   "date": "2024-11-07",
+   "nav": 2.2192,
+   "acc": 2.349,
+   "pct": -0.8
+  },
+  {
+   "date": "2024-11-08",
+   "nav": 2.1905,
+   "acc": 2.3192,
+   "pct": -1.3
+  },
+  {
+   "date": "2024-11-11",
+   "nav": 2.1431,
+   "acc": 2.27,
+   "pct": -2.16
+  },
+  {
+   "date": "2024-11-12",
+   "nav": 2.1516,
+   "acc": 2.2788,
+   "pct": 0.4
+  },
+  {
+   "date": "2024-11-13",
+   "nav": 2.1611,
+   "acc": 2.2886,
+   "pct": 0.44
+  },
+  {
+   "date": "2024-11-14",
+   "nav": 2.1853,
+   "acc": 2.3137,
+   "pct": 1.12
+  },
+  {
+   "date": "2024-11-15",
+   "nav": 2.2049,
+   "acc": 2.3341,
+   "pct": 0.9
+  },
+  {
+   "date": "2024-11-18",
+   "nav": 2.2011,
+   "acc": 2.3302,
+   "pct": -0.17
+  },
+  {
+   "date": "2024-11-19",
+   "nav": 2.2342,
+   "acc": 2.3646,
+   "pct": 1.51
+  },
+  {
+   "date": "2024-11-20",
+   "nav": 2.2317,
+   "acc": 2.362,
+   "pct": -0.11
+  },
+  {
+   "date": "2024-11-21",
+   "nav": 2.2165,
+   "acc": 2.3462,
+   "pct": -0.68
+  },
+  {
+   "date": "2024-11-22",
+   "nav": 2.2048,
+   "acc": 2.334,
+   "pct": -0.53
+  },
+  {
+   "date": "2024-11-25",
+   "nav": 2.1916,
+   "acc": 2.3203,
+   "pct": -0.6
+  },
+  {
+   "date": "2024-11-26",
+   "nav": 2.1408,
+   "acc": 2.2675,
+   "pct": -2.32
+  },
+  {
+   "date": "2024-11-27",
+   "nav": 2.1452,
+   "acc": 2.2721,
+   "pct": 0.21
+  },
+  {
+   "date": "2024-11-28",
+   "nav": 2.1518,
+   "acc": 2.279,
+   "pct": 0.31
+  },
+  {
+   "date": "2024-11-29",
+   "nav": 2.1441,
+   "acc": 2.271,
+   "pct": -0.36
+  },
+  {
+   "date": "2024-12-02",
+   "nav": 2.1282,
+   "acc": 2.2545,
+   "pct": -0.74
+  },
+  {
+   "date": "2024-12-03",
+   "nav": 2.1376,
+   "acc": 2.2643,
+   "pct": 0.44
+  },
+  {
+   "date": "2024-12-04",
+   "nav": 2.1783,
+   "acc": 2.3066,
+   "pct": 1.91
+  },
+  {
+   "date": "2024-12-05",
+   "nav": 2.18,
+   "acc": 2.3084,
+   "pct": 0.08
+  },
+  {
+   "date": "2024-12-06",
+   "nav": 2.1688,
+   "acc": 2.2967,
+   "pct": -0.52
+  },
+  {
+   "date": "2024-12-09",
+   "nav": 2.1556,
+   "acc": 2.283,
+   "pct": -0.61
+  },
+  {
+   "date": "2024-12-10",
+   "nav": 2.1548,
+   "acc": 2.2821,
+   "pct": -0.04
+  },
+  {
+   "date": "2024-12-11",
+   "nav": 2.1259,
+   "acc": 2.2521,
+   "pct": -1.34
+  },
+  {
+   "date": "2024-12-12",
+   "nav": 2.1238,
+   "acc": 2.2499,
+   "pct": -0.1
+  },
+  {
+   "date": "2024-12-13",
+   "nav": 2.126,
+   "acc": 2.2522,
+   "pct": 0.1
+  },
+  {
+   "date": "2024-12-16",
+   "nav": 2.1695,
+   "acc": 2.2973,
+   "pct": 2.04
+  },
+  {
+   "date": "2024-12-17",
+   "nav": 2.1926,
+   "acc": 2.3212,
+   "pct": 1.06
+  },
+  {
+   "date": "2024-12-18",
+   "nav": 2.2181,
+   "acc": 2.3476,
+   "pct": 1.16
+  },
+  {
+   "date": "2024-12-19",
+   "nav": 2.2017,
+   "acc": 2.3306,
+   "pct": -0.74
+  },
+  {
+   "date": "2024-12-20",
+   "nav": 2.2186,
+   "acc": 2.3481,
+   "pct": 0.77
+  },
+  {
+   "date": "2024-12-23",
+   "nav": 2.1919,
+   "acc": 2.3204,
+   "pct": -1.2
+  },
+  {
+   "date": "2024-12-24",
+   "nav": 2.2002,
+   "acc": 2.329,
+   "pct": 0.38
+  },
+  {
+   "date": "2024-12-25",
+   "nav": 2.211,
+   "acc": 2.3402,
+   "pct": 0.49
+  },
+  {
+   "date": "2024-12-26",
+   "nav": 2.1934,
+   "acc": 2.3219,
+   "pct": -0.8
+  },
+  {
+   "date": "2024-12-27",
+   "nav": 2.2419,
+   "acc": 2.3723,
+   "pct": 2.21
+  },
+  {
+   "date": "2024-12-30",
+   "nav": 2.2566,
+   "acc": 2.3875,
+   "pct": 0.65
+  },
+  {
+   "date": "2024-12-31",
+   "nav": 2.2107,
+   "acc": 2.3399,
+   "pct": -2.03
+  },
+  {
+   "date": "2025-01-01",
+   "nav": 2.2248,
+   "acc": 2.3545,
+   "pct": 0.64
+  },
+  {
+   "date": "2025-01-02",
+   "nav": 2.2158,
+   "acc": 2.3451,
+   "pct": -0.41
+  },
+  {
+   "date": "2025-01-03",
+   "nav": 2.2167,
+   "acc": 2.346,
+   "pct": 0.04
+  },
+  {
+   "date": "2025-01-06",
+   "nav": 2.2288,
+   "acc": 2.3585,
+   "pct": 0.54
+  },
+  {
+   "date": "2025-01-07",
+   "nav": 2.2391,
+   "acc": 2.3692,
+   "pct": 0.46
+  },
+  {
+   "date": "2025-01-08",
+   "nav": 2.1902,
+   "acc": 2.3185,
+   "pct": -2.18
+  },
+  {
+   "date": "2025-01-09",
+   "nav": 2.1634,
+   "acc": 2.2907,
+   "pct": -1.22
+  },
+  {
+   "date": "2025-01-10",
+   "nav": 2.1824,
+   "acc": 2.3104,
+   "pct": 0.88
+  },
+  {
+   "date": "2025-01-13",
+   "nav": 2.2141,
+   "acc": 2.3433,
+   "pct": 1.45
+  },
+  {
+   "date": "2025-01-14",
+   "nav": 2.2608,
+   "acc": 2.3917,
+   "pct": 2.11
+  },
+  {
+   "date": "2025-01-15",
+   "nav": 2.306,
+   "acc": 2.4386,
+   "pct": 2.0
+  },
+  {
+   "date": "2025-01-16",
+   "nav": 2.2553,
+   "acc": 2.386,
+   "pct": -2.2
+  },
+  {
+   "date": "2025-01-17",
+   "nav": 2.275,
+   "acc": 2.4064,
+   "pct": 0.87
+  },
+  {
+   "date": "2025-01-20",
+   "nav": 2.2284,
+   "acc": 2.3581,
+   "pct": -2.05
+  },
+  {
+   "date": "2025-01-21",
+   "nav": 2.2684,
+   "acc": 2.3995,
+   "pct": 1.79
+  },
+  {
+   "date": "2025-01-22",
+   "nav": 2.2755,
+   "acc": 2.4069,
+   "pct": 0.31
+  },
+  {
+   "date": "2025-01-23",
+   "nav": 2.2481,
+   "acc": 2.3785,
+   "pct": -1.21
+  },
+  {
+   "date": "2025-01-24",
+   "nav": 2.2981,
+   "acc": 2.4303,
+   "pct": 2.22
+  },
+  {
+   "date": "2025-01-27",
+   "nav": 2.3151,
+   "acc": 2.4479,
+   "pct": 0.74
+  },
+  {
+   "date": "2025-01-28",
+   "nav": 2.2683,
+   "acc": 2.3994,
+   "pct": -2.02
+  },
+  {
+   "date": "2025-01-29",
+   "nav": 2.2764,
+   "acc": 2.4078,
+   "pct": 0.36
+  },
+  {
+   "date": "2025-01-30",
+   "nav": 2.2591,
+   "acc": 2.3899,
+   "pct": -0.76
+  },
+  {
+   "date": "2025-01-31",
+   "nav": 2.2627,
+   "acc": 2.3936,
+   "pct": 0.16
+  },
+  {
+   "date": "2025-02-03",
+   "nav": 2.2521,
+   "acc": 2.3826,
+   "pct": -0.47
+  },
+  {
+   "date": "2025-02-04",
+   "nav": 2.2866,
+   "acc": 2.4184,
+   "pct": 1.53
+  },
+  {
+   "date": "2025-02-05",
+   "nav": 2.252,
+   "acc": 2.3826,
+   "pct": -1.51
+  },
+  {
+   "date": "2025-02-06",
+   "nav": 2.2606,
+   "acc": 2.3915,
+   "pct": 0.38
+  },
+  {
+   "date": "2025-02-07",
+   "nav": 2.3061,
+   "acc": 2.4386,
+   "pct": 2.01
+  },
+  {
+   "date": "2025-02-10",
+   "nav": 2.2862,
+   "acc": 2.418,
+   "pct": -0.86
+  },
+  {
+   "date": "2025-02-11",
+   "nav": 2.2923,
+   "acc": 2.4243,
+   "pct": 0.27
+  },
+  {
+   "date": "2025-02-12",
+   "nav": 2.2982,
+   "acc": 2.4304,
+   "pct": 0.26
+  },
+  {
+   "date": "2025-02-13",
+   "nav": 2.2818,
+   "acc": 2.4134,
+   "pct": -0.71
+  },
+  {
+   "date": "2025-02-14",
+   "nav": 2.2987,
+   "acc": 2.4309,
+   "pct": 0.74
+  },
+  {
+   "date": "2025-02-17",
+   "nav": 2.302,
+   "acc": 2.4343,
+   "pct": 0.14
+  },
+  {
+   "date": "2025-02-18",
+   "nav": 2.2792,
+   "acc": 2.4107,
+   "pct": -0.99
+  },
+  {
+   "date": "2025-02-19",
+   "nav": 2.3237,
+   "acc": 2.4569,
+   "pct": 1.95
+  },
+  {
+   "date": "2025-02-20",
+   "nav": 2.3446,
+   "acc": 2.4785,
+   "pct": 0.9
+  },
+  {
+   "date": "2025-02-21",
+   "nav": 2.3412,
+   "acc": 2.475,
+   "pct": -0.14
+  },
+  {
+   "date": "2025-02-24",
+   "nav": 2.3258,
+   "acc": 2.4591,
+   "pct": -0.66
+  },
+  {
+   "date": "2025-02-25",
+   "nav": 2.3068,
+   "acc": 2.4394,
+   "pct": -0.82
+  },
+  {
+   "date": "2025-02-26",
+   "nav": 2.3386,
+   "acc": 2.4723,
+   "pct": 1.38
+  },
+  {
+   "date": "2025-02-27",
+   "nav": 2.3357,
+   "acc": 2.4693,
+   "pct": -0.12
+  },
+  {
+   "date": "2025-02-28",
+   "nav": 2.3482,
+   "acc": 2.4823,
+   "pct": 0.54
+  },
+  {
+   "date": "2025-03-03",
+   "nav": 2.3444,
+   "acc": 2.4783,
+   "pct": -0.16
+  },
+  {
+   "date": "2025-03-04",
+   "nav": 2.361,
+   "acc": 2.4955,
+   "pct": 0.71
+  },
+  {
+   "date": "2025-03-05",
+   "nav": 2.3589,
+   "acc": 2.4933,
+   "pct": -0.09
+  },
+  {
+   "date": "2025-03-06",
+   "nav": 2.3794,
+   "acc": 2.5145,
+   "pct": 0.87
+  },
+  {
+   "date": "2025-03-07",
+   "nav": 2.3755,
+   "acc": 2.5105,
+   "pct": -0.16
+  },
+  {
+   "date": "2025-03-10",
+   "nav": 2.3978,
+   "acc": 2.5336,
+   "pct": 0.94
+  },
+  {
+   "date": "2025-03-11",
+   "nav": 2.4162,
+   "acc": 2.5527,
+   "pct": 0.77
+  },
+  {
+   "date": "2025-03-12",
+   "nav": 2.414,
+   "acc": 2.5504,
+   "pct": -0.09
+  },
+  {
+   "date": "2025-03-13",
+   "nav": 2.3923,
+   "acc": 2.5279,
+   "pct": -0.9
+  },
+  {
+   "date": "2025-03-14",
+   "nav": 2.3687,
+   "acc": 2.5035,
+   "pct": -0.99
+  },
+  {
+   "date": "2025-03-17",
+   "nav": 2.3505,
+   "acc": 2.4846,
+   "pct": -0.77
+  },
+  {
+   "date": "2025-03-18",
+   "nav": 2.3262,
+   "acc": 2.4594,
+   "pct": -1.03
+  },
+  {
+   "date": "2025-03-19",
+   "nav": 2.349,
+   "acc": 2.483,
+   "pct": 0.98
+  },
+  {
+   "date": "2025-03-20",
+   "nav": 2.3487,
+   "acc": 2.4827,
+   "pct": -0.01
+  },
+  {
+   "date": "2025-03-21",
+   "nav": 2.3897,
+   "acc": 2.5252,
+   "pct": 1.75
+  },
+  {
+   "date": "2025-03-24",
+   "nav": 2.4499,
+   "acc": 2.5875,
+   "pct": 2.52
+  },
+  {
+   "date": "2025-03-25",
+   "nav": 2.4514,
+   "acc": 2.5891,
+   "pct": 0.06
+  },
+  {
+   "date": "2025-03-26",
+   "nav": 2.411,
+   "acc": 2.5473,
+   "pct": -1.65
+  },
+  {
+   "date": "2025-03-27",
+   "nav": 2.4019,
+   "acc": 2.5379,
+   "pct": -0.38
+  },
+  {
+   "date": "2025-03-28",
+   "nav": 2.4008,
+   "acc": 2.5368,
+   "pct": -0.05
+  },
+  {
+   "date": "2025-03-31",
+   "nav": 2.3628,
+   "acc": 2.4974,
+   "pct": -1.58
+  },
+  {
+   "date": "2025-04-01",
+   "nav": 2.3572,
+   "acc": 2.4916,
+   "pct": -0.24
+  },
+  {
+   "date": "2025-04-02",
+   "nav": 2.3654,
+   "acc": 2.5001,
+   "pct": 0.35
+  },
+  {
+   "date": "2025-04-03",
+   "nav": 2.3544,
+   "acc": 2.4888,
+   "pct": -0.46
+  },
+  {
+   "date": "2025-04-04",
+   "nav": 2.3356,
+   "acc": 2.4693,
+   "pct": -0.8
+  },
+  {
+   "date": "2025-04-07",
+   "nav": 2.3172,
+   "acc": 2.4502,
+   "pct": -0.79
+  },
+  {
+   "date": "2025-04-08",
+   "nav": 2.3631,
+   "acc": 2.4978,
+   "pct": 1.98
+  },
+  {
+   "date": "2025-04-09",
+   "nav": 2.3599,
+   "acc": 2.4944,
+   "pct": -0.14
+  },
+  {
+   "date": "2025-04-10",
+   "nav": 2.3395,
+   "acc": 2.4732,
+   "pct": -0.87
+  },
+  {
+   "date": "2025-04-11",
+   "nav": 2.3309,
+   "acc": 2.4643,
+   "pct": -0.37
+  },
+  {
+   "date": "2025-04-14",
+   "nav": 2.356,
+   "acc": 2.4903,
+   "pct": 1.08
+  },
+  {
+   "date": "2025-04-15",
+   "nav": 2.3393,
+   "acc": 2.473,
+   "pct": -0.71
+  },
+  {
+   "date": "2025-04-16",
+   "nav": 2.3524,
+   "acc": 2.4866,
+   "pct": 0.56
+  },
+  {
+   "date": "2025-04-17",
+   "nav": 2.3719,
+   "acc": 2.5068,
+   "pct": 0.83
+  },
+  {
+   "date": "2025-04-18",
+   "nav": 2.3921,
+   "acc": 2.5277,
+   "pct": 0.85
+  },
+  {
+   "date": "2025-04-21",
+   "nav": 2.4294,
+   "acc": 2.5663,
+   "pct": 1.56
+  },
+  {
+   "date": "2025-04-22",
+   "nav": 2.4157,
+   "acc": 2.5522,
+   "pct": -0.56
+  },
+  {
+   "date": "2025-04-23",
+   "nav": 2.4464,
+   "acc": 2.584,
+   "pct": 1.27
+  },
+  {
+   "date": "2025-04-24",
+   "nav": 2.4262,
+   "acc": 2.5631,
+   "pct": -0.83
+  },
+  {
+   "date": "2025-04-25",
+   "nav": 2.4166,
+   "acc": 2.5532,
+   "pct": -0.39
+  },
+  {
+   "date": "2025-04-28",
+   "nav": 2.4489,
+   "acc": 2.5867,
+   "pct": 1.34
+  },
+  {
+   "date": "2025-04-29",
+   "nav": 2.4717,
+   "acc": 2.6103,
+   "pct": 0.93
+  },
+  {
+   "date": "2025-04-30",
+   "nav": 2.4727,
+   "acc": 2.6113,
+   "pct": 0.04
+  },
+  {
+   "date": "2025-05-01",
+   "nav": 2.4416,
+   "acc": 2.5791,
+   "pct": -1.26
+  },
+  {
+   "date": "2025-05-02",
+   "nav": 2.4574,
+   "acc": 2.5955,
+   "pct": 0.65
+  },
+  {
+   "date": "2025-05-05",
+   "nav": 2.4414,
+   "acc": 2.579,
+   "pct": -0.65
+  },
+  {
+   "date": "2025-05-06",
+   "nav": 2.4178,
+   "acc": 2.5545,
+   "pct": -0.97
+  },
+  {
+   "date": "2025-05-07",
+   "nav": 2.4016,
+   "acc": 2.5378,
+   "pct": -0.67
+  },
+  {
+   "date": "2025-05-08",
+   "nav": 2.4089,
+   "acc": 2.5454,
+   "pct": 0.31
+  },
+  {
+   "date": "2025-05-09",
+   "nav": 2.3542,
+   "acc": 2.4887,
+   "pct": -2.27
+  },
+  {
+   "date": "2025-05-12",
+   "nav": 2.3643,
+   "acc": 2.4992,
+   "pct": 0.43
+  },
+  {
+   "date": "2025-05-13",
+   "nav": 2.3696,
+   "acc": 2.5047,
+   "pct": 0.23
+  },
+  {
+   "date": "2025-05-14",
+   "nav": 2.3554,
+   "acc": 2.49,
+   "pct": -0.6
+  },
+  {
+   "date": "2025-05-15",
+   "nav": 2.3828,
+   "acc": 2.5184,
+   "pct": 1.17
+  },
+  {
+   "date": "2025-05-16",
+   "nav": 2.3995,
+   "acc": 2.5357,
+   "pct": 0.7
+  },
+  {
+   "date": "2025-05-19",
+   "nav": 2.3846,
+   "acc": 2.5202,
+   "pct": -0.62
+  },
+  {
+   "date": "2025-05-20",
+   "nav": 2.3681,
+   "acc": 2.5031,
+   "pct": -0.69
+  },
+  {
+   "date": "2025-05-21",
+   "nav": 2.3869,
+   "acc": 2.5226,
+   "pct": 0.79
+  },
+  {
+   "date": "2025-05-22",
+   "nav": 2.3484,
+   "acc": 2.4827,
+   "pct": -1.61
+  },
+  {
+   "date": "2025-05-23",
+   "nav": 2.3408,
+   "acc": 2.4748,
+   "pct": -0.33
+  },
+  {
+   "date": "2025-05-26",
+   "nav": 2.3256,
+   "acc": 2.459,
+   "pct": -0.65
+  },
+  {
+   "date": "2025-05-27",
+   "nav": 2.3282,
+   "acc": 2.4617,
+   "pct": 0.11
+  },
+  {
+   "date": "2025-05-28",
+   "nav": 2.3344,
+   "acc": 2.4681,
+   "pct": 0.27
+  },
+  {
+   "date": "2025-05-29",
+   "nav": 2.3362,
+   "acc": 2.47,
+   "pct": 0.08
+  },
+  {
+   "date": "2025-05-30",
+   "nav": 2.3659,
+   "acc": 2.5008,
+   "pct": 1.27
+  },
+  {
+   "date": "2025-06-02",
+   "nav": 2.3726,
+   "acc": 2.5078,
+   "pct": 0.29
+  },
+  {
+   "date": "2025-06-03",
+   "nav": 2.3653,
+   "acc": 2.5003,
+   "pct": -0.31
+  },
+  {
+   "date": "2025-06-04",
+   "nav": 2.335,
+   "acc": 2.4689,
+   "pct": -1.28
+  },
+  {
+   "date": "2025-06-05",
+   "nav": 2.3542,
+   "acc": 2.4888,
+   "pct": 0.82
+  },
+  {
+   "date": "2025-06-06",
+   "nav": 2.3686,
+   "acc": 2.5037,
+   "pct": 0.61
+  },
+  {
+   "date": "2025-06-09",
+   "nav": 2.4069,
+   "acc": 2.5433,
+   "pct": 1.62
+  },
+  {
+   "date": "2025-06-10",
+   "nav": 2.3882,
+   "acc": 2.5239,
+   "pct": -0.78
+  },
+  {
+   "date": "2025-06-11",
+   "nav": 2.3898,
+   "acc": 2.5255,
+   "pct": 0.07
+  },
+  {
+   "date": "2025-06-12",
+   "nav": 2.3892,
+   "acc": 2.5248,
+   "pct": -0.03
+  },
+  {
+   "date": "2025-06-13",
+   "nav": 2.3878,
+   "acc": 2.5234,
+   "pct": -0.06
+  },
+  {
+   "date": "2025-06-16",
+   "nav": 2.389,
+   "acc": 2.5246,
+   "pct": 0.05
+  },
+  {
+   "date": "2025-06-17",
+   "nav": 2.3453,
+   "acc": 2.4793,
+   "pct": -1.83
+  },
+  {
+   "date": "2025-06-18",
+   "nav": 2.3672,
+   "acc": 2.502,
+   "pct": 0.93
+  },
+  {
+   "date": "2025-06-19",
+   "nav": 2.3849,
+   "acc": 2.5203,
+   "pct": 0.75
+  },
+  {
+   "date": "2025-06-20",
+   "nav": 2.4151,
+   "acc": 2.5516,
+   "pct": 1.27
+  },
+  {
+   "date": "2025-06-23",
+   "nav": 2.4751,
+   "acc": 2.6137,
+   "pct": 2.49
+  },
+  {
+   "date": "2025-06-24",
+   "nav": 2.4674,
+   "acc": 2.6058,
+   "pct": -0.31
+  },
+  {
+   "date": "2025-06-25",
+   "nav": 2.4673,
+   "acc": 2.6057,
+   "pct": -0.0
+  },
+  {
+   "date": "2025-06-26",
+   "nav": 2.4685,
+   "acc": 2.6069,
+   "pct": 0.05
+  },
+  {
+   "date": "2025-06-27",
+   "nav": 2.5216,
+   "acc": 2.6618,
+   "pct": 2.15
+  },
+  {
+   "date": "2025-06-30",
+   "nav": 2.475,
+   "acc": 2.6136,
+   "pct": -1.85
+  },
+  {
+   "date": "2025-07-01",
+   "nav": 2.489,
+   "acc": 2.6281,
+   "pct": 0.57
+  },
+  {
+   "date": "2025-07-02",
+   "nav": 2.4501,
+   "acc": 2.5878,
+   "pct": -1.56
+  },
+  {
+   "date": "2025-07-03",
+   "nav": 2.3822,
+   "acc": 2.5175,
+   "pct": -2.77
+  },
+  {
+   "date": "2025-07-04",
+   "nav": 2.3307,
+   "acc": 2.4641,
+   "pct": -2.16
+  },
+  {
+   "date": "2025-07-07",
+   "nav": 2.2965,
+   "acc": 2.4287,
+   "pct": -1.47
+  },
+  {
+   "date": "2025-07-08",
+   "nav": 2.3241,
+   "acc": 2.4573,
+   "pct": 1.2
+  },
+  {
+   "date": "2025-07-09",
+   "nav": 2.303,
+   "acc": 2.4354,
+   "pct": -0.91
+  },
+  {
+   "date": "2025-07-10",
+   "nav": 2.2981,
+   "acc": 2.4304,
+   "pct": -0.21
+  },
+  {
+   "date": "2025-07-11",
+   "nav": 2.2698,
+   "acc": 2.4011,
+   "pct": -1.23
+  },
+  {
+   "date": "2025-07-14",
+   "nav": 2.2857,
+   "acc": 2.4176,
+   "pct": 0.7
+  },
+  {
+   "date": "2025-07-15",
+   "nav": 2.2591,
+   "acc": 2.3901,
+   "pct": -1.16
+  },
+  {
+   "date": "2025-07-16",
+   "nav": 2.2923,
+   "acc": 2.4246,
+   "pct": 1.47
+  },
+  {
+   "date": "2025-07-17",
+   "nav": 2.2684,
+   "acc": 2.3998,
+   "pct": -1.04
+  },
+  {
+   "date": "2025-07-18",
+   "nav": 2.2504,
+   "acc": 2.3811,
+   "pct": -0.8
+  },
+  {
+   "date": "2025-07-21",
+   "nav": 2.2542,
+   "acc": 2.3851,
+   "pct": 0.17
+  },
+  {
+   "date": "2025-07-22",
+   "nav": 2.2556,
+   "acc": 2.3866,
+   "pct": 0.06
+  },
+  {
+   "date": "2025-07-23",
+   "nav": 2.2914,
+   "acc": 2.4237,
+   "pct": 1.59
+  },
+  {
+   "date": "2025-07-24",
+   "nav": 2.2952,
+   "acc": 2.4277,
+   "pct": 0.17
+  },
+  {
+   "date": "2025-07-25",
+   "nav": 2.2659,
+   "acc": 2.3973,
+   "pct": -1.28
+  },
+  {
+   "date": "2025-07-28",
+   "nav": 2.2529,
+   "acc": 2.3838,
+   "pct": -0.57
+  },
+  {
+   "date": "2025-07-29",
+   "nav": 2.2397,
+   "acc": 2.3701,
+   "pct": -0.59
+  },
+  {
+   "date": "2025-07-30",
+   "nav": 2.2582,
+   "acc": 2.3893,
+   "pct": 0.83
+  },
+  {
+   "date": "2025-07-31",
+   "nav": 2.2685,
+   "acc": 2.3999,
+   "pct": 0.45
+  },
+  {
+   "date": "2025-08-01",
+   "nav": 2.2664,
+   "acc": 2.3977,
+   "pct": -0.09
+  },
+  {
+   "date": "2025-08-04",
+   "nav": 2.2887,
+   "acc": 2.4208,
+   "pct": 0.98
+  },
+  {
+   "date": "2025-08-05",
+   "nav": 2.2764,
+   "acc": 2.408,
+   "pct": -0.54
+  },
+  {
+   "date": "2025-08-06",
+   "nav": 2.2739,
+   "acc": 2.4054,
+   "pct": -0.11
+  },
+  {
+   "date": "2025-08-07",
+   "nav": 2.2792,
+   "acc": 2.4109,
+   "pct": 0.23
+  },
+  {
+   "date": "2025-08-08",
+   "nav": 2.3179,
+   "acc": 2.4511,
+   "pct": 1.7
+  },
+  {
+   "date": "2025-08-11",
+   "nav": 2.3163,
+   "acc": 2.4494,
+   "pct": -0.07
+  },
+  {
+   "date": "2025-08-12",
+   "nav": 2.3083,
+   "acc": 2.4411,
+   "pct": -0.34
+  },
+  {
+   "date": "2025-08-13",
+   "nav": 2.2829,
+   "acc": 2.4148,
+   "pct": -1.1
+  },
+  {
+   "date": "2025-08-14",
+   "nav": 2.3008,
+   "acc": 2.4333,
+   "pct": 0.78
+  },
+  {
+   "date": "2025-08-15",
+   "nav": 2.2869,
+   "acc": 2.4189,
+   "pct": -0.6
+  },
+  {
+   "date": "2025-08-18",
+   "nav": 2.2963,
+   "acc": 2.4286,
+   "pct": 0.41
+  },
+  {
+   "date": "2025-08-19",
+   "nav": 2.2496,
+   "acc": 2.3802,
+   "pct": -2.03
+  },
+  {
+   "date": "2025-08-20",
+   "nav": 2.276,
+   "acc": 2.4075,
+   "pct": 1.17
+  },
+  {
+   "date": "2025-08-21",
+   "nav": 2.2438,
+   "acc": 2.3742,
+   "pct": -1.41
+  },
+  {
+   "date": "2025-08-22",
+   "nav": 2.2256,
+   "acc": 2.3554,
+   "pct": -0.81
+  },
+  {
+   "date": "2025-08-25",
+   "nav": 2.2521,
+   "acc": 2.3828,
+   "pct": 1.19
+  },
+  {
+   "date": "2025-08-26",
+   "nav": 2.2202,
+   "acc": 2.3497,
+   "pct": -1.42
+  },
+  {
+   "date": "2025-08-27",
+   "nav": 2.2191,
+   "acc": 2.3486,
+   "pct": -0.05
+  },
+  {
+   "date": "2025-08-28",
+   "nav": 2.2217,
+   "acc": 2.3513,
+   "pct": 0.12
+  },
+  {
+   "date": "2025-08-29",
+   "nav": 2.1984,
+   "acc": 2.3271,
+   "pct": -1.05
+  },
+  {
+   "date": "2025-09-01",
+   "nav": 2.2313,
+   "acc": 2.3613,
+   "pct": 1.5
+  },
+  {
+   "date": "2025-09-02",
+   "nav": 2.2685,
+   "acc": 2.3999,
+   "pct": 1.67
+  },
+  {
+   "date": "2025-09-03",
+   "nav": 2.2207,
+   "acc": 2.3503,
+   "pct": -2.11
+  },
+  {
+   "date": "2025-09-04",
+   "nav": 2.1865,
+   "acc": 2.3148,
+   "pct": -1.54
+  },
+  {
+   "date": "2025-09-05",
+   "nav": 2.2065,
+   "acc": 2.3356,
+   "pct": 0.92
+  },
+  {
+   "date": "2025-09-08",
+   "nav": 2.176,
+   "acc": 2.304,
+   "pct": -1.38
+  },
+  {
+   "date": "2025-09-09",
+   "nav": 2.1676,
+   "acc": 2.2953,
+   "pct": -0.39
+  },
+  {
+   "date": "2025-09-10",
+   "nav": 2.1715,
+   "acc": 2.2993,
+   "pct": 0.18
+  },
+  {
+   "date": "2025-09-11",
+   "nav": 2.1887,
+   "acc": 2.3171,
+   "pct": 0.79
+  },
+  {
+   "date": "2025-09-12",
+   "nav": 2.1842,
+   "acc": 2.3124,
+   "pct": -0.21
+  },
+  {
+   "date": "2025-09-15",
+   "nav": 2.1873,
+   "acc": 2.3156,
+   "pct": 0.14
+  },
+  {
+   "date": "2025-09-16",
+   "nav": 2.1696,
+   "acc": 2.2973,
+   "pct": -0.81
+  },
+  {
+   "date": "2025-09-17",
+   "nav": 2.2009,
+   "acc": 2.3298,
+   "pct": 1.44
+  },
+  {
+   "date": "2025-09-18",
+   "nav": 2.1898,
+   "acc": 2.3183,
+   "pct": -0.5
+  },
+  {
+   "date": "2025-09-19",
+   "nav": 2.1987,
+   "acc": 2.3275,
+   "pct": 0.41
+  },
+  {
+   "date": "2025-09-22",
+   "nav": 2.1873,
+   "acc": 2.3156,
+   "pct": -0.52
+  },
+  {
+   "date": "2025-09-23",
+   "nav": 2.1906,
+   "acc": 2.3191,
+   "pct": 0.15
+  },
+  {
+   "date": "2025-09-24",
+   "nav": 2.1874,
+   "acc": 2.3158,
+   "pct": -0.15
+  },
+  {
+   "date": "2025-09-25",
+   "nav": 2.1843,
+   "acc": 2.3126,
+   "pct": -0.14
+  },
+  {
+   "date": "2025-09-26",
+   "nav": 2.161,
+   "acc": 2.2884,
+   "pct": -1.07
+  },
+  {
+   "date": "2025-09-29",
+   "nav": 2.1805,
+   "acc": 2.3087,
+   "pct": 0.9
+  },
+  {
+   "date": "2025-09-30",
+   "nav": 2.2149,
+   "acc": 2.3444,
+   "pct": 1.58
+  },
+  {
+   "date": "2025-10-01",
+   "nav": 2.2216,
+   "acc": 2.3513,
+   "pct": 0.3
+  },
+  {
+   "date": "2025-10-02",
+   "nav": 2.2401,
+   "acc": 2.3705,
+   "pct": 0.83
+  },
+  {
+   "date": "2025-10-03",
+   "nav": 2.2614,
+   "acc": 2.3925,
+   "pct": 0.95
+  },
+  {
+   "date": "2025-10-06",
+   "nav": 2.2851,
+   "acc": 2.417,
+   "pct": 1.05
+  },
+  {
+   "date": "2025-10-07",
+   "nav": 2.2935,
+   "acc": 2.4257,
+   "pct": 0.37
+  },
+  {
+   "date": "2025-10-08",
+   "nav": 2.2996,
+   "acc": 2.4321,
+   "pct": 0.27
+  },
+  {
+   "date": "2025-10-09",
+   "nav": 2.3221,
+   "acc": 2.4554,
+   "pct": 0.98
+  },
+  {
+   "date": "2025-10-10",
+   "nav": 2.3247,
+   "acc": 2.4581,
+   "pct": 0.11
+  },
+  {
+   "date": "2025-10-13",
+   "nav": 2.3009,
+   "acc": 2.4335,
+   "pct": -1.02
+  },
+  {
+   "date": "2025-10-14",
+   "nav": 2.3023,
+   "acc": 2.435,
+   "pct": 0.06
+  },
+  {
+   "date": "2025-10-15",
+   "nav": 2.2558,
+   "acc": 2.3868,
+   "pct": -2.02
+  },
+  {
+   "date": "2025-10-16",
+   "nav": 2.2565,
+   "acc": 2.3875,
+   "pct": 0.03
+  },
+  {
+   "date": "2025-10-17",
+   "nav": 2.2675,
+   "acc": 2.3989,
+   "pct": 0.49
+  },
+  {
+   "date": "2025-10-20",
+   "nav": 2.2988,
+   "acc": 2.4314,
+   "pct": 1.38
+  },
+  {
+   "date": "2025-10-21",
+   "nav": 2.3034,
+   "acc": 2.4362,
+   "pct": 0.2
+  },
+  {
+   "date": "2025-10-22",
+   "nav": 2.3275,
+   "acc": 2.4612,
+   "pct": 1.05
+  },
+  {
+   "date": "2025-10-23",
+   "nav": 2.3283,
+   "acc": 2.4621,
+   "pct": 0.04
+  },
+  {
+   "date": "2025-10-24",
+   "nav": 2.3032,
+   "acc": 2.4361,
+   "pct": -1.08
+  },
+  {
+   "date": "2025-10-27",
+   "nav": 2.2687,
+   "acc": 2.4003,
+   "pct": -1.5
+  },
+  {
+   "date": "2025-10-28",
+   "nav": 2.2456,
+   "acc": 2.3763,
+   "pct": -1.02
+  },
+  {
+   "date": "2025-10-29",
+   "nav": 2.213,
+   "acc": 2.3425,
+   "pct": -1.45
+  },
+  {
+   "date": "2025-10-30",
+   "nav": 2.2291,
+   "acc": 2.3592,
+   "pct": 0.73
+  },
+  {
+   "date": "2025-10-31",
+   "nav": 2.2249,
+   "acc": 2.3548,
+   "pct": -0.19
+  },
+  {
+   "date": "2025-11-03",
+   "nav": 2.2395,
+   "acc": 2.37,
+   "pct": 0.66
+  },
+  {
+   "date": "2025-11-04",
+   "nav": 2.2421,
+   "acc": 2.3727,
+   "pct": 0.12
+  },
+  {
+   "date": "2025-11-05",
+   "nav": 2.2684,
+   "acc": 2.4,
+   "pct": 1.17
+  },
+  {
+   "date": "2025-11-06",
+   "nav": 2.2954,
+   "acc": 2.428,
+   "pct": 1.19
+  },
+  {
+   "date": "2025-11-07",
+   "nav": 2.2801,
+   "acc": 2.4122,
+   "pct": -0.67
+  },
+  {
+   "date": "2025-11-10",
+   "nav": 2.2741,
+   "acc": 2.406,
+   "pct": -0.26
+  },
+  {
+   "date": "2025-11-11",
+   "nav": 2.2618,
+   "acc": 2.3932,
+   "pct": -0.54
+  },
+  {
+   "date": "2025-11-12",
+   "nav": 2.2227,
+   "acc": 2.3527,
+   "pct": -1.73
+  },
+  {
+   "date": "2025-11-13",
+   "nav": 2.2399,
+   "acc": 2.3705,
+   "pct": 0.77
+  },
+  {
+   "date": "2025-11-14",
+   "nav": 2.2697,
+   "acc": 2.4014,
+   "pct": 1.33
+  },
+  {
+   "date": "2025-11-17",
+   "nav": 2.2704,
+   "acc": 2.4021,
+   "pct": 0.03
+  },
+  {
+   "date": "2025-11-18",
+   "nav": 2.2591,
+   "acc": 2.3903,
+   "pct": -0.5
+  },
+  {
+   "date": "2025-11-19",
+   "nav": 2.2868,
+   "acc": 2.419,
+   "pct": 1.22
+  },
+  {
+   "date": "2025-11-20",
+   "nav": 2.2293,
+   "acc": 2.3594,
+   "pct": -2.52
+  },
+  {
+   "date": "2025-11-21",
+   "nav": 2.2344,
+   "acc": 2.3647,
+   "pct": 0.23
+  },
+  {
+   "date": "2025-11-24",
+   "nav": 2.2387,
+   "acc": 2.3692,
+   "pct": 0.19
+  },
+  {
+   "date": "2025-11-25",
+   "nav": 2.2256,
+   "acc": 2.3556,
+   "pct": -0.58
+  },
+  {
+   "date": "2025-11-26",
+   "nav": 2.2601,
+   "acc": 2.3914,
+   "pct": 1.55
+  },
+  {
+   "date": "2025-11-27",
+   "nav": 2.2848,
+   "acc": 2.417,
+   "pct": 1.09
+  },
+  {
+   "date": "2025-11-28",
+   "nav": 2.2791,
+   "acc": 2.4111,
+   "pct": -0.25
+  },
+  {
+   "date": "2025-12-01",
+   "nav": 2.2778,
+   "acc": 2.4097,
+   "pct": -0.06
+  },
+  {
+   "date": "2025-12-02",
+   "nav": 2.269,
+   "acc": 2.4006,
+   "pct": -0.39
+  },
+  {
+   "date": "2025-12-03",
+   "nav": 2.2572,
+   "acc": 2.3884,
+   "pct": -0.52
+  },
+  {
+   "date": "2025-12-04",
+   "nav": 2.2259,
+   "acc": 2.3559,
+   "pct": -1.39
+  },
+  {
+   "date": "2025-12-05",
+   "nav": 2.2601,
+   "acc": 2.3914,
+   "pct": 1.54
+  },
+  {
+   "date": "2025-12-08",
+   "nav": 2.2862,
+   "acc": 2.4185,
+   "pct": 1.16
+  },
+  {
+   "date": "2025-12-09",
+   "nav": 2.3069,
+   "acc": 2.44,
+   "pct": 0.91
+  },
+  {
+   "date": "2025-12-10",
+   "nav": 2.2803,
+   "acc": 2.4124,
+   "pct": -1.15
+  },
+  {
+   "date": "2025-12-11",
+   "nav": 2.3328,
+   "acc": 2.4668,
+   "pct": 2.3
+  },
+  {
+   "date": "2025-12-12",
+   "nav": 2.3839,
+   "acc": 2.5198,
+   "pct": 2.19
+  },
+  {
+   "date": "2025-12-15",
+   "nav": 2.3897,
+   "acc": 2.5258,
+   "pct": 0.24
+  },
+  {
+   "date": "2025-12-16",
+   "nav": 2.3671,
+   "acc": 2.5024,
+   "pct": -0.95
+  },
+  {
+   "date": "2025-12-17",
+   "nav": 2.3457,
+   "acc": 2.4802,
+   "pct": -0.91
+  },
+  {
+   "date": "2025-12-18",
+   "nav": 2.3573,
+   "acc": 2.4922,
+   "pct": 0.49
+  },
+  {
+   "date": "2025-12-19",
+   "nav": 2.3347,
+   "acc": 2.4688,
+   "pct": -0.96
+  },
+  {
+   "date": "2025-12-22",
+   "nav": 2.3347,
+   "acc": 2.4688,
+   "pct": -0.0
+  },
+  {
+   "date": "2025-12-23",
+   "nav": 2.3632,
+   "acc": 2.4984,
+   "pct": 1.22
+  },
+  {
+   "date": "2025-12-24",
+   "nav": 2.3253,
+   "acc": 2.4592,
+   "pct": -1.6
+  },
+  {
+   "date": "2025-12-25",
+   "nav": 2.3769,
+   "acc": 2.5127,
+   "pct": 2.22
+  },
+  {
+   "date": "2025-12-26",
+   "nav": 2.4183,
+   "acc": 2.5556,
+   "pct": 1.74
+  },
+  {
+   "date": "2025-12-29",
+   "nav": 2.3866,
+   "acc": 2.5228,
+   "pct": -1.31
+  },
+  {
+   "date": "2025-12-30",
+   "nav": 2.3508,
+   "acc": 2.4857,
+   "pct": -1.5
+  },
+  {
+   "date": "2025-12-31",
+   "nav": 2.3444,
+   "acc": 2.4791,
+   "pct": -0.27
+  },
+  {
+   "date": "2026-01-01",
+   "nav": 2.319,
+   "acc": 2.4527,
+   "pct": -1.09
+  },
+  {
+   "date": "2026-01-02",
+   "nav": 2.3132,
+   "acc": 2.4467,
+   "pct": -0.25
+  },
+  {
+   "date": "2026-01-05",
+   "nav": 2.2491,
+   "acc": 2.3802,
+   "pct": -2.77
+  },
+  {
+   "date": "2026-01-06",
+   "nav": 2.2443,
+   "acc": 2.3753,
+   "pct": -0.21
+  },
+  {
+   "date": "2026-01-07",
+   "nav": 2.2892,
+   "acc": 2.4218,
+   "pct": 2.0
+  },
+  {
+   "date": "2026-01-08",
+   "nav": 2.2622,
+   "acc": 2.3938,
+   "pct": -1.18
+  },
+  {
+   "date": "2026-01-09",
+   "nav": 2.2563,
+   "acc": 2.3877,
+   "pct": -0.26
+  },
+  {
+   "date": "2026-01-12",
+   "nav": 2.2206,
+   "acc": 2.3506,
+   "pct": -1.58
+  },
+  {
+   "date": "2026-01-13",
+   "nav": 2.2368,
+   "acc": 2.3675,
+   "pct": 0.73
+  },
+  {
+   "date": "2026-01-14",
+   "nav": 2.2321,
+   "acc": 2.3627,
+   "pct": -0.21
+  },
+  {
+   "date": "2026-01-15",
+   "nav": 2.2801,
+   "acc": 2.4125,
+   "pct": 2.15
+  },
+  {
+   "date": "2026-01-16",
+   "nav": 2.2861,
+   "acc": 2.4187,
+   "pct": 0.26
+  },
+  {
+   "date": "2026-01-19",
+   "nav": 2.2777,
+   "acc": 2.41,
+   "pct": -0.37
+  },
+  {
+   "date": "2026-01-20",
+   "nav": 2.2922,
+   "acc": 2.425,
+   "pct": 0.64
+  },
+  {
+   "date": "2026-01-21",
+   "nav": 2.2804,
+   "acc": 2.4128,
+   "pct": -0.51
+  },
+  {
+   "date": "2026-01-22",
+   "nav": 2.248,
+   "acc": 2.3792,
+   "pct": -1.42
+  },
+  {
+   "date": "2026-01-23",
+   "nav": 2.2562,
+   "acc": 2.3877,
+   "pct": 0.37
+  },
+  {
+   "date": "2026-01-26",
+   "nav": 2.2527,
+   "acc": 2.3841,
+   "pct": -0.15
+  },
+  {
+   "date": "2026-01-27",
+   "nav": 2.2576,
+   "acc": 2.3892,
+   "pct": 0.22
+  },
+  {
+   "date": "2026-01-28",
+   "nav": 2.2677,
+   "acc": 2.3996,
+   "pct": 0.45
+  },
+  {
+   "date": "2026-01-29",
+   "nav": 2.2559,
+   "acc": 2.3874,
+   "pct": -0.52
+  },
+  {
+   "date": "2026-01-30",
+   "nav": 2.2671,
+   "acc": 2.399,
+   "pct": 0.5
+  },
+  {
+   "date": "2026-02-02",
+   "nav": 2.3108,
+   "acc": 2.4443,
+   "pct": 1.93
+  },
+  {
+   "date": "2026-02-03",
+   "nav": 2.2838,
+   "acc": 2.4163,
+   "pct": -1.17
+  },
+  {
+   "date": "2026-02-04",
+   "nav": 2.3278,
+   "acc": 2.4619,
+   "pct": 1.93
+  },
+  {
+   "date": "2026-02-05",
+   "nav": 2.3225,
+   "acc": 2.4564,
+   "pct": -0.23
+  },
+  {
+   "date": "2026-02-06",
+   "nav": 2.304,
+   "acc": 2.4372,
+   "pct": -0.8
+  },
+  {
+   "date": "2026-02-09",
+   "nav": 2.3657,
+   "acc": 2.5012,
+   "pct": 2.68
+  },
+  {
+   "date": "2026-02-10",
+   "nav": 2.3706,
+   "acc": 2.5062,
+   "pct": 0.21
+  },
+  {
+   "date": "2026-02-11",
+   "nav": 2.4068,
+   "acc": 2.5437,
+   "pct": 1.53
+  },
+  {
+   "date": "2026-02-12",
+   "nav": 2.4291,
+   "acc": 2.5668,
+   "pct": 0.93
+  },
+  {
+   "date": "2026-02-13",
+   "nav": 2.3856,
+   "acc": 2.5217,
+   "pct": -1.79
+  },
+  {
+   "date": "2026-02-16",
+   "nav": 2.3896,
+   "acc": 2.5259,
+   "pct": 0.17
+  },
+  {
+   "date": "2026-02-17",
+   "nav": 2.3768,
+   "acc": 2.5127,
+   "pct": -0.53
+  },
+  {
+   "date": "2026-02-18",
+   "nav": 2.343,
+   "acc": 2.4776,
+   "pct": -1.42
+  },
+  {
+   "date": "2026-02-19",
+   "nav": 2.2987,
+   "acc": 2.4317,
+   "pct": -1.89
+  },
+  {
+   "date": "2026-02-20",
+   "nav": 2.3021,
+   "acc": 2.4352,
+   "pct": 0.15
+  },
+  {
+   "date": "2026-02-23",
+   "nav": 2.3177,
+   "acc": 2.4514,
+   "pct": 0.68
+  },
+  {
+   "date": "2026-02-24",
+   "nav": 2.3284,
+   "acc": 2.4625,
+   "pct": 0.46
+  },
+  {
+   "date": "2026-02-25",
+   "nav": 2.3215,
+   "acc": 2.4554,
+   "pct": -0.3
+  },
+  {
+   "date": "2026-02-26",
+   "nav": 2.3022,
+   "acc": 2.4354,
+   "pct": -0.83
+  },
+  {
+   "date": "2026-02-27",
+   "nav": 2.2783,
+   "acc": 2.4106,
+   "pct": -1.04
+  },
+  {
+   "date": "2026-03-02",
+   "nav": 2.2654,
+   "acc": 2.3972,
+   "pct": -0.57
+  },
+  {
+   "date": "2026-03-03",
+   "nav": 2.2408,
+   "acc": 2.3717,
+   "pct": -1.09
+  },
+  {
+   "date": "2026-03-04",
+   "nav": 2.2367,
+   "acc": 2.3674,
+   "pct": -0.18
+  },
+  {
+   "date": "2026-03-05",
+   "nav": 2.237,
+   "acc": 2.3677,
+   "pct": 0.01
+  },
+  {
+   "date": "2026-03-06",
+   "nav": 2.216,
+   "acc": 2.3459,
+   "pct": -0.94
+  },
+  {
+   "date": "2026-03-09",
+   "nav": 2.2112,
+   "acc": 2.3409,
+   "pct": -0.22
+  },
+  {
+   "date": "2026-03-10",
+   "nav": 2.1937,
+   "acc": 2.3228,
+   "pct": -0.79
+  },
+  {
+   "date": "2026-03-11",
+   "nav": 2.1944,
+   "acc": 2.3235,
+   "pct": 0.03
+  },
+  {
+   "date": "2026-03-12",
+   "nav": 2.2073,
+   "acc": 2.3369,
+   "pct": 0.59
+  },
+  {
+   "date": "2026-03-13",
+   "nav": 2.2124,
+   "acc": 2.3422,
+   "pct": 0.23
+  },
+  {
+   "date": "2026-03-16",
+   "nav": 2.2246,
+   "acc": 2.3548,
+   "pct": 0.55
+  },
+  {
+   "date": "2026-03-17",
+   "nav": 2.1854,
+   "acc": 2.3142,
+   "pct": -1.76
+  },
+  {
+   "date": "2026-03-18",
+   "nav": 2.1772,
+   "acc": 2.3057,
+   "pct": -0.38
+  },
+  {
+   "date": "2026-03-19",
+   "nav": 2.1846,
+   "acc": 2.3133,
+   "pct": 0.34
+  },
+  {
+   "date": "2026-03-20",
+   "nav": 2.2006,
+   "acc": 2.33,
+   "pct": 0.73
+  },
+  {
+   "date": "2026-03-23",
+   "nav": 2.1631,
+   "acc": 2.2911,
+   "pct": -1.7
+  },
+  {
+   "date": "2026-03-24",
+   "nav": 2.1676,
+   "acc": 2.2958,
+   "pct": 0.21
+  },
+  {
+   "date": "2026-03-25",
+   "nav": 2.1969,
+   "acc": 2.3262,
+   "pct": 1.35
+  },
+  {
+   "date": "2026-03-26",
+   "nav": 2.1934,
+   "acc": 2.3226,
+   "pct": -0.16
+  },
+  {
+   "date": "2026-03-27",
+   "nav": 2.1919,
+   "acc": 2.3211,
+   "pct": -0.07
+  },
+  {
+   "date": "2026-03-30",
+   "nav": 2.2035,
+   "acc": 2.3331,
+   "pct": 0.53
+  },
+  {
+   "date": "2026-03-31",
+   "nav": 2.2102,
+   "acc": 2.3401,
+   "pct": 0.31
+  },
+  {
+   "date": "2026-04-01",
+   "nav": 2.2272,
+   "acc": 2.3578,
+   "pct": 0.77
+  },
+  {
+   "date": "2026-04-02",
+   "nav": 2.2298,
+   "acc": 2.3605,
+   "pct": 0.12
+  },
+  {
+   "date": "2026-04-03",
+   "nav": 2.2343,
+   "acc": 2.3652,
+   "pct": 0.2
+  },
+  {
+   "date": "2026-04-06",
+   "nav": 2.2161,
+   "acc": 2.3463,
+   "pct": -0.81
+  },
+  {
+   "date": "2026-04-07",
+   "nav": 2.2128,
+   "acc": 2.3429,
+   "pct": -0.15
+  },
+  {
+   "date": "2026-04-08",
+   "nav": 2.2438,
+   "acc": 2.3751,
+   "pct": 1.4
+  },
+  {
+   "date": "2026-04-09",
+   "nav": 2.2396,
+   "acc": 2.3708,
+   "pct": -0.19
+  },
+  {
+   "date": "2026-04-10",
+   "nav": 2.2363,
+   "acc": 2.3674,
+   "pct": -0.15
+  },
+  {
+   "date": "2026-04-13",
+   "nav": 2.2252,
+   "acc": 2.3558,
+   "pct": -0.5
+  },
+  {
+   "date": "2026-04-14",
+   "nav": 2.2451,
+   "acc": 2.3764,
+   "pct": 0.89
+  },
+  {
+   "date": "2026-04-15",
+   "nav": 2.225,
+   "acc": 2.3556,
+   "pct": -0.89
+  },
+  {
+   "date": "2026-04-16",
+   "nav": 2.2479,
+   "acc": 2.3793,
+   "pct": 1.03
+  },
+  {
+   "date": "2026-04-17",
+   "nav": 2.2258,
+   "acc": 2.3564,
+   "pct": -0.98
+  },
+  {
+   "date": "2026-04-20",
+   "nav": 2.201,
+   "acc": 2.3307,
+   "pct": -1.11
+  },
+  {
+   "date": "2026-04-21",
+   "nav": 2.2067,
+   "acc": 2.3367,
+   "pct": 0.26
+  },
+  {
+   "date": "2026-04-22",
+   "nav": 2.2106,
+   "acc": 2.3408,
+   "pct": 0.18
+  },
+  {
+   "date": "2026-04-23",
+   "nav": 2.2186,
+   "acc": 2.3491,
+   "pct": 0.36
+  },
+  {
+   "date": "2026-04-24",
+   "nav": 2.2451,
+   "acc": 2.3766,
+   "pct": 1.19
+  },
+  {
+   "date": "2026-04-27",
+   "nav": 2.2358,
+   "acc": 2.367,
+   "pct": -0.41
+  },
+  {
+   "date": "2026-04-28",
+   "nav": 2.2474,
+   "acc": 2.379,
+   "pct": 0.52
+  },
+  {
+   "date": "2026-04-29",
+   "nav": 2.226,
+   "acc": 2.3568,
+   "pct": -0.95
+  },
+  {
+   "date": "2026-04-30",
+   "nav": 2.2573,
+   "acc": 2.3893,
+   "pct": 1.41
+  },
+  {
+   "date": "2026-05-01",
+   "nav": 2.2737,
+   "acc": 2.4063,
+   "pct": 0.73
+  },
+  {
+   "date": "2026-05-04",
+   "nav": 2.2878,
+   "acc": 2.4209,
+   "pct": 0.62
+  },
+  {
+   "date": "2026-05-05",
+   "nav": 2.2933,
+   "acc": 2.4266,
+   "pct": 0.24
+  },
+  {
+   "date": "2026-05-06",
+   "nav": 2.2745,
+   "acc": 2.4071,
+   "pct": -0.82
+  },
+  {
+   "date": "2026-05-07",
+   "nav": 2.2672,
+   "acc": 2.3996,
+   "pct": -0.32
+  },
+  {
+   "date": "2026-05-08",
+   "nav": 2.2804,
+   "acc": 2.4133,
+   "pct": 0.58
+  },
+  {
+   "date": "2026-05-11",
+   "nav": 2.2808,
+   "acc": 2.4137,
+   "pct": 0.02
+  },
+  {
+   "date": "2026-05-12",
+   "nav": 2.2847,
+   "acc": 2.4178,
+   "pct": 0.17
+  },
+  {
+   "date": "2026-05-13",
+   "nav": 2.2517,
+   "acc": 2.3836,
+   "pct": -1.44
+  },
+  {
+   "date": "2026-05-14",
+   "nav": 2.257,
+   "acc": 2.3891,
+   "pct": 0.23
+  },
+  {
+   "date": "2026-05-15",
+   "nav": 2.2408,
+   "acc": 2.3723,
+   "pct": -0.72
+  },
+  {
+   "date": "2026-05-18",
+   "nav": 2.2152,
+   "acc": 2.3457,
+   "pct": -1.14
+  },
+  {
+   "date": "2026-05-19",
+   "nav": 2.2123,
+   "acc": 2.3427,
+   "pct": -0.13
+  },
+  {
+   "date": "2026-05-20",
+   "nav": 2.1684,
+   "acc": 2.2972,
+   "pct": -1.98
+  },
+  {
+   "date": "2026-05-21",
+   "nav": 2.1857,
+   "acc": 2.3151,
+   "pct": 0.8
+  },
+  {
+   "date": "2026-05-22",
+   "nav": 2.2068,
+   "acc": 2.337,
+   "pct": 0.96
+  },
+  {
+   "date": "2026-05-25",
+   "nav": 2.2063,
+   "acc": 2.3365,
+   "pct": -0.02
+  },
+  {
+   "date": "2026-05-26",
+   "nav": 2.1833,
+   "acc": 2.3126,
+   "pct": -1.04
+  },
+  {
+   "date": "2026-05-27",
+   "nav": 2.1616,
+   "acc": 2.2901,
+   "pct": -0.99
+  },
+  {
+   "date": "2026-05-28",
+   "nav": 2.1588,
+   "acc": 2.2872,
+   "pct": -0.13
+  },
+  {
+   "date": "2026-05-29",
+   "nav": 2.1027,
+   "acc": 2.2289,
+   "pct": -2.6
+  },
+  {
+   "date": "2026-06-01",
+   "nav": 2.1076,
+   "acc": 2.234,
+   "pct": 0.23
+  },
+  {
+   "date": "2026-06-02",
+   "nav": 2.1236,
+   "acc": 2.2506,
+   "pct": 0.76
+  },
+  {
+   "date": "2026-06-03",
+   "nav": 2.1172,
+   "acc": 2.2439,
+   "pct": -0.3
+  },
+  {
+   "date": "2026-06-04",
+   "nav": 2.1066,
+   "acc": 2.2329,
+   "pct": -0.5
+  },
+  {
+   "date": "2026-06-05",
+   "nav": 2.1115,
+   "acc": 2.238,
+   "pct": 0.23
+  },
+  {
+   "date": "2026-06-08",
+   "nav": 2.1203,
+   "acc": 2.2472,
+   "pct": 0.42
+  },
+  {
+   "date": "2026-06-09",
+   "nav": 2.1463,
+   "acc": 2.2742,
+   "pct": 1.23
+  },
+  {
+   "date": "2026-06-10",
+   "nav": 2.1475,
+   "acc": 2.2755,
+   "pct": 0.06
+  },
+  {
+   "date": "2026-06-11",
+   "nav": 2.1322,
+   "acc": 2.2596,
+   "pct": -0.71
+  },
+  {
+   "date": "2026-06-12",
+   "nav": 2.1223,
+   "acc": 2.2493,
+   "pct": -0.47
+  },
+  {
+   "date": "2026-06-15",
+   "nav": 2.1273,
+   "acc": 2.2545,
+   "pct": 0.23
+  },
+  {
+   "date": "2026-06-16",
+   "nav": 2.1641,
+   "acc": 2.2927,
+   "pct": 1.73
+  },
+  {
+   "date": "2026-06-17",
+   "nav": 2.1574,
+   "acc": 2.2857,
+   "pct": -0.31
+  },
+  {
+   "date": "2026-06-18",
+   "nav": 2.1335,
+   "acc": 2.2609,
+   "pct": -1.11
+  },
+  {
+   "date": "2026-06-19",
+   "nav": 2.1141,
+   "acc": 2.2407,
+   "pct": -0.91
+  },
+  {
+   "date": "2026-06-22",
+   "nav": 2.0666,
+   "acc": 2.1914,
+   "pct": -2.24
+  },
+  {
+   "date": "2026-06-23",
+   "nav": 2.0748,
+   "acc": 2.1999,
+   "pct": 0.4
+  },
+  {
+   "date": "2026-06-24",
+   "nav": 2.0448,
+   "acc": 2.1688,
+   "pct": -1.44
+  },
+  {
+   "date": "2026-06-25",
+   "nav": 2.0181,
+   "acc": 2.1411,
+   "pct": -1.31
+  },
+  {
+   "date": "2026-06-26",
+   "nav": 1.9754,
+   "acc": 2.0967,
+   "pct": -2.11
+  },
+  {
+   "date": "2026-06-29",
+   "nav": 1.9521,
+   "acc": 2.0725,
+   "pct": -1.18
+  },
+  {
+   "date": "2026-06-30",
+   "nav": 1.9649,
+   "acc": 2.0858,
+   "pct": 0.66
+  },
+  {
+   "date": "2026-07-01",
+   "nav": 1.9376,
+   "acc": 2.0574,
+   "pct": -1.39
+  },
+  {
+   "date": "2026-07-02",
+   "nav": 1.9014,
+   "acc": 2.0198,
+   "pct": -1.87
+  },
+  {
+   "date": "2026-07-03",
+   "nav": 1.9058,
+   "acc": 2.0244,
+   "pct": 0.23
+  },
+  {
+   "date": "2026-07-06",
+   "nav": 1.8994,
+   "acc": 2.0178,
+   "pct": -0.33
+  },
+  {
+   "date": "2026-07-07",
+   "nav": 1.909,
+   "acc": 2.0278,
+   "pct": 0.51
+  },
+  {
+   "date": "2026-07-08",
+   "nav": 1.9251,
+   "acc": 2.0445,
+   "pct": 0.84
+  },
+  {
+   "date": "2026-07-09",
+   "nav": 1.9256,
+   "acc": 2.0451,
+   "pct": 0.03
+  },
+  {
+   "date": "2026-07-10",
+   "nav": 1.8991,
+   "acc": 2.0175,
+   "pct": -1.38
+  },
+  {
+   "date": "2026-07-13",
+   "nav": 1.8972,
+   "acc": 2.0156,
+   "pct": -0.1
+  },
+  {
+   "date": "2026-07-14",
+   "nav": 1.9082,
+   "acc": 2.0271,
+   "pct": 0.58
+  },
+  {
+   "date": "2026-07-15",
+   "nav": 1.8968,
+   "acc": 2.0152,
+   "pct": -0.6
+  },
+  {
+   "date": "2026-07-16",
+   "nav": 1.8678,
+   "acc": 1.985,
+   "pct": -1.53
+  },
+  {
+   "date": "2026-07-17",
+   "nav": 1.8909,
+   "acc": 2.0091,
+   "pct": 1.24
+  },
+  {
+   "date": "2026-07-20",
+   "nav": 1.8831,
+   "acc": 2.0009,
+   "pct": -0.42
+  },
+  {
+   "date": "2026-07-21",
+   "nav": 1.8754,
+   "acc": 1.9929,
+   "pct": -0.41
+  },
+  {
+   "date": "2026-07-22",
+   "nav": 1.8764,
+   "acc": 1.994,
+   "pct": 0.05
+  },
+  {
+   "date": "2026-07-23",
+   "nav": 1.8981,
+   "acc": 2.0166,
+   "pct": 1.16
+  },
+  {
+   "date": "2026-07-24",
+   "nav": 1.9042,
+   "acc": 2.023,
+   "pct": 0.32
+  },
+  {
+   "date": "2026-07-27",
+   "nav": 1.898,
+   "acc": 2.0165,
+   "pct": -0.33
+  },
+  {
+   "date": "2026-07-28",
+   "nav": 1.9128,
+   "acc": 2.0319,
+   "pct": 0.78
+  },
+  {
+   "date": "2026-07-29",
+   "nav": 1.9582,
+   "acc": 2.0792,
+   "pct": 2.37
+  },
+  {
+   "date": "2026-07-30",
+   "nav": 1.9885,
+   "acc": 2.1107,
+   "pct": 1.55
+  },
+  {
+   "date": "2026-07-31",
+   "nav": 2.0038,
+   "acc": 2.1266,
+   "pct": 0.77
+  },
+  {
+   "date": "2026-08-03",
+   "nav": 1.9801,
+   "acc": 2.1019,
+   "pct": -1.18
+  },
+  {
+   "date": "2026-08-04",
+   "nav": 2.0617,
+   "acc": 2.1868,
+   "pct": 4.12
+  },
+  {
+   "date": "2026-08-05",
+   "nav": 2.0356,
+   "acc": 2.1596,
+   "pct": -1.27
+  },
+  {
+   "date": "2026-08-06",
+   "nav": 2.0281,
+   "acc": 2.1518,
+   "pct": -0.37
+  },
+  {
+   "date": "2026-08-07",
+   "nav": 2.0134,
+   "acc": 2.1365,
+   "pct": -0.72
+  },
+  {
+   "date": "2026-08-10",
+   "nav": 2.0498,
+   "acc": 2.1743,
+   "pct": 1.81
+  },
+  {
+   "date": "2026-08-11",
+   "nav": 2.0599,
+   "acc": 2.1848,
+   "pct": 0.49
+  },
+  {
+   "date": "2026-08-12",
+   "nav": 2.0287,
+   "acc": 2.1523,
+   "pct": -1.52
+  },
+  {
+   "date": "2026-08-13",
+   "nav": 2.0354,
+   "acc": 2.1592,
+   "pct": 0.33
+  },
+  {
+   "date": "2026-08-14",
+   "nav": 2.0483,
+   "acc": 2.1726,
+   "pct": 0.63
+  },
+  {
+   "date": "2026-08-17",
+   "nav": 2.042,
+   "acc": 2.166,
+   "pct": -0.31
+  },
+  {
+   "date": "2026-08-18",
+   "nav": 2.0156,
+   "acc": 2.1386,
+   "pct": -1.29
+  },
+  {
+   "date": "2026-08-19",
+   "nav": 2.0004,
+   "acc": 2.1228,
+   "pct": -0.75
+  },
+  {
+   "date": "2026-08-20",
+   "nav": 1.9916,
+   "acc": 2.1137,
+   "pct": -0.44
+  },
+  {
+   "date": "2026-08-21",
+   "nav": 1.9928,
+   "acc": 2.115,
+   "pct": 0.06
+  },
+  {
+   "date": "2026-08-24",
+   "nav": 1.9823,
+   "acc": 2.104,
+   "pct": -0.53
+  },
+  {
+   "date": "2026-08-25",
+   "nav": 1.9989,
+   "acc": 2.1213,
+   "pct": 0.84
+  },
+  {
+   "date": "2026-08-26",
+   "nav": 1.979,
+   "acc": 2.1006,
+   "pct": -1.0
+  },
+  {
+   "date": "2026-08-27",
+   "nav": 1.9424,
+   "acc": 2.0626,
+   "pct": -1.85
+  },
+  {
+   "date": "2026-08-28",
+   "nav": 1.9275,
+   "acc": 2.0471,
+   "pct": -0.77
+  },
+  {
+   "date": "2026-08-31",
+   "nav": 1.9565,
+   "acc": 2.0773,
+   "pct": 1.5
+  },
+  {
+   "date": "2026-09-01",
+   "nav": 1.945,
+   "acc": 2.0654,
+   "pct": -0.59
+  },
+  {
+   "date": "2026-09-02",
+   "nav": 1.9953,
+   "acc": 2.1177,
+   "pct": 2.58
+  },
+  {
+   "date": "2026-09-03",
+   "nav": 2.0067,
+   "acc": 2.1296,
+   "pct": 0.57
+  },
+  {
+   "date": "2026-09-04",
+   "nav": 1.982,
+   "acc": 2.1039,
+   "pct": -1.23
+  },
+  {
+   "date": "2026-09-07",
+   "nav": 1.9647,
+   "acc": 2.0859,
+   "pct": -0.87
+  },
+  {
+   "date": "2026-09-08",
+   "nav": 1.9706,
+   "acc": 2.0921,
+   "pct": 0.3
+  }
+ ],
+ "estimate": {
+  "fund_code": "110011",
+  "fund_name": "样例优质精选混合",
+  "nav_date": "2026-09-08",
+  "nav": 1.9706,
+  "estimate_nav": 1.9785,
+  "estimate_pct": 0.4,
+  "estimate_time": "2026-09-08 15:00"
+ },
+ "holdings": [
+  {
+   "quarter": "2026Q2",
+   "stocks": [
+    {
+     "stock_code": "600519",
+     "stock_name": "贵州茅台",
+     "weight": 9.66,
+     "shares": null,
+     "market_value": null
+    },
+    {
+     "stock_code": "300750",
+     "stock_name": "宁德时代",
+     "weight": 8.32,
+     "shares": null,
+     "market_value": null
+    },
+    {
+     "stock_code": "601318",
+     "stock_name": "中国平安",
+     "weight": 7.82,
+     "shares": null,
+     "market_value": null
+    },
+    {
+     "stock_code": "000858",
+     "stock_name": "五粮液",
+     "weight": 6.56,
+     "shares": null,
+     "market_value": null
+    },
+    {
+     "stock_code": "600036",
+     "stock_name": "招商银行",
+     "weight": 6.13,
+     "shares": null,
+     "market_value": null
+    },
+    {
+     "stock_code": "000333",
+     "stock_name": "美的集团",
+     "weight": 5.39,
+     "shares": null,
+     "market_value": null
+    },
+    {
+     "stock_code": "601899",
+     "stock_name": "紫金矿业",
+     "weight": 4.55,
+     "shares": null,
+     "market_value": null
+    },
+    {
+     "stock_code": "002594",
+     "stock_name": "比亚迪",
+     "weight": 4.41,
+     "shares": null,
+     "market_value": null
+    },
+    {
+     "stock_code": "600900",
+     "stock_name": "长江电力",
+     "weight": 3.43,
+     "shares": null,
+     "market_value": null
+    },
+    {
+     "stock_code": "603259",
+     "stock_name": "药明康德",
+     "weight": 3.25,
+     "shares": null,
+     "market_value": null
+    }
+   ]
+  },
+  {
+   "quarter": "2026Q1",
+   "stocks": [
+    {
+     "stock_code": "600519",
+     "stock_name": "贵州茅台",
+     "weight": 9.46,
+     "shares": null,
+     "market_value": null
+    },
+    {
+     "stock_code": "300750",
+     "stock_name": "宁德时代",
+     "weight": 8.27,
+     "shares": null,
+     "market_value": null
+    },
+    {
+     "stock_code": "601318",
+     "stock_name": "中国平安",
+     "weight": 7.64,
+     "shares": null,
+     "market_value": null
+    },
+    {
+     "stock_code": "000858",
+     "stock_name": "五粮液",
+     "weight": 7.16,
+     "shares": null,
+     "market_value": null
+    },
+    {
+     "stock_code": "600036",
+     "stock_name": "招商银行",
+     "weight": 5.8,
+     "shares": null,
+     "market_value": null
+    },
+    {
+     "stock_code": "000333",
+     "stock_name": "美的集团",
+     "weight": 5.28,
+     "shares": null,
+     "market_value": null
+    },
+    {
+     "stock_code": "601899",
+     "stock_name": "紫金矿业",
+     "weight": 5.0,
+     "shares": null,
+     "market_value": null
+    },
+    {
+     "stock_code": "002594",
+     "stock_name": "比亚迪",
+     "weight": 4.76,
+     "shares": null,
+     "market_value": null
+    },
+    {
+     "stock_code": "600900",
+     "stock_name": "长江电力",
+     "weight": 3.86,
+     "shares": null,
+     "market_value": null
+    },
+    {
+     "stock_code": "603259",
+     "stock_name": "药明康德",
+     "weight": 3.22,
+     "shares": null,
+     "market_value": null
+    }
+   ]
+  },
+  {
+   "quarter": "2025Q4",
+   "stocks": [
+    {
+     "stock_code": "000858",
+     "stock_name": "五粮液",
+     "weight": 10.18,
+     "shares": null,
+     "market_value": null
+    },
+    {
+     "stock_code": "600036",
+     "stock_name": "招商银行",
+     "weight": 8.24,
+     "shares": null,
+     "market_value": null
+    },
+    {
+     "stock_code": "000333",
+     "stock_name": "美的集团",
+     "weight": 7.99,
+     "shares": null,
+     "market_value": null
+    },
+    {
+     "stock_code": "601899",
+     "stock_name": "紫金矿业",
+     "weight": 6.73,
+     "shares": null,
+     "market_value": null
+    },
+    {
+     "stock_code": "002594",
+     "stock_name": "比亚迪",
+     "weight": 5.82,
+     "shares": null,
+     "market_value": null
+    },
+    {
+     "stock_code": "600900",
+     "stock_name": "长江电力",
+     "weight": 5.19,
+     "shares": null,
+     "market_value": null
+    },
+    {
+     "stock_code": "603259",
+     "stock_name": "药明康德",
+     "weight": 4.75,
+     "shares": null,
+     "market_value": null
+    },
+    {
+     "stock_code": "000651",
+     "stock_name": "格力电器",
+     "weight": 4.65,
+     "shares": null,
+     "market_value": null
+    },
+    {
+     "stock_code": "600276",
+     "stock_name": "恒瑞医药",
+     "weight": 3.54,
+     "shares": null,
+     "market_value": null
+    },
+    {
+     "stock_code": "601012",
+     "stock_name": "隆基绿能",
+     "weight": 3.37,
+     "shares": null,
+     "market_value": null
+    }
+   ]
+  },
+  {
+   "quarter": "2025Q3",
+   "stocks": [
+    {
+     "stock_code": "600036",
+     "stock_name": "招商银行",
+     "weight": 9.91,
+     "shares": null,
+     "market_value": null
+    },
+    {
+     "stock_code": "000333",
+     "stock_name": "美的集团",
+     "weight": 8.5,
+     "shares": null,
+     "market_value": null
+    },
+    {
+     "stock_code": "601899",
+     "stock_name": "紫金矿业",
+     "weight": 7.74,
+     "shares": null,
+     "market_value": null
+    },
+    {
+     "stock_code": "002594",
+     "stock_name": "比亚迪",
+     "weight": 6.55,
+     "shares": null,
+     "market_value": null
+    },
+    {
+     "stock_code": "600900",
+     "stock_name": "长江电力",
+     "weight": 5.75,
+     "shares": null,
+     "market_value": null
+    },
+    {
+     "stock_code": "603259",
+     "stock_name": "药明康德",
+     "weight": 5.26,
+     "shares": null,
+     "market_value": null
+    },
+    {
+     "stock_code": "000651",
+     "stock_name": "格力电器",
+     "weight": 5.04,
+     "shares": null,
+     "market_value": null
+    },
+    {
+     "stock_code": "600276",
+     "stock_name": "恒瑞医药",
+     "weight": 4.34,
+     "shares": null,
+     "market_value": null
+    },
+    {
+     "stock_code": "601012",
+     "stock_name": "隆基绿能",
+     "weight": 3.65,
+     "shares": null,
+     "market_value": null
+    },
+    {
+     "stock_code": "300059",
+     "stock_name": "东方财富",
+     "weight": 3.37,
+     "shares": null,
+     "market_value": null
+    }
+   ]
+  }
+ ],
+ "industry": [
+  {
+   "quarter": "2026Q2",
+   "rows": [
+    {
+     "industry": "制造业",
+     "weight": 38.5
+    },
+    {
+     "industry": "金融业",
+     "weight": 18.2
+    },
+    {
+     "industry": "信息技术",
+     "weight": 15.6
+    },
+    {
+     "industry": "电力热力",
+     "weight": 9.8
+    },
+    {
+     "industry": "医药制造",
+     "weight": 8.4
+    },
+    {
+     "industry": "采矿业",
+     "weight": 4.1
+    },
+    {
+     "industry": "其他",
+     "weight": 5.4
+    }
+   ]
+  },
+  {
+   "quarter": "2026Q1",
+   "rows": [
+    {
+     "industry": "制造业",
+     "weight": 38.5
+    },
+    {
+     "industry": "金融业",
+     "weight": 18.2
+    },
+    {
+     "industry": "信息技术",
+     "weight": 15.6
+    },
+    {
+     "industry": "电力热力",
+     "weight": 9.8
+    },
+    {
+     "industry": "医药制造",
+     "weight": 8.4
+    },
+    {
+     "industry": "采矿业",
+     "weight": 4.1
+    },
+    {
+     "industry": "其他",
+     "weight": 5.4
+    }
+   ]
+  },
+  {
+   "quarter": "2025Q4",
+   "rows": [
+    {
+     "industry": "制造业",
+     "weight": 38.5
+    },
+    {
+     "industry": "金融业",
+     "weight": 18.2
+    },
+    {
+     "industry": "信息技术",
+     "weight": 15.6
+    },
+    {
+     "industry": "电力热力",
+     "weight": 9.8
+    },
+    {
+     "industry": "医药制造",
+     "weight": 8.4
+    },
+    {
+     "industry": "采矿业",
+     "weight": 4.1
+    },
+    {
+     "industry": "其他",
+     "weight": 5.4
+    }
+   ]
+  },
+  {
+   "quarter": "2025Q3",
+   "rows": [
+    {
+     "industry": "制造业",
+     "weight": 38.5
+    },
+    {
+     "industry": "金融业",
+     "weight": 18.2
+    },
+    {
+     "industry": "信息技术",
+     "weight": 15.6
+    },
+    {
+     "industry": "电力热力",
+     "weight": 9.8
+    },
+    {
+     "industry": "医药制造",
+     "weight": 8.4
+    },
+    {
+     "industry": "采矿业",
+     "weight": 4.1
+    },
+    {
+     "industry": "其他",
+     "weight": 5.4
+    }
+   ]
+  }
+ ],
+ "bonds": [],
+ "managers": [
+  {
+   "基金代码": "110011",
+   "基金经理": "张三",
+   "管理天数": 3800,
+   "任职回报": 210.5,
+   "现任基金资产总规模": 380.26
+  },
+  {
+   "基金代码": "000001",
+   "基金经理": "张三",
+   "管理天数": 2200,
+   "任职回报": 95.3,
+   "现任基金资产总规模": 120.4
+  }
+ ],
+ "manager_history": [
+  {
+   "start": "2015-01-10",
+   "end": null,
+   "manager": "张三",
+   "days": 3800,
+   "return_pct": 210.5,
+   "tenure_note": "在任"
+  },
+  {
+   "start": "2012-09-11",
+   "end": "2015-01-09",
+   "manager": "李四",
+   "days": 851,
+   "return_pct": 32.4,
+   "tenure_note": "已离任"
+  }
+ ],
+ "rating": {
+  "rows": [
+   {
+    "基金代码": "110011",
+    "银河3年": 4,
+    "晨星3年": 5,
+    "海通3年": 4,
+    "济安金信3年": 3
+   },
+   {
+    "基金代码": "000001",
+    "银河3年": 3,
+    "晨星3年": 3,
+    "海通3年": 3,
+    "济安金信3年": 3
+   }
+  ]
+ },
+ "rank": [
+  {
+   "item": "近1年业绩",
+   "value": "15.20%",
+   "percentile": 28.5
+  },
+  {
+   "item": "近3年业绩",
+   "value": "42.10%",
+   "percentile": 22.3
+  },
+  {
+   "item": "波动率(越大越靠后)",
+   "value": "中等",
+   "percentile": 55.0
+  },
+  {
+   "item": "抗风险",
+   "value": "良好",
+   "percentile": 30.1
+  }
+ ],
+ "guba": [
+  {
+   "title": "有分红吗",
+   "post_id": "900000",
+   "reads": 3864,
+   "comments": 115,
+   "time": "9-04 10:11"
+  },
+  {
+   "title": "抗跌，比同类强，五星",
+   "post_id": "900001",
+   "reads": 1575,
+   "comments": 24,
+   "time": "9-08 10:19"
+  },
+  {
+   "title": "不如货基，装死，坑",
+   "post_id": "900002",
+   "reads": 393,
+   "comments": 152,
+   "time": "9-07 10:28"
+  },
+  {
+   "title": "有分红吗",
+   "post_id": "900003",
+   "reads": 1340,
+   "comments": 159,
+   "time": "9-01 10:53"
+  },
+  {
+   "title": "今天净值多少",
+   "post_id": "900004",
+   "reads": 342,
+   "comments": 48,
+   "time": "9-04 10:38"
+  },
+  {
+   "title": "回撤太大，劝退，绿",
+   "post_id": "900005",
+   "reads": 2722,
+   "comments": 112,
+   "time": "9-04 10:33"
+  },
+  {
+   "title": "换经理了，变脸，后悔",
+   "post_id": "900006",
+   "reads": 4144,
+   "comments": 1,
+   "time": "9-02 10:29"
+  },
+  {
+   "title": "规模多少了",
+   "post_id": "900007",
+   "reads": 4565,
+   "comments": 21,
+   "time": "9-05 10:20"
+  },
+  {
+   "title": "稳，看好，加仓",
+   "post_id": "900008",
+   "reads": 2417,
+   "comments": 7,
+   "time": "9-02 10:36"
+  },
+  {
+   "title": "抗跌，比同类强，五星",
+   "post_id": "900009",
+   "reads": 933,
+   "comments": 74,
+   "time": "9-07 10:04"
+  },
+  {
+   "title": "长期持有，经理靠谱，回撤小，放心",
+   "post_id": "900010",
+   "reads": 1799,
+   "comments": 53,
+   "time": "9-01 10:30"
+  },
+  {
+   "title": "规模多少了",
+   "post_id": "900011",
+   "reads": 3488,
+   "comments": 18,
+   "time": "9-04 10:49"
+  },
+  {
+   "title": " Weekly 定投第20期",
+   "post_id": "900012",
+   "reads": 763,
+   "comments": 79,
+   "time": "9-06 10:00"
+  },
+  {
+   "title": "长期持有，经理靠谱，回撤小，放心",
+   "post_id": "900013",
+   "reads": 1152,
+   "comments": 63,
+   "time": "9-02 10:00"
+  },
+  {
+   "title": "回撤太大，劝退，绿",
+   "post_id": "900014",
+   "reads": 1505,
+   "comments": 174,
+   "time": "9-04 10:28"
+  },
+  {
+   "title": "还有人看这只吗",
+   "post_id": "900015",
+   "reads": 3484,
+   "comments": 164,
+   "time": "9-07 10:07"
+  },
+  {
+   "title": "还有人看这只吗",
+   "post_id": "900016",
+   "reads": 53,
+   "comments": 69,
+   "time": "9-05 10:56"
+  },
+  {
+   "title": "跑输同类，垃圾，清仓",
+   "post_id": "900017",
+   "reads": 3279,
+   "comments": 154,
+   "time": "9-02 10:02"
+  },
+  {
+   "title": "跑赢同类，真香，继续定投",
+   "post_id": "900018",
+   "reads": 3667,
+   "comments": 66,
+   "time": "9-01 10:49"
+  },
+  {
+   "title": " Weekly 定投第20期",
+   "post_id": "900019",
+   "reads": 3213,
+   "comments": 18,
+   "time": "9-02 10:05"
+  },
+  {
+   "title": "跑输同类，垃圾，清仓",
+   "post_id": "900020",
+   "reads": 177,
+   "comments": 153,
+   "time": "9-06 10:23"
+  },
+  {
+   "title": "还有人看这只吗",
+   "post_id": "900021",
+   "reads": 4860,
+   "comments": 123,
+   "time": "9-03 10:55"
+  },
+  {
+   "title": "还有人看这只吗",
+   "post_id": "900022",
+   "reads": 2596,
+   "comments": 58,
+   "time": "9-04 10:46"
+  },
+  {
+   "title": "不如货基，装死，坑",
+   "post_id": "900023",
+   "reads": 1660,
+   "comments": 175,
+   "time": "9-07 10:56"
+  },
+  {
+   "title": "今天净值多少",
+   "post_id": "900024",
+   "reads": 3502,
+   "comments": 12,
+   "time": "9-02 10:06"
+  },
+  {
+   "title": "换经理了，变脸，后悔",
+   "post_id": "900025",
+   "reads": 2003,
+   "comments": 189,
+   "time": "9-07 10:16"
+  },
+  {
+   "title": "有分红吗",
+   "post_id": "900026",
+   "reads": 4072,
+   "comments": 75,
+   "time": "9-03 10:59"
+  },
+  {
+   "title": "长期持有，经理靠谱，回撤小，放心",
+   "post_id": "900027",
+   "reads": 1085,
+   "comments": 58,
+   "time": "9-08 10:35"
+  }
+ ],
+ "media_fund": [
+  {
+   "title": "发布二季报：仓位稳定，重仓股微调",
+   "summary": "样例摘要：本文为离线测试样例数据，不代表真实报道。",
+   "date": "2026-09-05 11:07:33",
+   "media": "样例财经媒体",
+   "url": "https://example.com/news/0",
+   "sentiment": 30,
+   "redflags": []
+  },
+  {
+   "title": "多家机构调研：该基金经理张三路演观点汇总",
+   "summary": "样例摘要：本文为离线测试样例数据，不代表真实报道。",
+   "date": "2026-09-04 11:07:33",
+   "media": "样例财经媒体",
+   "url": "https://example.com/news/1",
+   "sentiment": 30,
+   "redflags": []
+  },
+  {
+   "title": "基金公司旗下产品费率下调，让利投资者",
+   "summary": "样例摘要：本文为离线测试样例数据，不代表真实报道。",
+   "date": "2026-09-03 11:07:33",
+   "media": "样例财经媒体",
+   "url": "https://example.com/news/2",
+   "sentiment": 30,
+   "redflags": []
+  },
+  {
+   "title": "同质化竞争加剧，规模暴增引发关注",
+   "summary": "样例摘要：本文为离线测试样例数据，不代表真实报道。",
+   "date": "2026-09-02 11:07:33",
+   "media": "样例财经媒体",
+   "url": "https://example.com/news/3",
+   "sentiment": -30,
+   "redflags": [
+    "规模失控"
+   ]
+  }
+ ],
+ "media_manager": [
+  {
+   "title": "发布二季报：仓位稳定，重仓股微调",
+   "summary": "样例摘要：本文为离线测试样例数据，不代表真实报道。",
+   "date": "2026-09-05 11:07:33",
+   "media": "样例财经媒体",
+   "url": "https://example.com/news/0",
+   "sentiment": 30,
+   "redflags": []
+  },
+  {
+   "title": "多家机构调研：该基金经理张三路演观点汇总",
+   "summary": "样例摘要：本文为离线测试样例数据，不代表真实报道。",
+   "date": "2026-09-04 11:07:33",
+   "media": "样例财经媒体",
+   "url": "https://example.com/news/1",
+   "sentiment": 30,
+   "redflags": []
+  }
+ ],
+ "media_company": [
+  {
+   "title": "发布二季报：仓位稳定，重仓股微调",
+   "summary": "样例摘要：本文为离线测试样例数据，不代表真实报道。",
+   "date": "2026-09-05 11:07:33",
+   "media": "样例财经媒体",
+   "url": "https://example.com/news/0",
+   "sentiment": 30,
+   "redflags": []
+  },
+  {
+   "title": "多家机构调研：该基金经理张三路演观点汇总",
+   "summary": "样例摘要：本文为离线测试样例数据，不代表真实报道。",
+   "date": "2026-09-04 11:07:33",
+   "media": "样例财经媒体",
+   "url": "https://example.com/news/1",
+   "sentiment": 30,
+   "redflags": []
+  },
+  {
+   "title": "基金公司旗下产品费率下调，让利投资者",
+   "summary": "样例摘要：本文为离线测试样例数据，不代表真实报道。",
+   "date": "2026-09-03 11:07:33",
+   "media": "样例财经媒体",
+   "url": "https://example.com/news/2",
+   "sentiment": 30,
+   "redflags": []
+  }
+ ]
+}

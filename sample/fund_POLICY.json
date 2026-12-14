@@ -1,0 +1,60 @@
+{
+ "news": [
+  {
+   "title": "央行宣布降准0.5个百分点，释放长期流动性",
+   "summary": "样例政策要闻摘要。",
+   "date": "2026-09-08T11:07:33",
+   "media": "样例通讯社",
+   "url": "https://example.com/policy/0"
+  },
+  {
+   "title": "国务院印发设备更新行动方案，加大财政支持力度",
+   "summary": "样例政策要闻摘要。",
+   "date": "2026-09-08T05:07:33",
+   "media": "样例通讯社",
+   "url": "https://example.com/policy/1"
+  },
+  {
+   "title": "证监会：大力推动中长期资金入市，活跃资本市场",
+   "summary": "样例政策要闻摘要。",
+   "date": "2026-09-07T23:07:33",
+   "media": "样例通讯社",
+   "url": "https://example.com/policy/2"
+  },
+  {
+   "title": "多部门部署人工智能+行动，算力基础设施加快落地",
+   "summary": "样例政策要闻摘要。",
+   "date": "2026-09-07T17:07:33",
+   "media": "样例通讯社",
+   "url": "https://example.com/policy/3"
+  },
+  {
+   "title": "住建部：因城施策支持刚性和改善性住房需求",
+   "summary": "样例政策要闻摘要。",
+   "date": "2026-09-07T11:07:33",
+   "media": "样例通讯社",
+   "url": "https://example.com/policy/4"
+  },
+  {
+   "title": "商务部：加快出台促消费若干措施，发放消费券",
+   "summary": "样例政策要闻摘要。",
+   "date": "2026-09-07T05:07:33",
+   "media": "样例通讯社",
+   "url": "https://example.com/policy/5"
+  },
+  {
+   "title": "某上市公司因信息披露违规被立案调查",
+   "summary": "样例政策要闻摘要。",
+   "date": "2026-09-06T23:07:33",
+   "media": "样例通讯社",
+   "url": "https://example.com/policy/6"
+  },
+  {
+   "title": "海外贸易摩擦升级，出口管制清单扩容",
+   "summary": "样例政策要闻摘要。",
+   "date": "2026-09-06T17:07:33",
+   "media": "样例通讯社",
+   "url": "https://example.com/policy/7"
+  }
+ ]
+}

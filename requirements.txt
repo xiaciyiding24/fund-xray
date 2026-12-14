@@ -1,0 +1,29 @@
+# fund-xray 公募基金综合分析 - 依赖清单（分层）
+# 核心（分析引擎纯标准库即可跑，demo 后端零依赖出报告）
+requests>=2.28
+
+# 真实数据源
+akshare>=1.14.0
+
+# 文档导入/导出
+python-docx>=1.1.0
+openpyxl>=3.1.0
+pdfplumber>=0.10.0
+
+# 报告
+matplotlib>=3.7
+reportlab>=4.0
+python-pptx>=0.6.23
+Jinja2>=3.1
+
+# 截图OCR（可选，未安装时截图导入自动跳过并提示）
+pytesseract>=0.3.10
+Pillow>=10.0
+# easyocr>=1.7.0   # 备选OCR引擎，体积大，按需安装
+
+# 知识库适配（可选）
+PyYAML>=6.0
+
+# MCP 服务（可选）
+# mcp>=1.0 与 mcp>=2.0 均兼容：2.x 将 FastMCP 更名为 MCPServer，脚本已做版本自适应
+mcp>=1.0
