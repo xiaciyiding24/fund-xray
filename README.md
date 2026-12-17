@@ -4,9 +4,9 @@
 
 ![封面：公募基金 X 光透视 — Fund X-Ray Analyzer](assets/cover.png)
 
-> **中文** · 上传持仓，完成 360° 六维评分与红旗体检，拿到具体到动作与标的的调仓方案。
+> **中文** · 公募基金 X 光透视：持仓截图解析、单基金 360° 六维评分与 8 类红旗、核心卫星配置、定投止盈，36 个 MCP 工具
 >
-> **English** · Upload your holdings to get a 360° six-dimension fund score, 8 red-flag checks and actionable rebalancing suggestions — plus multi-format reports and MCP tools.
+> **English** · Fund X-Ray: parse holdings screenshots, 360° six-dimension fund scores with 8 red flags, core-satellite allocation, DCA and take-profit, 36 MCP tools
 
 **中文** · [English](#english)
 
