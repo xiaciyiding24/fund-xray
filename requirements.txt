@@ -26,4 +26,4 @@ PyYAML>=6.0
 
 # MCP 服务（可选）
 # mcp>=1.0 与 mcp>=2.0 均兼容：2.x 将 FastMCP 更名为 MCPServer，脚本已做版本自适应
-mcp>=1.0
+mcp>=1.0,<2

@@ -155,3 +155,11 @@ python build_expert_package.py   # 专家市场：专家包（头像为 emoji，
 **Mutual-fund analysis & rebalancing engine.** Parses fund-holding screenshots/text/files/links; scores single funds on a 360° six-dimension scale with 8 red-flag checks; covers market/policy-aware fund picks, core-satellite allocation, DCA and take-profit strategies; tracks P&L, cost basis and fees, portfolio history and weight drift; reads/writes a knowledge base and exports six report formats, plus MCP tools.
 
 <p align="right"><sub><a href="#top">↑ 中文 / Back to top</a></sub></p>
+
+---
+
+## License / 许可
+
+MIT License © 2026 xiaciyiding24 · 可自由使用、复制、修改、合并、发布、分发、再许可及销售，须保留版权与许可声明。见 [LICENSE](LICENSE)。
+
+<p align="right"><sub><a href="#top">↑ 中文 / Back to top</a></sub></p>

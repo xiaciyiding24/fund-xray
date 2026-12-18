@@ -17,7 +17,7 @@ examples_en:
   - "Analyze the current market, recommend fund categories and build a 100k core-satellite plan"
   - "Show my unrealized P&L and how much the annual fund fees are costing me"
 allowed-tools: "Bash, Read, Write, Edit, Glob, Grep"
-author: "skill-of-me"
+author: "Skill of Me"
 license: MIT
 ---
 
